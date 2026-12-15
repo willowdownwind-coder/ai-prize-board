@@ -56,7 +56,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site/data
-          cp index.html _site/
+          cp index.html posts.html _site/
           cp data/contests.json data/i18n.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         with:

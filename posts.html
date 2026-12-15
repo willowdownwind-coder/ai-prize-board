@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>本周发帖文案 · AI赏金榜</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#f0f0ed,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","PingFang SC","Hiragino Sans","Yu Gothic","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px max(5vw,16px) 64px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px;font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+section{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+h2{font-size:17px;margin:0 0 4px}
+.meta{font-size:14px;color:var(--mute);margin:0 0 8px}
+.meta.over{color:#c62828;font-weight:700}
+textarea{width:100%;font:15px/1.55 inherit;font-family:inherit;color:var(--ink);background:var(--plane);border:1px solid var(--line);padding:12px;resize:vertical}
+.copy{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 20px;margin-top:8px;border:0;background:var(--hi);color:#111;cursor:pointer}
+.tips{font-size:14px;color:var(--mute);padding-left:1.2em}
+.tips li{margin:4px 0}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<h1>本周发帖文案</h1>
+<p class="sub" id="sub">读取数据中…</p>
+<div class="tabs" role="group" aria-label="平台">
+ <button data-k="ja" aria-pressed="true">X（日文）</button>
+ <button data-k="zh" aria-pressed="false">小红书（中文）</button>
+ <button data-k="en" aria-pressed="false">X（英文）</button>
+</div>
+<div id="out"></div>
+<ul class="tips">
+ <li>文案根据网站数据自动生成，每天更新，覆盖从明天起 7 天内截止的比赛（小红书为 14 天）。日文帖只选日本和海外比赛，中文帖只选中国和海外比赛，英文帖只选海外比赛。</li>
+ <li>海外比赛可能有国家或地区限制，发布前点一下比赛官网确认。</li>
+ <li>X：正文不放链接；发完后把「回复」那段作为自己的第一条回复发出。</li>
+</ul>
+<p class="tips"><a href="./">← 回到比赛列表</a></p>
+</main>
+<script>
+{
+const SITE='https://willowdownwind-coder.github.io/ai-prize-board/';
+const RATE={JPY:1,USD:150,EUR:160,GBP:190,KRW:0.11,HKD:19,INR:1.8,CNY:21};
+const EMO={video:'🎬',image:'🎨',music:'🎵',writing:'✍️',dev:'💻',idea:'💡',multi:'🏆'};
+const UNIT={
+ ja:{JPY:'円',CNY:'元',USD:'ドル',EUR:'ユーロ',GBP:'ポンド',KRW:'ウォン',HKD:'香港ドル',INR:'ルピー',w:'万',y:'億'},
+ zh:{JPY:'日元',CNY:'元',USD:'美元',EUR:'欧元',GBP:'英镑',KRW:'韩元',HKD:'港元',INR:'卢比',w:'万',y:'亿'}};
+let DATA=[],I18N={},TAB='ja';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// dates are counted in Japan time, like the main page
+const jstToday=()=>new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+const addDays=(d,n)=>new Date(Date.parse(d+'T00:00:00Z')+n*864e5).toISOString().slice(0,10);
+const md=d=>{const[,m,dd]=d.split('-').map(Number);return`${m}/${dd}`};
+const yen=c=>c.prize_amt&&RATE[c.prize_cur]?c.prize_amt*RATE[c.prize_cur]:0;
+
+function num(n,L){
+ const u=UNIT[L];
+ if(n>=1e8)return+(n/1e8).toFixed(1)+u.y;
+ if(n>=1e4)return+(n/1e4).toFixed(1)+u.w;
+ return Math.round(n).toLocaleString('en-US');
+}
+function prize(c,L){
+ if(!c.prize_amt||!c.prize_cur||yen(c)<5000)return'';
+ if(L==='en'){try{return new Intl.NumberFormat('en-US',{style:'currency',currency:c.prize_cur,notation:'compact',maximumFractionDigits:1}).format(c.prize_amt)}catch(e){return c.prize_cur+' '+c.prize_amt}}
+ const u=UNIT[L][c.prize_cur];
+ if(L==='ja'&&c.prize_cur==='USD')return'$'+Math.round(c.prize_amt).toLocaleString('en-US');
+ return u?num(c.prize_amt,L)+u:c.prize_cur+' '+c.prize_amt;
+}
+// name in the post's language when an AI translation exists, else the original
+const nm=(c,L)=>{const x=c.lang!==L&&I18N[c.id]&&I18N[c.id][L];return(x&&x.name)||c.name};
+const cut=(s,n)=>[...s].length>n?[...s].slice(0,n-1).join('')+'…':s;
+// X counts CJK characters and emoji as 2, links as 23
+function xLen(s){let n=0;for(const ch of s.replace(/https?:\/\/\S+/g,'x'.repeat(23))){const o=ch.codePointAt(0);n+=(o<=4351||(o>=8192&&o<=8205)||(o>=8208&&o<=8223)||(o>=8242&&o<=8247))?1:2}return n}
+
+// which contests each audience can usually enter: Japanese posts skip China-only contests, etc.
+const REGS={ja:['jp','global'],zh:['cn','global'],en:['global']};
+const DAYS={ja:7,en:7,zh:14};// Xiaohongshu posts cover two weeks: fewer Chinese contests close in any one week
+function pick(L){
+ const from=addDays(jstToday(),1),to=addDays(jstToday(),DAYS[L]);
+ const home={ja:'jp',zh:'cn',en:'global'}[L];
+ const c=DATA.filter(x=>x.deadline&&x.deadline>=from&&x.deadline<=to&&REGS[L].includes(x.region));
+ // biggest prizes first, contests from the audience's own region weighted up
+ c.sort((a,b)=>(yen(b)*(b.region===home?3:1))-(yen(a)*(a.region===home?3:1)));
+ return{list:c,from,to};
+}
+function build(L){
+ const {list,from,to}=pick(L),open=DATA.filter(x=>x.deadline>=jstToday()).length;
+ const line=(c)=>{const e=EMO[(c.cat||['multi'])[0]]||'🏆',p=prize(c,L);
+  if(L==='ja')return`${e} ${cut(nm(c,L),26)}｜${p?p+'｜':''}${md(c.deadline)}`;
+  if(L==='en')return`${e} ${cut(nm(c,L),40)} — ${p?p+' — ':''}${new Date(c.deadline+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}`;
+  return`${md(c.deadline)} ${cut(nm(c,L),30)}${p?'｜奖金'+p:''}`;
+ };
+ const fitX=(head,tail)=>{const sel=[];for(const c of list){const t=[...sel,c].sort((a,b)=>a.deadline<b.deadline?-1:1);
+   const txt=head+'\n\n'+t.map(line).join('\n')+'\n\n'+tail;if(sel.length<5&&xLen(txt)<=280)sel.push(c)}
+  sel.sort((a,b)=>a.deadline<b.deadline?-1:1);return head+'\n\n'+sel.map(line).join('\n')+'\n\n'+tail};
+ const out=[];
+ if(L==='ja'){
+  out.push({h:'正文',t:fitX('【今週締切のAIコンテスト】','#AIコンテスト #生成AI'),x:true});
+  out.push({h:'回复（发完正文后，作为自己的第一条回复）',t:`締切順の全${open}件（毎日自動更新）はこちら👇\n${SITE}#ja`,x:true});
+ }else if(L==='en'){
+  out.push({h:'Post',t:fitX('AI contests closing this week 🗓','#AIart #AIfilm #AIcontest'),x:true});
+  out.push({h:'Reply (post as your first reply)',t:`All ${open} open AI contests, sorted by deadline and updated daily 👇\n${SITE}#en`,x:true});
+ }else{
+  const top=[...list.filter(c=>prize(c,'zh')),...list.filter(c=>!prize(c,'zh'))].slice(0,6).sort((a,b)=>a.deadline<b.deadline?-1:1);
+  const best=list.reduce((m,c)=>yen(c)>yen(m||{})?c:m,null);
+  out.push({h:'标题（20字以内）',t:`两周内截止AI比赛${best&&prize(best,'zh')?'｜最高'+prize(best,'zh'):''}💰`});
+  out.push({h:'正文',t:top.map(line).join('\n')+`\n\n每个都写了截止日，看准时间别错过⏰\n完整清单每天自动更新，共${open}个👇\nwillowdownwind-coder.github.io/ai-prize-board\n\n#AI比赛 #AIGC #AI视频 #AI绘画 #副业`});
+ }
+ return{out,from,to,n:list.length};
+}
+function render(){
+ for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-pressed',b.dataset.k===TAB);
+ if(!DATA.length)return;
+ const r=build(TAB);
+ $('sub').textContent=`${md(r.from)} – ${md(r.to)} 截止、这个平台的读者能参加的比赛共 ${r.n} 个，已挑出奖金最大的几个。`;
+ $('out').innerHTML=r.out.map((o,i)=>{const n=o.x?xLen(o.t):[...o.t].length,over=o.x&&n>280;
+  return`<section><h2>${esc(o.h)}</h2><p class="meta${over?' over':''}">${o.x?`X 字数 ${n} / 280${over?'（超出，请删一行）':''}`:`${n} 字`}</p>
+  <textarea id="t${i}" rows="${Math.min(14,o.t.split('\n').length+1)}">${esc(o.t)}</textarea><button class="copy" data-i="${i}">复制</button></section>`}).join('');
+}
+$('out').addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;const ta=$('t'+b.dataset.i);
+ const done=()=>{b.textContent='已复制 ✓';setTimeout(()=>b.textContent='复制',1500)};
+ if(navigator.clipboard)navigator.clipboard.writeText(ta.value).then(done,()=>{ta.select();document.execCommand('copy');done()});
+ else{ta.select();document.execCommand('copy');done()}});
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){TAB=b.dataset.k;render()}});
+Promise.all([
+ fetch('data/contests.json',{cache:'no-cache'}).then(r=>r.json()),
+ fetch('data/i18n.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
+]).then(([d,i])=>{DATA=d.contests||[];I18N=i||{};render()}).catch(()=>{$('sub').textContent='数据读取失败，请稍后刷新。'});
+}
+</script>
+</body>
+</html>
