@@ -80,6 +80,8 @@ footer ul{margin:0;padding-left:1.2em}
 footer li{margin:4px 0}
 footer a{color:inherit}
 </style>
+<!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
+<script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="band"><div class="in">
@@ -202,7 +204,7 @@ function row({c,l},L){
   :c.lang!==L?` <span class="lbl">(${esc(t.orig[c.lang]||c.lang)})</span>`:'';
  return `<li class="c">
   <div class="d"><div class="n${hot?' hot':''}">${esc(num)}</div><div class="u">${esc(unit)}</div><div class="dt">${esc(dateTxt(c.deadline,L))}</div><div class="bar"><i style="width:${w}%"></i></div></div>
-  <div class="t"><h2><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener"${v.mt?` title="${esc(c.name)}"`:''}>${esc(v.name)}</a></h2>
+  <div class="t"><h2><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener" data-go="${esc(c.id)}"${v.mt?` title="${esc(c.name)}"`:''}>${esc(v.name)}</a></h2>
    ${c.organizer?`<p class="org">${esc(c.organizer)}</p>`:''}
    ${v.summary?`<p>${esc(v.summary)}${orig}</p>`:orig?`<p>${orig}</p>`:''}
    ${v.prize_text?`<p><span class="lbl">${esc(t.prize)}：</span>${esc(v.prize_text)}</p>`:''}
@@ -247,6 +249,9 @@ $('q').addEventListener('input',e=>{st.q=e.target.value;reset()});
 $('free').addEventListener('change',e=>{st.free=e.target.checked;reset()});
 $('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
 $('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+// count which contests visitors open (event name = contest name; no personal data)
+$('list').addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a||!window.goatcounter||!goatcounter.count)return;
+ const c=DATA.find(x=>x.id===a.dataset.go);try{goatcounter.count({path:'open/'+a.dataset.go,title:c?c.name:'',event:true})}catch(_){}});
 $('list').addEventListener('click',e=>{const b=e.target.closest('button.mt');if(!b)return;const id=b.dataset.id;ORIG.has(id)?ORIG.delete(id):ORIG.add(id);render()});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
 st.lang=pickLang();render();
