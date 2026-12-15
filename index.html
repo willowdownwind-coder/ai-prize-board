@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Prize Board</title>
+<meta name="claude:search" content="A trilingual (Chinese, Japanese, English) board of open AI video, image, music, writing and app contests with prizes, collected automatically from public contest listings and sorted by deadline. Visitors filter by category, region and free entry, sort by prize, search, and see days left. Also known as AI赏金榜 or AIコンテストナビ; a contest aggregator or prize tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#d8d8d4,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600;--hiInk:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header.band{padding-block:16px;border-bottom:1px solid var(--line)}
+header .in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.langs{display:flex;gap:4px}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.langs button{font-size:15px;min-height:44px;min-width:52px;padding:0 12px;border:1px solid var(--line);background:transparent}
+.langs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.hero{background:var(--plane)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+.lede{margin:0 0 18px;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats b{display:block;font-size:30px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
+.next{background:var(--bg);border:1px solid var(--line);padding:20px}
+.next .k{font-size:14px;color:var(--mute);margin:0}
+.next .big{font-size:clamp(56px,9vw,96px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
+.next .big span{font-size:.3em;font-weight:500;letter-spacing:0;margin-left:6px}
+.next .nm{font-weight:700;font-size:19px;margin:0;line-height:1.3}
+.next .pz{margin:6px 0 0;color:var(--mute)}
+.hl{background:var(--hi);color:var(--hiInk);padding:0 .2em}
+.controls{display:grid;gap:10px;padding-block:18px;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;border-radius:22px}
+#q,#sort{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#q{flex:1 1 220px;max-width:380px}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--ink)}
+.count{font-size:14px;color:var(--mute);margin:16px 0 0}
+ol{list-style:none;margin:0;padding:0}
+li.c{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) minmax(0,14em);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.c{grid-template-columns:minmax(0,1fr)}}
+.d .n{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.d .n.hot{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.d .u{font-size:14px;color:var(--mute)}
+.d .dt{font-size:14px;margin-top:4px}
+.bar{height:6px;background:var(--plane);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.t h2{font-size:19px;line-height:1.3;margin:0 0 2px}
+.t h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.t .org{font-size:14px;color:var(--mute);margin:0 0 6px}
+.t p{margin:3px 0;font-size:15px}
+.t .lbl{color:var(--mute)}
+.t .more{font-size:14px;color:var(--mute)}
+.t .more a{color:inherit}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px}
+.p .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.p small{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.4}
+.empty,.load{padding:40px 0;color:var(--mute)}
+.pager{display:flex;justify-content:center;padding:24px 0}
+.pager button{min-height:44px;padding:0 22px;border:1px solid var(--line);background:transparent;font-size:15px}
+.warn{font-size:14px;color:var(--mute);margin:16px 0 0}
+footer{border-top:1px solid var(--line)}
+footer h3{font-size:17px;margin:0 0 10px}
+footer ul{margin:0;padding-left:1.2em}
+footer li{margin:4px 0}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="brand" id="brand">AI赏金榜<small id="tag">AI比赛与奖金情报汇总</small></div>
+  <div class="langs" role="group" aria-label="Language">
+    <button id="l-zh" data-l="zh">中文</button><button id="l-ja" data-l="ja">日本語</button><button id="l-en" data-l="en">EN</button>
+  </div>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <div>
+    <h1 id="h1">正在征集的AI比赛，按截止时间排好了</h1>
+    <p class="lede" id="lede">每天自动从中国、日本和海外的比赛信息源收集AI视频、图像、音乐、写作和开发类比赛。</p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="next" id="next" aria-live="polite"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="in">
+  <div class="controls">
+    <div class="chips" id="cats" role="group"></div>
+    <div class="row">
+      <div class="chips" id="regs" role="group"></div>
+      <label class="tog"><input type="checkbox" id="free"><span id="freeL">只看免费参加</span></label>
+    </div>
+    <div class="row">
+      <input id="q" type="search" autocomplete="off">
+      <select id="sort"><option value="d" id="sD">按截止时间</option><option value="p" id="sP">按奖金高低</option></select>
+    </div>
+  </div>
+  <p class="count" id="count"></p>
+  <ol id="list"><li class="load" id="loading">…</li></ol>
+  <div class="pager" id="pager" hidden><button id="moreBtn"></button></div>
+  <p class="warn" id="warn"></p>
+</div></main>
+
+<footer class="band"><div class="in">
+  <h3 id="srcH">信息来源</h3>
+  <ul id="src"></ul>
+</div></footer>
+
+<script>
+{
+const T={
+ zh:{brand:'AI赏金榜',tag:'AI比赛与奖金情报汇总',h1:'正在征集的AI比赛，按截止时间排好了',lede:'每天自动从中国、日本和海外的比赛信息源收集AI视频、图像、音乐、写作和开发类比赛。点名称直达主办方报名页。',open:'个比赛正在征集',week:'个7天内截止',pool:'奖金合计（约）',upd:'更新于',next:'下一个截止',days:'天',today:'今天截止',tbd:'截止待定',all:'全部',q:'搜索比赛名称、主办方',freeL:'只看免费参加',sD:'按截止时间',sP:'按奖金高低',count:n=>`共 ${n} 项`,none:'没有符合条件的比赛',more:'显示更多',warn:'信息由程序从公开页面自动整理，可能有误或已变更。报名前请务必以主办方官网为准。',srcH:'信息来源',elig:'资格',prize:'奖金',tools:'工具',free:'免费参加',detail:'详情来源',orig:{zh:'中文原文',ja:'日文原文',en:'英文原文'},unk:'奖金见官网',top:'奖金',approx:'约',load:'正在读取比赛数据…',fail:'数据读取失败，请稍后刷新。',title:'AI赏金榜｜AI比赛与奖金情报汇总'},
+ ja:{brand:'AIコンテストナビ',tag:'生成AIコンテスト・賞金情報まとめ',h1:'募集中の生成AIコンテストを締切順に',lede:'日本・中国・海外のコンテスト情報源から、AI映像・画像・音楽・文章・開発のコンテストを毎日自動で集めています。名前をタップすると主催者の応募ページへ移動します。',open:'件が募集中',week:'件が7日以内に締切',pool:'賞金合計（概算）',upd:'更新',next:'次の締切',days:'日',today:'本日締切',tbd:'締切未定',all:'すべて',q:'コンテスト名・主催者で検索',freeL:'参加無料のみ',sD:'締切が近い順',sP:'賞金が高い順',count:n=>`${n}件`,none:'条件に合うコンテストはありません',more:'もっと見る',warn:'公開ページからプログラムで自動整理した情報です。誤りや変更の可能性があるため、応募前に必ず主催者の公式ページをご確認ください。',srcH:'情報源',elig:'応募資格',prize:'賞',tools:'ツール',free:'参加無料',detail:'掲載元',orig:{zh:'中国語原文',ja:'日本語原文',en:'英語原文'},unk:'賞金は公式参照',top:'賞金',approx:'約',load:'コンテスト情報を読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',title:'AIコンテストナビ｜生成AIコンテスト・賞金情報まとめ'},
+ en:{brand:'AI Prize Board',tag:'Open AI contests and prizes, in one list',h1:'Open AI contests, sorted by deadline',lede:'Collected daily from contest listings in China, Japan and worldwide: AI video, image, music, writing and app contests. Tap a name to go to the organizer’s entry page.',open:'contests open',week:'close within 7 days',pool:'in prizes (approx.)',upd:'Updated',next:'Next deadline',days:'days',today:'Closes today',tbd:'Deadline TBD',all:'All',q:'Search name or organizer',freeL:'Free to enter only',sD:'Deadline soonest',sP:'Biggest prize',count:n=>`${n} contests`,none:'No contests match',more:'Show more',warn:'Compiled automatically from public pages; details may be wrong or out of date. Always check the organizer’s official page before entering.',srcH:'Sources',elig:'Eligibility',prize:'Prize',tools:'Tools',free:'Free entry',detail:'Listed on',orig:{zh:'in Chinese',ja:'in Japanese',en:'in English'},unk:'Prize on official site',top:'Prize',approx:'≈',load:'Loading contests…',fail:'Could not load contests. Please refresh later.',title:'AI Prize Board'}
+};
+const CAT={video:{zh:'视频',ja:'映像',en:'Video'},image:{zh:'图像',ja:'画像',en:'Image'},music:{zh:'音乐',ja:'音楽',en:'Music'},writing:{zh:'写作',ja:'文章',en:'Writing'},dev:{zh:'开发',ja:'開発',en:'Apps'},idea:{zh:'点子',ja:'アイデア',en:'Idea'},multi:{zh:'综合',ja:'総合',en:'Mixed'}};
+const REG={jp:{zh:'日本',ja:'日本',en:'Japan'},cn:{zh:'中国',ja:'中国',en:'China'},global:{zh:'海外',ja:'海外',en:'Global'}};
+const SRC={aifilmcontests:['aifilmcontests.com','https://aifilmcontests.com/'],aibetas:['AIBetas','https://www.aibetas.com/'],koubo:['公募ガイド koubo.jp','https://koubo.jp/']};
+// approximate yen value per unit, for sorting and "about" conversions only
+const RATE={JPY:1,USD:150,EUR:160,GBP:190,KRW:0.11,HKD:19,INR:1.8,CNY:21};
+const HOME={zh:'CNY',ja:'JPY',en:'USD'};
+const PAGE=40;
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const st={lang:'zh',cat:'all',reg:'all',q:'',free:false,sort:'d',shown:PAGE};
+let DATA=[],UPDATED='',FAILED=false;
+
+function pickLang(){
+ const h=location.hash.slice(1);if(T[h])return h;
+ const s=store.get('apb-lang');if(T[s])return s;
+ for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
+ return'en';
+}
+// deadlines are calendar dates in the organizer's listing; treat as end of that day, Japan time
+const endMs=d=>{if(!d)return null;const[y,m,dd]=d.split('-').map(Number);return Date.UTC(y,m-1,dd,23-9,59)};
+const left=c=>{const t=endMs(c.deadline);return t==null?null:(t-Date.now())/864e5};
+const yen=c=>c.prize_amt&&RATE[c.prize_cur]?c.prize_amt*RATE[c.prize_cur]:0;
+const loc={zh:'zh-CN',ja:'ja-JP',en:'en-US'};
+function money(v,cur,L){try{return new Intl.NumberFormat(loc[L],{style:'currency',currency:cur,maximumFractionDigits:0,notation:v>=1e5&&L!=='en'?'compact':'standard'}).format(v)}catch(e){return cur+' '+Math.round(v)}}
+function dateTxt(d,L){if(!d)return T[L].tbd;const[y,m,dd]=d.split('-').map(Number);return L==='en'?`${y}-${String(m).padStart(2,'0')}-${String(dd).padStart(2,'0')}`:`${y}/${m}/${dd}`}
+
+function chips(el,map,key){
+ const L=st.lang;
+ el.innerHTML=[['all',T[L].all],...Object.keys(map).map(k=>[k,map[k][L]])].map(([k,v])=>`<button data-k="${k}" aria-pressed="${st[key]===k}">${esc(v)}</button>`).join('');
+}
+function filtered(){
+ const L=st.lang,q=st.q.trim().toLowerCase();
+ const r=DATA.map(c=>({c,l:left(c)})).filter(({c,l})=>{
+  if(l!=null&&l<0)return false;
+  if(st.cat!=='all'&&!(c.cat||[]).includes(st.cat))return false;
+  if(st.reg!=='all'&&c.region!==st.reg)return false;
+  if(st.free&&c.free!==true)return false;
+  if(q&&!`${c.name} ${c.organizer||''} ${c.summary||''}`.toLowerCase().includes(q))return false;
+  return true;
+ });
+ return st.sort==='p'?r.sort((a,b)=>yen(b.c)-yen(a.c)||a.l-b.l):r.sort((a,b)=>(a.l??1e9)-(b.l??1e9));
+}
+function prizeHtml(c,L){
+ const t=T[L];
+ if(!c.prize_amt)return `<div class="a">${esc(t.unk)}</div>`;
+ const home=HOME[L];let sub='';
+ if(c.prize_cur!==home)sub=`<small>${esc(t.approx)} ${esc(money(yen(c)/RATE[home],home,L))}</small>`;
+ return `<div class="a">${esc(t.top)} ${esc(money(c.prize_amt,c.prize_cur,L))}</div>${sub}`;
+}
+function row({c,l},L){
+ const t=T[L];
+ let num,unit;
+ if(l==null){num='—';unit=t.tbd}else if(l<1){num='0';unit=t.today}else{num=Math.floor(l);unit=L==='en'?'days left':t.days}
+ const hot=l!=null&&l<=3,w=l==null?0:Math.min(100,l/60*100);
+ const tags=[REG[c.region]?.[L],...(c.cat||[]).map(k=>CAT[k]?.[L]),c.free?t.free:null].filter(Boolean);
+ const s=SRC[c.src]||[c.src,c.src_url];
+ const orig=c.lang!==L?` <span class="lbl">(${esc(t.orig[c.lang]||c.lang)})</span>`:'';
+ return `<li class="c">
+  <div class="d"><div class="n${hot?' hot':''}">${esc(num)}</div><div class="u">${esc(unit)}</div><div class="dt">${esc(dateTxt(c.deadline,L))}</div><div class="bar"><i style="width:${w}%"></i></div></div>
+  <div class="t"><h2><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}</a></h2>
+   ${c.organizer?`<p class="org">${esc(c.organizer)}</p>`:''}
+   ${c.summary?`<p>${esc(c.summary)}${orig}</p>`:''}
+   ${c.prize_text?`<p><span class="lbl">${esc(t.prize)}：</span>${esc(c.prize_text)}</p>`:''}
+   ${c.elig?`<p><span class="lbl">${esc(t.elig)}：</span>${esc(c.elig)}</p>`:''}
+   ${c.tools?`<p><span class="lbl">${esc(t.tools)}：</span>${esc(c.tools)}</p>`:''}
+   <div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+   <p class="more">${esc(t.detail)}：<a href="${esc(safeUrl(c.src_url))}" target="_blank" rel="noopener">${esc(s[0])}</a></p></div>
+  <div class="p">${prizeHtml(c,L)}</div>
+ </li>`;
+}
+function render(){
+ const L=st.lang,t=T[L];
+ document.documentElement.lang=L==='zh'?'zh-CN':L;
+ document.title=t.title;
+ $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
+ $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);
+ $('freeL').textContent=t.freeL;$('sD').textContent=t.sD;$('sP').textContent=t.sP;$('sort').setAttribute('aria-label',t.sD+' / '+t.sP);
+ $('warn').textContent=t.warn;$('srcH').textContent=t.srcH;$('moreBtn').textContent=t.more;
+ for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
+ chips($('cats'),CAT,'cat');chips($('regs'),REG,'reg');
+ $('src').innerHTML=Object.values(SRC).map(([n,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join('');
+ if(FAILED){$('list').innerHTML=`<li class="empty">${esc(t.fail)}</li>`;return}
+ if(!DATA.length){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
+ const open=DATA.map(c=>({c,l:left(c)})).filter(x=>x.l==null||x.l>=0);
+ const wk=open.filter(x=>x.l!=null&&x.l<=7).length;
+ const pool=open.reduce((s,x)=>s+yen(x.c),0)/RATE[HOME[L]];
+ const upd=UPDATED?UPDATED.slice(0,16).replace('T',' '):'';
+ $('stats').innerHTML=`<div><b>${open.length}</b>${esc(t.open)}</div><div><b>${wk}</b>${esc(t.week)}</div><div><b>${esc(money(pool,HOME[L],L))}</b>${esc(t.pool)}</div>${upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:''}`;
+ const nx=open.filter(x=>x.l!=null).sort((a,b)=>a.l-b.l)[0];
+ $('next').innerHTML=nx?`<p class="k">${esc(t.next)}</p><p class="big">${nx.l<1?'0':Math.floor(nx.l)}<span>${esc(nx.l<1?t.today:t.days)}</span></p><p class="nm">${esc(nx.c.name)}</p><p class="pz">${nx.c.prize_amt?`<span class="hl">${esc(t.top)} ${esc(money(nx.c.prize_amt,nx.c.prize_cur,L))}</span> · `:''}${esc(dateTxt(nx.c.deadline,L))}</p>`:'';
+ const rows=filtered();
+ $('count').textContent=t.count(rows.length);
+ $('list').innerHTML=rows.length?rows.slice(0,st.shown).map(r=>row(r,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
+ $('pager').hidden=rows.length<=st.shown;
+}
+function setLang(l){st.lang=l;store.set('apb-lang',l);if(location.hash.slice(1)!==l)history.replaceState(null,'','#'+l);render()}
+const reset=()=>{st.shown=PAGE;render()};
+document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.cat=b.dataset.k;reset()}});
+$('regs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.reg=b.dataset.k;reset()}});
+$('q').addEventListener('input',e=>{st.q=e.target.value;reset()});
+$('free').addEventListener('change',e=>{st.free=e.target.checked;reset()});
+$('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
+$('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
+st.lang=pickLang();render();
+fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{DATA=Array.isArray(d.contests)?d.contests:[];UPDATED=String(d.updated||'');render()}).catch(()=>{FAILED=true;render()});
+setInterval(render,300000);
+}
+</script>
+</body>
+</html>
