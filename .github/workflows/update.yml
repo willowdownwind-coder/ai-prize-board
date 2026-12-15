@@ -30,20 +30,34 @@ jobs:
           path: collector/.cache
           key: pages-${{ github.run_id }}
           restore-keys: pages-
+      - name: Install Claude SDK
+        run: pip install --quiet anthropic
+      # The two AI steps use the ANTHROPIC_API_KEY repository secret; without it they do nothing.
+      # Repository variable APB_MODEL picks the model (default claude-opus-5-5).
+      - name: Read press releases (Claude)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          APB_MODEL: ${{ vars.APB_MODEL }}
+        run: python3 collector/enrich.py pr
       - name: Collect contests
         run: python3 collector/collect.py --out data/contests.json
+      - name: Translate listings (Claude)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          APB_MODEL: ${{ vars.APB_MODEL }}
+        run: python3 collector/enrich.py translate
       - name: Commit data
         run: |
           git config user.name "contest-bot"
           git config user.email "contest-bot@users.noreply.github.com"
-          git add data/contests.json
+          git add data/contests.json data/pr_cache.json data/i18n.json
           git diff --cached --quiet || git commit -m "Update contests $(date -u +%F)"
           git push || true
       - name: Build site
         run: |
           mkdir -p _site/data
           cp index.html _site/
-          cp data/contests.json _site/data/
+          cp data/contests.json data/i18n.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

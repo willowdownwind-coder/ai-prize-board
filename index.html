@@ -63,6 +63,7 @@ li.c{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) minmax(0,14e
 .t .org{font-size:14px;color:var(--mute);margin:0 0 6px}
 .t p{margin:3px 0;font-size:15px}
 .t .lbl{color:var(--mute)}
+.t .mt{border:0;background:none;padding:4px 0;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .t .more{font-size:14px;color:var(--mute)}
 .t .more a{color:inherit}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -123,13 +124,13 @@ footer a{color:inherit}
 <script>
 {
 const T={
- zh:{brand:'AI赏金榜',tag:'AI比赛与奖金情报汇总',h1:'正在征集的AI比赛，按截止时间排好了',lede:'每天自动从中国、日本和海外的比赛信息源收集AI视频、图像、音乐、写作和开发类比赛。点名称直达主办方报名页。',open:'个比赛正在征集',week:'个7天内截止',pool:'奖金合计（约）',upd:'更新于',next:'下一个截止',days:'天',today:'今天截止',tbd:'截止待定',all:'全部',q:'搜索比赛名称、主办方',freeL:'只看免费参加',sD:'按截止时间',sP:'按奖金高低',count:n=>`共 ${n} 项`,none:'没有符合条件的比赛',more:'显示更多',warn:'信息由程序从公开页面自动整理，可能有误或已变更。报名前请务必以主办方官网为准。',srcH:'信息来源',elig:'资格',prize:'奖金',tools:'工具',free:'免费参加',detail:'详情来源',orig:{zh:'中文原文',ja:'日文原文',en:'英文原文'},unk:'奖金见官网',top:'奖金',approx:'约',load:'正在读取比赛数据…',fail:'数据读取失败，请稍后刷新。',title:'AI赏金榜｜AI比赛与奖金情报汇总'},
- ja:{brand:'AIコンテストナビ',tag:'生成AIコンテスト・賞金情報まとめ',h1:'募集中の生成AIコンテストを締切順に',lede:'日本・中国・海外のコンテスト情報源から、AI映像・画像・音楽・文章・開発のコンテストを毎日自動で集めています。名前をタップすると主催者の応募ページへ移動します。',open:'件が募集中',week:'件が7日以内に締切',pool:'賞金合計（概算）',upd:'更新',next:'次の締切',days:'日',today:'本日締切',tbd:'締切未定',all:'すべて',q:'コンテスト名・主催者で検索',freeL:'参加無料のみ',sD:'締切が近い順',sP:'賞金が高い順',count:n=>`${n}件`,none:'条件に合うコンテストはありません',more:'もっと見る',warn:'公開ページからプログラムで自動整理した情報です。誤りや変更の可能性があるため、応募前に必ず主催者の公式ページをご確認ください。',srcH:'情報源',elig:'応募資格',prize:'賞',tools:'ツール',free:'参加無料',detail:'掲載元',orig:{zh:'中国語原文',ja:'日本語原文',en:'英語原文'},unk:'賞金は公式参照',top:'賞金',approx:'約',load:'コンテスト情報を読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',title:'AIコンテストナビ｜生成AIコンテスト・賞金情報まとめ'},
- en:{brand:'AI Prize Board',tag:'Open AI contests and prizes, in one list',h1:'Open AI contests, sorted by deadline',lede:'Collected daily from contest listings in China, Japan and worldwide: AI video, image, music, writing and app contests. Tap a name to go to the organizer’s entry page.',open:'contests open',week:'close within 7 days',pool:'in prizes (approx.)',upd:'Updated',next:'Next deadline',days:'days',today:'Closes today',tbd:'Deadline TBD',all:'All',q:'Search name or organizer',freeL:'Free to enter only',sD:'Deadline soonest',sP:'Biggest prize',count:n=>`${n} contests`,none:'No contests match',more:'Show more',warn:'Compiled automatically from public pages; details may be wrong or out of date. Always check the organizer’s official page before entering.',srcH:'Sources',elig:'Eligibility',prize:'Prize',tools:'Tools',free:'Free entry',detail:'Listed on',orig:{zh:'in Chinese',ja:'in Japanese',en:'in English'},unk:'Prize on official site',top:'Prize',approx:'≈',load:'Loading contests…',fail:'Could not load contests. Please refresh later.',title:'AI Prize Board'}
+ zh:{brand:'AI赏金榜',tag:'AI比赛与奖金情报汇总',h1:'正在征集的AI比赛，按截止时间排好了',lede:'每天自动从中国、日本和海外的比赛信息源收集AI视频、图像、音乐、写作和开发类比赛。点名称直达主办方报名页。',open:'个比赛正在征集',week:'个7天内截止',pool:'奖金合计（约）',upd:'更新于',next:'下一个截止',days:'天',today:'今天截止',tbd:'截止待定',all:'全部',q:'搜索比赛名称、主办方',freeL:'只看免费参加',sD:'按截止时间',sP:'按奖金高低',count:n=>`共 ${n} 项`,none:'没有符合条件的比赛',more:'显示更多',warn:'信息由程序从公开页面自动整理，可能有误或已变更。报名前请务必以主办方官网为准。外文比赛的名称和介绍由AI自动翻译，仅供参考。',srcH:'信息来源',elig:'资格',prize:'奖金',tools:'工具',free:'免费参加',detail:'详情来源',orig:{zh:'中文原文',ja:'日文原文',en:'英文原文'},mt:'AI翻译 · 看原文',showTr:'看译文',unk:'奖金见官网',top:'奖金',approx:'约',load:'正在读取比赛数据…',fail:'数据读取失败，请稍后刷新。',title:'AI赏金榜｜AI比赛与奖金情报汇总'},
+ ja:{brand:'AIコンテストナビ',tag:'生成AIコンテスト・賞金情報まとめ',h1:'募集中の生成AIコンテストを締切順に',lede:'日本・中国・海外のコンテスト情報源から、AI映像・画像・音楽・文章・開発のコンテストを毎日自動で集めています。名前をタップすると主催者の応募ページへ移動します。',open:'件が募集中',week:'件が7日以内に締切',pool:'賞金合計（概算）',upd:'更新',next:'次の締切',days:'日',today:'本日締切',tbd:'締切未定',all:'すべて',q:'コンテスト名・主催者で検索',freeL:'参加無料のみ',sD:'締切が近い順',sP:'賞金が高い順',count:n=>`${n}件`,none:'条件に合うコンテストはありません',more:'もっと見る',warn:'公開ページからプログラムで自動整理した情報です。誤りや変更の可能性があるため、応募前に必ず主催者の公式ページをご確認ください。外国語のコンテスト名と紹介文はAIによる自動翻訳です。',srcH:'情報源',elig:'応募資格',prize:'賞',tools:'ツール',free:'参加無料',detail:'掲載元',orig:{zh:'中国語原文',ja:'日本語原文',en:'英語原文'},mt:'AI翻訳・原文を表示',showTr:'翻訳を表示',unk:'賞金は公式参照',top:'賞金',approx:'約',load:'コンテスト情報を読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',title:'AIコンテストナビ｜生成AIコンテスト・賞金情報まとめ'},
+ en:{brand:'AI Prize Board',tag:'Open AI contests and prizes, in one list',h1:'Open AI contests, sorted by deadline',lede:'Collected daily from contest listings in China, Japan and worldwide: AI video, image, music, writing and app contests. Tap a name to go to the organizer’s entry page.',open:'contests open',week:'close within 7 days',pool:'in prizes (approx.)',upd:'Updated',next:'Next deadline',days:'days',today:'Closes today',tbd:'Deadline TBD',all:'All',q:'Search name or organizer',freeL:'Free to enter only',sD:'Deadline soonest',sP:'Biggest prize',count:n=>`${n} contests`,none:'No contests match',more:'Show more',warn:'Compiled automatically from public pages; details may be wrong or out of date. Always check the organizer’s official page before entering. Names and descriptions in other languages are translated by AI.',srcH:'Sources',elig:'Eligibility',prize:'Prize',tools:'Tools',free:'Free entry',detail:'Listed on',orig:{zh:'in Chinese',ja:'in Japanese',en:'in English'},mt:'AI-translated · Show original',showTr:'Show translation',unk:'Prize on official site',top:'Prize',approx:'≈',load:'Loading contests…',fail:'Could not load contests. Please refresh later.',title:'AI Prize Board'}
 };
 const CAT={video:{zh:'视频',ja:'映像',en:'Video'},image:{zh:'图像',ja:'画像',en:'Image'},music:{zh:'音乐',ja:'音楽',en:'Music'},writing:{zh:'写作',ja:'文章',en:'Writing'},dev:{zh:'开发',ja:'開発',en:'Apps'},idea:{zh:'点子',ja:'アイデア',en:'Idea'},multi:{zh:'综合',ja:'総合',en:'Mixed'}};
 const REG={jp:{zh:'日本',ja:'日本',en:'Japan'},cn:{zh:'中国',ja:'中国',en:'China'},global:{zh:'海外',ja:'海外',en:'Global'}};
-const SRC={aifilmcontests:['aifilmcontests.com','https://aifilmcontests.com/'],aibetas:['AIBetas','https://www.aibetas.com/'],koubo:['公募ガイド koubo.jp','https://koubo.jp/'],koubodatabase:['公募データベース','https://www.koubodatabase.com/'],compenavi:['コンペナビ','https://compe.sterfield.jp/'],dle:['デジタルコンテスト（学生向け）','https://dle.or.jp/contests/']};
+const SRC={aifilmcontests:['aifilmcontests.com','https://aifilmcontests.com/'],aibetas:['AIBetas','https://www.aibetas.com/'],koubo:['公募ガイド koubo.jp','https://koubo.jp/'],koubodatabase:['公募データベース','https://www.koubodatabase.com/'],compenavi:['コンペナビ','https://compe.sterfield.jp/'],dle:['デジタルコンテスト（学生向け）','https://dle.or.jp/contests/'],prtimes:['PR TIMES','https://prtimes.jp/']};
 // approximate yen value per unit, for sorting and "about" conversions only
 const RATE={JPY:1,USD:150,EUR:160,GBP:190,KRW:0.11,HKD:19,INR:1.8,CNY:21};
 const HOME={zh:'CNY',ja:'JPY',en:'USD'};
@@ -140,7 +141,14 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const st={lang:'zh',cat:'all',reg:'all',q:'',free:false,sort:'d',shown:PAGE};
-let DATA=[],UPDATED='',FAILED=false;
+let DATA=[],UPDATED='',FAILED=false,I18N={};
+const ORIG=new Set();// ids the visitor switched back to the original text
+// fields in the visitor's language: AI translation when there is one, else the organizer's original
+function tx(c,L){
+ const x=c.lang!==L&&!ORIG.has(c.id)&&I18N[c.id]&&I18N[c.id][L];
+ return{name:x&&x.name||c.name,summary:x&&x.summary||c.summary,prize_text:x&&x.prize_text||c.prize_text,elig:x&&x.elig||c.elig,
+  mt:!!x,can:c.lang!==L&&!!(I18N[c.id]&&I18N[c.id][L])};
+}
 
 function pickLang(){
  const h=location.hash.slice(1);if(T[h])return h;
@@ -167,7 +175,8 @@ function filtered(){
   if(st.cat!=='all'&&!(c.cat||[]).includes(st.cat))return false;
   if(st.reg!=='all'&&c.region!==st.reg)return false;
   if(st.free&&c.free!==true)return false;
-  if(q&&!`${c.name} ${c.organizer||''} ${c.summary||''}`.toLowerCase().includes(q))return false;
+  const x=I18N[c.id]&&I18N[c.id][L]||{};
+  if(q&&!`${c.name} ${c.organizer||''} ${c.summary||''} ${x.name||''} ${x.summary||''}`.toLowerCase().includes(q))return false;
   return true;
  });
  return st.sort==='p'?r.sort((a,b)=>yen(b.c)-yen(a.c)||a.l-b.l):r.sort((a,b)=>(a.l??1e9)-(b.l??1e9));
@@ -187,14 +196,17 @@ function row({c,l},L){
  const tags=[REG[c.region]?.[L],...(c.cat||[]).map(k=>CAT[k]?.[L]),c.free?t.free:null].filter(Boolean);
  let host='';try{host=new URL(c.src_url).hostname.replace(/^www\./,'')}catch(e){}
  const s=SRC[c.src]||[host||c.src,c.src_url];
- const orig=c.lang!==L?` <span class="lbl">(${esc(t.orig[c.lang]||c.lang)})</span>`:'';
+ const v=tx(c,L);
+ const orig=v.mt?` <button class="mt" data-id="${esc(c.id)}">${esc(t.mt)}</button>`
+  :v.can?` <button class="mt" data-id="${esc(c.id)}">${esc(t.orig[c.lang]||c.lang)} · ${esc(t.showTr)}</button>`
+  :c.lang!==L?` <span class="lbl">(${esc(t.orig[c.lang]||c.lang)})</span>`:'';
  return `<li class="c">
   <div class="d"><div class="n${hot?' hot':''}">${esc(num)}</div><div class="u">${esc(unit)}</div><div class="dt">${esc(dateTxt(c.deadline,L))}</div><div class="bar"><i style="width:${w}%"></i></div></div>
-  <div class="t"><h2><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}</a></h2>
+  <div class="t"><h2><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener"${v.mt?` title="${esc(c.name)}"`:''}>${esc(v.name)}</a></h2>
    ${c.organizer?`<p class="org">${esc(c.organizer)}</p>`:''}
-   ${c.summary?`<p>${esc(c.summary)}${orig}</p>`:''}
-   ${c.prize_text?`<p><span class="lbl">${esc(t.prize)}：</span>${esc(c.prize_text)}</p>`:''}
-   ${c.elig?`<p><span class="lbl">${esc(t.elig)}：</span>${esc(c.elig)}</p>`:''}
+   ${v.summary?`<p>${esc(v.summary)}${orig}</p>`:orig?`<p>${orig}</p>`:''}
+   ${v.prize_text?`<p><span class="lbl">${esc(t.prize)}：</span>${esc(v.prize_text)}</p>`:''}
+   ${v.elig?`<p><span class="lbl">${esc(t.elig)}：</span>${esc(v.elig)}</p>`:''}
    ${c.tools?`<p><span class="lbl">${esc(t.tools)}：</span>${esc(c.tools)}</p>`:''}
    <div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
    <p class="more">${esc(t.detail)}：<a href="${esc(safeUrl(c.src_url))}" target="_blank" rel="noopener">${esc(s[0])}</a></p></div>
@@ -220,7 +232,7 @@ function render(){
  const upd=UPDATED?UPDATED.slice(0,16).replace('T',' '):'';
  $('stats').innerHTML=`<div><b>${open.length}</b>${esc(t.open)}</div><div><b>${wk}</b>${esc(t.week)}</div><div><b>${esc(money(pool,HOME[L],L))}</b>${esc(t.pool)}</div>${upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:''}`;
  const nx=open.filter(x=>x.l!=null).sort((a,b)=>a.l-b.l)[0];
- $('next').innerHTML=nx?`<p class="k">${esc(t.next)}</p><p class="big">${nx.l<1?'0':Math.floor(nx.l)}<span>${esc(nx.l<1?t.today:t.days)}</span></p><p class="nm">${esc(nx.c.name)}</p><p class="pz">${nx.c.prize_amt?`<span class="hl">${esc(t.top)} ${esc(money(nx.c.prize_amt,nx.c.prize_cur,L))}</span> · `:''}${esc(dateTxt(nx.c.deadline,L))}</p>`:'';
+ $('next').innerHTML=nx?`<p class="k">${esc(t.next)}</p><p class="big">${nx.l<1?'0':Math.floor(nx.l)}<span>${esc(nx.l<1?t.today:t.days)}</span></p><p class="nm">${esc(tx(nx.c,L).name)}</p><p class="pz">${nx.c.prize_amt?`<span class="hl">${esc(t.top)} ${esc(money(nx.c.prize_amt,nx.c.prize_cur,L))}</span> · `:''}${esc(dateTxt(nx.c.deadline,L))}</p>`:'';
  const rows=filtered();
  $('count').textContent=t.count(rows.length);
  $('list').innerHTML=rows.length?rows.slice(0,st.shown).map(r=>row(r,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
@@ -235,9 +247,11 @@ $('q').addEventListener('input',e=>{st.q=e.target.value;reset()});
 $('free').addEventListener('change',e=>{st.free=e.target.checked;reset()});
 $('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
 $('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+$('list').addEventListener('click',e=>{const b=e.target.closest('button.mt');if(!b)return;const id=b.dataset.id;ORIG.has(id)?ORIG.delete(id):ORIG.add(id);render()});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
 st.lang=pickLang();render();
 fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{DATA=Array.isArray(d.contests)?d.contests:[];UPDATED=String(d.updated||'');render()}).catch(()=>{FAILED=true;render()});
+fetch('data/i18n.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{I18N=d&&typeof d==='object'?d:{};render()}).catch(()=>{});
 setInterval(render,300000);
 }
 </script>

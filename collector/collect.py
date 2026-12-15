@@ -9,6 +9,7 @@ Sources (each respects its robots.txt; pages are cached and fetched ~1/sec):
   - koubodatabase.com   (Japanese contests; WordPress search feed -> detail pages)
   - compe.sterfield.jp  (コンペナビ; WordPress REST search -> detail pages)
   - dle.or.jp           (student contests; WordPress REST "contests" type)
+  - prtimes.jp          (press releases judged by Claude in enrich.py; read from data/pr_cache.json)
 
 Usage: python3 collect.py [--out ../data/contests.json] [--cache .cache] [--today YYYY-MM-DD]
 """
@@ -452,6 +453,27 @@ def src_dle(f, today):
     return out
 
 
+def pr_rows(path, today):
+    if not os.path.exists(path):
+        return []
+    out = []
+    for page, r in json.load(open(path, encoding="utf-8")).items():
+        if not (r.get("is_open_call") and r.get("ai") != "none" and r.get("name")):
+            continue
+        end = jp_date_any(r.get("deadline") or "") or (r.get("deadline") or "")[:10]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", end) or end < today:
+            continue
+        row = jp_row("prtimes", page, r["name"], end, r.get("summary") or "",
+                     org=r.get("organizer") or r.get("publisher"), url=r.get("entry_url") or page,
+                     prize=r.get("prize") or None, elig=r.get("eligibility") or None,
+                     summary=r.get("summary") or None, focus=r.get("ai") == "focus",
+                     cat=[c for c in r.get("categories") or [] if c != "multi"] or ["multi"],
+                     free={"yes": True, "no": False}.get(r.get("free")))
+        out.append(row)
+    print(f"prtimes: {len(out)} open AI contests from press releases", file=sys.stderr)
+    return out
+
+
 def norm_key(s):
     return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s or "").lower())
 
@@ -480,6 +502,9 @@ def main():
                 r.setdefault("src", "manual")
                 r.setdefault("src_url", r.get("url"))
                 rows.insert(0, r)
+    # contest calls found in press releases by enrich.py (Claude-judged); after the listing sites,
+    # so a structured listing wins a duplicate and the release only fills its gaps
+    rows += pr_rows(os.path.join(os.path.dirname(os.path.abspath(a.out)), "pr_cache.json"), a.today)
     # de-duplicate by normalised name + deadline, keep the first (sources are ordered by detail quality)
     uniq = []
     for r in rows:

@@ -6,6 +6,9 @@ A trilingual list of open AI contests (video, image, music, writing, apps), coll
 
 - `index.html` — the site. Reads `data/contests.json`. Picks Chinese, Japanese or English from the browser language; `#zh`, `#ja`, `#en` force one.
 - `collector/collect.py` — the collector (Python 3, standard library only). Writes `data/contests.json`.
+- `collector/enrich.py` — the two AI steps (needs the `anthropic` package and an API key; does nothing without a key):
+  - `enrich.py pr` reads Japanese press releases on PR TIMES and asks Claude whether each one is an open AI contest call; the answers are kept in `data/pr_cache.json`, so each release is judged once.
+  - `enrich.py translate` translates each contest's name, summary, prize and eligibility into the other two languages; kept in `data/i18n.json` and redone only when the text changes.
 - `data/manual.json` — optional hand-curated entries (same fields as collected ones), merged in on every run.
 - `.github/workflows/update.yml` — runs the collector every day at 06:17 JST and publishes the site to GitHub Pages.
 
@@ -19,13 +22,18 @@ A trilingual list of open AI contests (video, image, music, writing, apps), coll
 | koubodatabase.com | Japanese contests | WordPress search feed → contest pages |
 | compe.sterfield.jp (コンペナビ) | Japanese contests | WordPress REST search → contest pages |
 | dle.or.jp | Japanese student contests | WordPress REST `contests` type |
+| prtimes.jp | Japanese press releases | keyword searches → headline filter → Claude decides "open AI contest call?" and extracts name, deadline, prize, entry link |
 
 The collector identifies itself, caches pages for 20 hours and fetches about one page per second per source. It skips paths that robots.txt disallows (for example koubo.jp's `/contest/list?*` search pages).
 
 ## Run locally
 
 ```
-python3 collector/collect.py            # all sources
+export ANTHROPIC_API_KEY=...            # optional; without it the AI steps are skipped
+pip install anthropic
+python3 collector/enrich.py pr          # press releases -> data/pr_cache.json
+python3 collector/collect.py            # all sources (+ open calls from pr_cache.json)
+python3 collector/enrich.py translate   # -> data/i18n.json
 python3 collector/collect.py --only aibetas
 python3 -m http.server                  # then open http://localhost:8000
 ```
@@ -35,8 +43,11 @@ python3 -m http.server                  # then open http://localhost:8000
 1. Push this folder to a GitHub repository.
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Actions → "Update contests" → Run workflow. After that it runs every morning.
+4. For press releases and translation: Settings → Secrets and variables → Actions → New repository secret `ANTHROPIC_API_KEY` (a key from console.anthropic.com; API use is billed separately from a Claude subscription).
+   Optional: a repository variable `APB_MODEL` to choose the model (default `claude-opus-5-5`; `claude-haiku-5-5` costs about 1/40 as much).
 
 ## Known gaps
 
-- Contest text is shown in its original language; the interface, categories, dates and prize amounts are translated.
-- Japanese coverage depends on koubo.jp's category pages (about the newest 50 per category). Press releases (PR TIMES) need a human or an AI to judge whether they are open calls, so they go into `data/manual.json` after review.
+- Without an API key, contest text is shown in its original language (the interface, categories, dates and prize amounts are still translated). Translations are machine translations; each card links back to the original text.
+- Press-release judgements come from a model and can be wrong; anything it marks as open is shown with the release as its source. At most 40 new releases are judged per run, so the first few runs work through the backlog.
+- Japanese coverage otherwise depends on koubo.jp's category pages (about the newest 50 per category).
