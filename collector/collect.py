@@ -6,10 +6,13 @@ Sources (each respects its robots.txt; pages are cached and fetched ~1/sec):
   - aifilmcontests.com  (worldwide AI film contests; schema.org Event JSON-LD)
   - www.aibetas.com     (Chinese AIGC contests; WordPress REST API with ACF fields)
   - koubo.jp            (Japanese contests; category pages -> detail pages, AI-related only)
+  - koubodatabase.com   (Japanese contests; WordPress search feed -> detail pages)
+  - compe.sterfield.jp  (コンペナビ; WordPress REST search -> detail pages)
+  - dle.or.jp           (student contests; WordPress REST "contests" type)
 
 Usage: python3 collect.py [--out ../data/contests.json] [--cache .cache] [--today YYYY-MM-DD]
 """
-import argparse, datetime as dt, hashlib, html, json, os, re, sys, time, urllib.request, urllib.error
+import argparse, datetime as dt, hashlib, html, json, os, re, sys, time, unicodedata, urllib.request, urllib.error
 
 UA = "Mozilla/5.0 (compatible; AIPrizeBoardBot/0.1; contest index, links to organizers)"
 JST = dt.timezone(dt.timedelta(hours=9))
@@ -287,8 +290,170 @@ def src_koubo(f, today):
     return out
 
 
+# ---------- shared helpers for Japanese listing sites ----------
+JP_CAT = [("動画|映像|ムービー|ＣＭ|CM|アニメ|ショートドラマ|MV", "video"), ("イラスト|画像|アート|ポスター|デザイン|写真|フォト|漫画|マンガ|絵", "image"),
+          ("音楽|作曲|楽曲|歌", "music"), ("小説|文章|作文|川柳|エッセイ|脚本|原作|シナリオ|俳句|短歌", "writing"),
+          ("アプリ|開発|プログラミング|エージェント|ハッカソン|データ|プロコン|コンペティション（DS|DS", "dev"), ("アイデア|アイディア|企画|ビジネス|提案", "idea")]
+
+
+def jp_cats(s):
+    return [c for pat, c in JP_CAT if re.search(pat, s or "")] or ["multi"]
+
+
+def ai_judge(title, own):
+    """(include, focus): focus = AI is the point (in the title or an AI category); else AI merely allowed."""
+    ai_title = bool(AI_RE.search(title))
+    ai_section = bool(AI_SECTION_RE.search(own[:8000]))
+    if ai_title or ai_section:
+        return True, True
+    ok = bool(AI_OK_RE.search(own[:8000])) and not AI_BAN_RE.search(own[:8000])
+    return ok, False
+
+
+def lab(t, *labels):
+    """Value on the line after a label line ('<label>\\n<value>'), or after '<label>：'."""
+    for l in labels:
+        m = re.search(r"\n" + l + r"\s*(?:\n|：|:)\s*([^\n]+)", t)
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+    return None
+
+
+def jp_date_any(s):
+    m = re.search(r"(\d{4})\s*[年/.]\s*(\d{1,2})\s*[月/.]\s*(\d{1,2})", s or "")
+    return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else None
+
+
+def jp_row(src, page, name, end, text, region="jp", **kw):
+    prize = kw.get("prize")
+    amt, cur = parse_prize(prize or "")
+    return {
+        "src": src, "src_url": page, "region": region, "name": name.strip(),
+        "organizer": clip(kw.get("org"), 80) if kw.get("org") else None,
+        "url": kw.get("url") or page, "deadline": end, "time": None,
+        "cat": kw.get("cat") or jp_cats(name + " " + (kw.get("summary") or text[:300])), "lang": "ja",
+        "prize_text": clip(prize, 200) if prize else None, "prize_amt": amt, "prize_cur": cur,
+        "elig": clip(kw.get("elig"), 160) if kw.get("elig") else None, "tools": None,
+        "free": kw.get("free"), "summary": clip(kw.get("summary"), 240) if kw.get("summary") else None,
+        "ai_focus": kw.get("focus"),
+    }
+
+
+# ---------- source: 公募データベース (koubodatabase.com) ----------
+def src_kdb(f, today):
+    links = {}
+    for q in ("AI", "生成AI"):
+        for p in range(1, 6):
+            x = f.get(f"https://www.koubodatabase.com/?s={urllib.request.quote(q)}&feed=rss2&paged={p}")
+            items = re.findall(r"<item>.*?<title>([^<]*)</title>.*?<link>([^<]*)</link>", x, re.S)
+            if not items:
+                break
+            for t, l in items:
+                links[l.strip()] = html.unescape(t)
+    out = []
+    for l, t in links.items():
+        m = re.search(r"【(\d{4})年(\d{1,2})月(\d{1,2})日締切】", t)
+        if not m:
+            continue
+        end = f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        if end < today:
+            continue
+        h = f.get(l)
+        if not h:
+            continue
+        txt = "\n" + text_of(h)
+        name = re.sub(r"【[^】]*締切】", "", t).strip()
+        k = txt.find("\n賞名")
+        own = txt[k:k + 8000] if k >= 0 else txt
+        inc, focus = ai_judge(name, own)
+        if not inc:
+            continue
+        off = re.search(r'href="(https?://(?!www\.koubodatabase\.com)[^"]+)"[^>]*>\s*公式サイトで詳細を見る', h)
+        out.append(jp_row("koubodatabase", l, name, end, own,
+                          org=lab(own, "主催"), prize=lab(own, "賞・賞金", "賞金", "賞"), elig=lab(own, "応募資格"),
+                          summary=lab(own, "募集内容"), url=off.group(1) if off else None, focus=focus))
+    print(f"koubodatabase: {len(out)} AI-related open", file=sys.stderr)
+    return out
+
+
+# ---------- source: コンペナビ (compe.sterfield.jp) ----------
+def src_ster(f, today):
+    posts = {}
+    for q in ("AI", "生成AI"):
+        for p in range(1, 4):
+            raw = f.get(f"https://compe.sterfield.jp/wp-json/wp/v2/posts?search={urllib.request.quote(q)}&per_page=50&page={p}&_fields=link,title,date")
+            try:
+                items = json.loads(raw) if raw else []
+            except Exception:
+                items = []
+            if not isinstance(items, list) or not items:
+                break
+            for x in items:
+                if x["date"][:10] >= str(int(today[:4]) - 1) + today[4:]:  # posted within the last year
+                    posts[x["link"]] = html.unescape(x["title"]["rendered"])
+    out = []
+    for l, name in posts.items():
+        h = f.get(l)
+        if not h:
+            continue
+        txt = "\n" + text_of(h)
+        end = jp_date_any(lab(txt, "締切") or "")
+        if not end or end < today:
+            continue
+        k = txt.find("\nコンペの概要")
+        own = txt[k:k + 8000] if k >= 0 else txt
+        inc, focus = ai_judge(name, own)
+        if not inc:
+            continue
+        top = re.search(r"\n最高賞金\s*\n([^\n]+)", txt)
+        prize = lab(own, "賞")
+        if prize and prize.startswith("最高賞金"):
+            m = re.search(r"\n最高賞金\s*\n[^\n]+\n([^\n]+)", own)
+            prize = m.group(1) if m else None
+        if top:
+            prize = ("最高賞金 " + top.group(1).replace(" ", "") + (" / " + prize if prize else ""))
+        out.append(jp_row("compenavi", l, re.sub(r"(募集中|が\d+月\d+日.*|開催)$", "", name), end, own,
+                          prize=prize, elig=lab(own, "参加資格", "応募資格"), org=lab(own, "主催"),
+                          summary=own[len("\nコンペの概要"):].strip().split("\n")[0] if k >= 0 else None, focus=focus))
+    print(f"compenavi: {len(out)} AI-related open", file=sys.stderr)
+    return out
+
+
+# ---------- source: 学生向けデジタルコンテスト (dle.or.jp) ----------
+def src_dle(f, today):
+    posts = {}
+    for q in ("AI", "生成AI", "人工知能"):
+        raw = f.get(f"https://dle.or.jp/wp-json/wp/v2/contests?per_page=50&search={urllib.request.quote(q)}&_fields=link,title,date")
+        try:
+            items = json.loads(raw) if raw else []
+        except Exception:
+            items = []
+        for x in items if isinstance(items, list) else []:
+            if x["date"][:10] >= str(int(today[:4]) - 1) + today[4:]:
+                posts[x["link"]] = html.unescape(x["title"]["rendered"])
+    out = []
+    for l, name in posts.items():
+        h = f.get(l)
+        if not h:
+            continue
+        txt = "\n" + text_of(h)
+        ds = [jp_date_any(m.group(1)) for m in re.finditer(r"締切[^：:\n]{0,4}[：:]\s*([^\n)）]+)", txt)]
+        ds = [d for d in ds if d]
+        end = jp_date_any(lab(txt, "締切") or "") or (max(ds) if ds else None)
+        if not end or end < today:
+            continue
+        inc, focus = ai_judge(name, txt)
+        if not inc:
+            continue
+        elig = lab(txt, "参加資格", "応募資格", "対象")
+        out.append(jp_row("dle", l, name, end, txt, prize=lab(txt, "賞", "賞金"), org=lab(txt, "主催"),
+                          elig=elig or "学生", focus=focus))
+    print(f"dle: {len(out)} AI-related open", file=sys.stderr)
+    return out
+
+
 def norm_key(s):
-    return re.sub(r"[\W_]+", "", (s or "").lower())
+    return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s or "").lower())
 
 
 def main():
@@ -297,10 +462,10 @@ def main():
     ap.add_argument("--out", default=os.path.join(here, "..", "data", "contests.json"))
     ap.add_argument("--cache", default=os.path.join(here, ".cache"))
     ap.add_argument("--today", default=dt.datetime.now(JST).date().isoformat())
-    ap.add_argument("--only", default="afc,aibetas,koubo")
+    ap.add_argument("--only", default="afc,aibetas,koubo,kdb,ster,dle")
     a = ap.parse_args()
     f = Fetcher(a.cache)
-    srcs = {"afc": src_afc, "aibetas": src_aibetas, "koubo": src_koubo}
+    srcs = {"afc": src_afc, "aibetas": src_aibetas, "koubo": src_koubo, "kdb": src_kdb, "ster": src_ster, "dle": src_dle}
     rows = []
     for k in a.only.split(","):
         try:
@@ -316,12 +481,19 @@ def main():
                 r.setdefault("src_url", r.get("url"))
                 rows.insert(0, r)
     # de-duplicate by normalised name + deadline, keep the first (sources are ordered by detail quality)
-    seen, uniq = set(), []
+    uniq = []
     for r in rows:
-        key = (norm_key(r["name"]), r["deadline"])
-        if key in seen:
+        k = norm_key(r["name"])
+        dup = next((u for u in uniq if u["deadline"] == r["deadline"] and
+                    (k[:10] == norm_key(u["name"])[:10] or k in norm_key(u["name"]) or norm_key(u["name"]) in k)), None)
+        if dup:
+            dup.setdefault("also", []).append({"src": r["src"], "src_url": r["src_url"]})
+            for fld in ("prize_text", "prize_amt", "prize_cur", "organizer", "elig", "summary"):
+                if not dup.get(fld) and r.get(fld):
+                    dup[fld] = r[fld]
+                    if fld == "prize_text":
+                        dup["prize_amt"], dup["prize_cur"] = r.get("prize_amt"), r.get("prize_cur")
             continue
-        seen.add(key)
         r["id"] = hashlib.sha1((r["src_url"]).encode()).hexdigest()[:10]
         uniq.append(r)
     uniq.sort(key=lambda r: r["deadline"])

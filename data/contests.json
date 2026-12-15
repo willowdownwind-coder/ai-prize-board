@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T16:40+09:00",
- "count": 111,
+ "updated": "2026-12-15T17:08+09:00",
+ "count": 117,
  "contests": [
   {
    "src": "aifilmcontests",
@@ -211,9 +211,15 @@
    "elig": "資格不問",
    "tools": null,
    "free": null,
-   "summary": null,
+   "summary": "プレイヤーの選択で物語が変わるインタラクティブストーリーアプリ「ISEKAI ZERO」の原作企画を募集。完成作品不要、オリジナル企画のみ、二次創作不可。1人3作品まで。",
    "ai_focus": true,
-   "id": "d9e8091eb2"
+   "id": "d9e8091eb2",
+   "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/71234"
+    }
+   ]
   },
   {
    "src": "manual",
@@ -237,7 +243,13 @@
    "free": true,
    "summary": "テーマは冬・クリスマス・年末年始。生成AIで作った映像（15〜30秒）と画像をXで募集。受賞作は都内の街頭ビジョンで放映予定。",
    "ai_focus": true,
-   "id": "50e6cadb45"
+   "id": "50e6cadb45",
+   "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/72782"
+    }
+   ]
   },
   {
    "src": "aifilmcontests",
@@ -277,14 +289,20 @@
    ],
    "lang": "ja",
    "prize_text": "最優秀賞：横須賀市に関するクリエイティブ発注ほか。特別賞などにAmazonギフトカード",
-   "prize_amt": null,
-   "prize_cur": null,
+   "prize_amt": 1000,
+   "prize_cur": "JPY",
    "elig": "全国のクリエイター（初心者可）。SNS投稿で応募",
    "tools": "生成AI",
    "free": null,
    "summary": "「横須賀 × 二十歳のつどい」をテーマに、生成AIを使ったイラスト作品（1:1、1000px以上推奨）を募集。",
    "ai_focus": true,
-   "id": "fe67d7952f"
+   "id": "fe67d7952f",
+   "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/72164"
+    }
+   ]
   },
   {
    "src": "aifilmcontests",
@@ -425,7 +443,13 @@
    "free": true,
    "summary": "テーマ「あなたのクリスマスを、動画に。」。Pollo MCP 2.0で作る20〜40秒のオリジナル動画。",
    "ai_focus": true,
-   "id": "b0bc8b1cb6"
+   "id": "b0bc8b1cb6",
+   "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/73525"
+    }
+   ]
   },
   {
    "src": "aibetas",
@@ -472,6 +496,29 @@
    "summary": "TRAE AI全国大学生创造力大赛面向全日制高校在校生，仅限个人参赛，须使用TRAE从零完成作品。设学习科研、校园生活、社会公益、AI硬件四赛道，近20万元奖池（含现金和京东卡），个人最高3万元税前奖金，2026年12月25日截止。",
    "ctype": "AI应用",
    "id": "f21e5be5ad"
+  },
+  {
+   "src": "compenavi",
+   "src_url": "https://compe.sterfield.jp/brainbrunn-art-award-2027/",
+   "region": "jp",
+   "name": "第6回 BrainBrunn ART AWARD 2027",
+   "organizer": "BrainBrunnGALLERY 後援：八王子市",
+   "url": "https://compe.sterfield.jp/brainbrunn-art-award-2027/",
+   "deadline": "2026-12-25",
+   "time": null,
+   "cat": [
+    "multi"
+   ],
+   "lang": "ja",
+   "prize_text": "【最優秀賞 ブルン大賞】 1名",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "不問",
+   "tools": null,
+   "free": null,
+   "summary": "BrainBrunn ART AWARDは、東京・八王子を拠点とするBrainBrunnGALLERYが主催する、 現代美術の公募展です。",
+   "ai_focus": false,
+   "id": "de4af479f3"
   },
   {
    "src": "aifilmcontests",
@@ -1017,6 +1064,29 @@
    "id": "d174134cc3"
   },
   {
+   "src": "compenavi",
+   "src_url": "https://compe.sterfield.jp/2026-scene-ai/",
+   "region": "jp",
+   "name": "2026 SCENE AI・実写ショートドラマコンテスト ― 日本の物語を、韓国の視聴者へ ―",
+   "organizer": "SCENE（韓国）",
+   "url": "https://compe.sterfield.jp/2026-scene-ai/",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "ja",
+   "prize_text": "最高賞金 35.9万円 / 大賞：300万韓国ウォン（日本円で約35.9万円。2026年11月13日ECB参考レートによる概算）。",
+   "prize_amt": 359000,
+   "prize_cur": "JPY",
+   "elig": "日本で活動するクリエイターの個人・チーム。日本語作品の字幕条件、日本からの応募・賞金受取手続きなど、ご不明な点は応募前にメールでご相談ください。",
+   "tools": null,
+   "free": null,
+   "summary": "日本で活動するクリエイターのみなさまへ。あなたの作品を、韓国の視聴者にも届けてみませんか。SCENEは、AIを活用したドラマと実写のショートドラマを楽しめる韓国の動画プラットフォームです。日本で生まれた魅力的な物語を、韓国の視聴者にも紹介したいと考えています。YouTubeなどでの公開を続けながら、SCENEでも作品を公開していただけます。",
+   "ai_focus": true,
+   "id": "8e3737041b"
+  },
+  {
    "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/omni-tokyo-2027",
    "region": "global",
@@ -1039,6 +1109,29 @@
    "online": false,
    "event": "2027-01-16",
    "id": "40208ce06b"
+  },
+  {
+   "src": "koubodatabase",
+   "src_url": "https://www.koubodatabase.com/archives/68085",
+   "region": "jp",
+   "name": "第7回SDGs「誰ひとり取り残さない」小論文／イラスト／AIコンテスト",
+   "organizer": "野毛坂グローカル（運営：コンテスト2026実行委員会）",
+   "url": "https://nogezaka-glocal.com/sdg7/",
+   "deadline": "2027-01-01",
+   "time": null,
+   "cat": [
+    "image"
+   ],
+   "lang": "ja",
+   "prize_text": "全部門共通：大賞3作品・各3万円、特別賞4作品予定・各2万円、入賞10作品・各1万円、優秀賞20作品・各3000円、奨励賞100作品・各1000円。副賞はAmazon券。",
+   "prize_amt": 30000,
+   "prize_cur": "JPY",
+   "elig": "応募時点で26歳以下の方。日本語を母語としない方も応募歓迎。複数部門への応募可、受賞は1人1作品・1部門まで。",
+   "tools": null,
+   "free": null,
+   "summary": "「誰ひとり取り残さない」をテーマに、応募者本人の経験や問題意識、独自の視点を表現した作品を募集します。",
+   "ai_focus": true,
+   "id": "3e631ff369"
   },
   {
    "src": "aibetas",
@@ -1083,9 +1176,15 @@
    "elig": "Google Gemini 公式noteアカウントが必要です",
    "tools": null,
    "free": null,
-   "summary": null,
+   "summary": "2026年、AIを使って挑戦したことや暮らしの変化などの体験を募集。文章、マンガ、イラストなど形式は自由です。記事内でGoogleのAIを利用したことが分かるように、サービス名、スクリーンショット、共有リンク等を示してください。",
    "ai_focus": true,
-   "id": "6d0333e666"
+   "id": "6d0333e666",
+   "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/73294"
+    }
+   ]
   },
   {
    "src": "aifilmcontests",
@@ -1325,6 +1424,52 @@
    "id": "8c72667432"
   },
   {
+   "src": "compenavi",
+   "src_url": "https://compe.sterfield.jp/nekomimi-4/",
+   "region": "jp",
+   "name": "猫耳コンテスト：イラスト（人力部門・AI部門）",
+   "organizer": "株式会社インターリンク",
+   "url": "https://compe.sterfield.jp/nekomimi-4/",
+   "deadline": "2027-01-11",
+   "time": null,
+   "cat": [
+    "image"
+   ],
+   "lang": "ja",
+   "prize_text": "最高賞金 10万円 / ●にゃこ式部グランプリ",
+   "prize_amt": 100000,
+   "prize_cur": "JPY",
+   "elig": "不問",
+   "tools": null,
+   "free": null,
+   "summary": "〈猫耳コンテスト〉",
+   "ai_focus": true,
+   "id": "07a182f661"
+  },
+  {
+   "src": "compenavi",
+   "src_url": "https://compe.sterfield.jp/cryptoninja-2026/",
+   "region": "jp",
+   "name": "CryptoNinjaファンアートコンテスト2026秋",
+   "organizer": "にんじゃーと学園（NinjaDAOの中のファンアート企画）",
+   "url": "https://compe.sterfield.jp/cryptoninja-2026/",
+   "deadline": "2027-01-11",
+   "time": null,
+   "cat": [
+    "image"
+   ],
+   "lang": "ja",
+   "prize_text": "最高賞金 10万円 / 賞金総額30万円分（Amazonギフトカード）",
+   "prize_amt": 300000,
+   "prize_cur": "JPY",
+   "elig": "不問（どなたでも応募できます。海外からの応募も歓迎します。応募にはXアカウントと、申請用のDiscordアカウント（無料）が必要です。未成年の方は、保護者の方が代表者として応募してください）",
+   "tools": null,
+   "free": null,
+   "summary": "クリプトニンジャ（CryptoNinja）のファンアートコンテストです。",
+   "ai_focus": false,
+   "id": "26054aafcc"
+  },
+  {
    "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/indian-pixels-ai-film-festival-2027",
    "region": "global",
@@ -1371,6 +1516,36 @@
    "online": false,
    "event": "2027-02-20",
    "id": "679d0ea202"
+  },
+  {
+   "src": "koubodatabase",
+   "src_url": "https://www.koubodatabase.com/archives/73363",
+   "region": "jp",
+   "name": "AI FASHION CHALLENGE #15 -Poet Core-",
+   "organizer": "株式会社OpenFashion",
+   "url": "https://openfashion-jp.circle.so/c/ai-fashion-challenge-application/",
+   "deadline": "2027-01-19",
+   "time": null,
+   "cat": [
+    "video",
+    "idea"
+   ],
+   "lang": "ja",
+   "prize_text": "1位：Amazonギフト券5千円。2位：同3千円。3位：同2千円。",
+   "prize_amt": 5000,
+   "prize_cur": "JPY",
+   "elig": "OpenFashion Circleに作品を投稿できる方。参加無料。応募ブランド数の制限なし。生成AIだけで制作した本人のオリジナル動画が対象です。",
+   "tools": null,
+   "free": null,
+   "summary": "「Poet Core（ポエットコア）」をテーマに、冬のファッションブランドを生成AIの動画で表現するコンテスト。ウェア、アクセサリー、帽子、靴など、人間が着用できるアイテムでコレクションを提案します。",
+   "ai_focus": true,
+   "id": "8adc217328",
+   "also": [
+    {
+     "src": "compenavi",
+     "src_url": "https://compe.sterfield.jp/open-fashion-15/"
+    }
+   ]
   },
   {
    "src": "aifilmcontests",
@@ -1657,7 +1832,13 @@
    "free": null,
    "summary": "実写部門とアニメ部門で、生成AIを活用した1分以上3分以内の映像作品を募集。",
    "ai_focus": true,
-   "id": "1485c105ea"
+   "id": "1485c105ea",
+   "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/73588"
+    }
+   ]
   },
   {
    "src": "aifilmcontests",

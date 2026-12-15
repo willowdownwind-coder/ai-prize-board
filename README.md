@@ -16,6 +16,9 @@ A trilingual list of open AI contests (video, image, music, writing, apps), coll
 | aifilmcontests.com | Worldwide AI film contests | sitemap → contest pages → schema.org Event data |
 | www.aibetas.com | Chinese AIGC contests | WordPress REST API (`/wp-json/wp/v2/competition`) |
 | koubo.jp | Japanese contests | category pages → contest pages, kept only if AI-related and AI not banned |
+| koubodatabase.com | Japanese contests | WordPress search feed → contest pages |
+| compe.sterfield.jp (コンペナビ) | Japanese contests | WordPress REST search → contest pages |
+| dle.or.jp | Japanese student contests | WordPress REST `contests` type |
 
 The collector identifies itself, caches pages for 20 hours and fetches about one page per second per source. It skips paths that robots.txt disallows (for example koubo.jp's `/contest/list?*` search pages).
 
