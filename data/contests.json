@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T18:11+09:00",
- "count": 117,
+ "updated": "2026-12-15T19:26+09:00",
+ "count": 118,
  "contests": [
   {
    "src": "aifilmcontests",
@@ -1518,8 +1518,8 @@
    "id": "679d0ea202"
   },
   {
-   "src": "koubodatabase",
-   "src_url": "https://www.koubodatabase.com/archives/73363",
+   "src": "manual",
+   "src_url": "https://prtimes.jp/main/html/rd/p/000000203.000012284.html",
    "region": "jp",
    "name": "AI FASHION CHALLENGE #15 -Poet Core-",
    "organizer": "株式会社OpenFashion",
@@ -1527,20 +1527,23 @@
    "deadline": "2027-01-19",
    "time": null,
    "cat": [
-    "video",
-    "idea"
+    "video"
    ],
    "lang": "ja",
-   "prize_text": "1位：Amazonギフト券5千円。2位：同3千円。3位：同2千円。",
-   "prize_amt": 5000,
+   "prize_text": "1位 Amazonギフト券5,000円、2位 3,000円、3位 2,000円",
+   "prize_amt": 10000,
    "prize_cur": "JPY",
-   "elig": "OpenFashion Circleに作品を投稿できる方。参加無料。応募ブランド数の制限なし。生成AIだけで制作した本人のオリジナル動画が対象です。",
-   "tools": null,
-   "free": null,
-   "summary": "「Poet Core（ポエットコア）」をテーマに、冬のファッションブランドを生成AIの動画で表現するコンテスト。ウェア、アクセサリー、帽子、靴など、人間が着用できるアイテムでコレクションを提案します。",
+   "elig": "OpenFashion Circleの応募ページに動画とプロンプトを投稿（参加無料）",
+   "tools": "Maison AI、Runway、Luma、Midjourneyなど（ツール名を記載）",
+   "free": true,
+   "summary": "テーマ「Poet Core（ポエットコア）」。冬のポエットコア・ファッションを動画生成AIで作った映像で提案する。",
    "ai_focus": true,
-   "id": "8adc217328",
+   "id": "eda67dcbf2",
    "also": [
+    {
+     "src": "koubodatabase",
+     "src_url": "https://www.koubodatabase.com/archives/73363"
+    },
     {
      "src": "compenavi",
      "src_url": "https://compe.sterfield.jp/open-fashion-15/"
@@ -1957,6 +1960,29 @@
    "summary": "“数生光影”数智AI短剧大赛面向全国个人、团体及机构征集融入贵州元素的AI短剧，设置文化根脉、时代风采、山水黔韵三大主题，总奖金34万元，一等奖10万元。报名与作品提交均于2027年2月27日截止。",
    "ctype": "AI视频",
    "id": "623f7c6123"
+  },
+  {
+   "src": "manual",
+   "src_url": "https://prtimes.jp/main/html/rd/p/000000008.000189689.html",
+   "region": "jp",
+   "name": "羊のまち士別 イラスト・ラボ・アワード",
+   "organizer": "士別ひつじ年実行委員会（北海道士別市）",
+   "url": "https://www.city.shibetsu.lg.jp/soshikikarasagasu/shokorodokankoka/kankokakari/7224.html",
+   "deadline": "2027-02-28",
+   "time": null,
+   "cat": [
+    "image"
+   ],
+   "lang": "ja",
+   "prize_text": "賞・順位なし。応募者全員に記念品",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "年齢・居住地・国籍・プロ・アマチュア不問",
+   "tools": null,
+   "free": true,
+   "summary": "テーマ「羊のまち士別」。サフォーク羊をモチーフにしたイラスト・写真・CG・AI作品などをメールか郵送で応募。",
+   "ai_focus": false,
+   "id": "e4177c7e18"
   },
   {
    "src": "aifilmcontests",
