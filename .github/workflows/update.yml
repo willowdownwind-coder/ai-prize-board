@@ -35,6 +35,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 collector/tech.py
+      - name: Grow open-source catalog
+        continue-on-error: true   # same: the rest of the site still updates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # every day: today's rising repos join; on the Monday run (Sunday in UTC), also the full topic searches
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then python3 collector/oss.py --full; else python3 collector/oss.py; fi
       - name: Install Claude SDK
         run: pip install --quiet anthropic
       # The two AI steps use the ANTHROPIC_API_KEY repository secret; without it they do nothing.
@@ -55,14 +62,14 @@ jobs:
         run: |
           git config user.name "contest-bot"
           git config user.email "contest-bot@users.noreply.github.com"
-          git add data/contests.json data/pr_cache.json data/i18n.json data/tech.json data/tech_stars.json data/tech
+          git add data/contests.json data/pr_cache.json data/i18n.json data/tech.json data/tech_stars.json data/tech data/oss.json
           git diff --cached --quiet || git commit -m "Update data $(date -u +%F)"
           git push || true
       - name: Build site
         run: |
           mkdir -p _site/data
-          cp index.html contests.html posts.html _site/
-          cp data/contests.json data/i18n.json data/tech.json _site/data/
+          cp index.html oss.html contests.html posts.html _site/
+          cp data/contests.json data/i18n.json data/tech.json data/oss.json _site/data/
           cp -r data/tech _site/data/
       - uses: actions/upload-pages-artifact@v3
         with:

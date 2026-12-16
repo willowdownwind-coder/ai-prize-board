@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开源项目发现</title>
+<meta name="description" content="按行业（电商、教育、金融、医疗、内容营销、办公）和用途分类的 GitHub 开源项目库，每天自动加入新项目。中文、日本語、English。">
+<meta name="claude:search" content="A trilingual (Chinese, Japanese, English) catalog of useful open-source GitHub projects, sorted by industry (commerce, education, finance, health, media and marketing, office) and by use (agents, LLM chat, coding, image, video, audio, 3D, knowledge, data, local AI, security, productivity), with filters by language and licence and on-device favorites. It grows every day with fast-rising new repositories. Part of AI Tech Daily (AI黑科技日榜).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#d8d8d4,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600;--hiInk:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header.band{padding-block:16px;border-bottom:1px solid var(--line)}
+header .in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.langs{display:flex;gap:4px}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.langs button{font-size:15px;min-height:44px;min-width:52px;padding:0 12px;border:1px solid var(--line);background:transparent}
+.langs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.hero{background:var(--plane)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+.lede{margin:0 0 18px;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats b{display:block;font-size:30px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
+.next{background:var(--bg);border:1px solid var(--line);padding:20px}
+.next .k{font-size:14px;color:var(--mute);margin:0}
+.next .big{font-size:clamp(56px,9vw,96px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
+.next .big span{font-size:.3em;font-weight:500;letter-spacing:0;margin-left:6px}
+.next .nm{font-weight:700;font-size:19px;margin:0;line-height:1.3}
+.next .pz{margin:6px 0 0;color:var(--mute)}
+.hl{background:var(--hi);color:var(--hiInk);padding:0 .2em}
+.controls{display:grid;gap:10px;padding-block:18px;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;border-radius:22px}
+#q,#sort{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#q{flex:1 1 220px;max-width:380px}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--ink)}
+.count{font-size:14px;color:var(--mute);margin:16px 0 0}
+ol{list-style:none;margin:0;padding:0}
+li.c{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) minmax(0,14em);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.c{grid-template-columns:minmax(0,1fr)}}
+.d .n{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.d .n.hot{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.d .u{font-size:14px;color:var(--mute)}
+.d .dt{font-size:14px;margin-top:4px}
+.bar{height:6px;background:var(--plane);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.t h2{font-size:19px;line-height:1.3;margin:0 0 2px}
+.t h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.t .org{font-size:14px;color:var(--mute);margin:0 0 6px}
+.t p{margin:3px 0;font-size:15px}
+.t .lbl{color:var(--mute)}
+.t .mt{border:0;background:none;padding:4px 0;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.t .more{font-size:14px;color:var(--mute)}
+.t .more a{color:inherit}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px}
+.p .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.p small{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.4}
+.empty,.load{padding:40px 0;color:var(--mute)}
+.pager{display:flex;justify-content:center;padding:24px 0}
+.pager button{min-height:44px;padding:0 22px;border:1px solid var(--line);background:transparent;font-size:15px}
+.warn{font-size:14px;color:var(--mute);margin:16px 0 0}
+footer{border-top:1px solid var(--line)}
+footer h3{font-size:17px;margin:0 0 10px}
+footer ul{margin:0;padding-left:1.2em}
+footer li{margin:4px 0}
+footer a{color:inherit}
+
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+.nav a[aria-current=page]{border-bottom-color:var(--hi);font-weight:700}
+.hd-r{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9em);gap:6px 20px;padding:18px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.k{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}li.k .m{grid-column:2}}
+.rk{font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.rk.top{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.k h2{font-size:18px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.k h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.k p{margin:3px 0;font-size:15px}
+.k .sub{font-size:14px;color:var(--mute)}
+.k .sub a{color:inherit}
+.m .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.m small{display:block;font-size:14px;color:var(--mute);margin-top:2px;line-height:1.4}
+#day{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#cats button small,#tabs button small{opacity:.7}
+.promo{background:var(--bg);border:1px solid var(--line);padding:20px;color:inherit;text-decoration:none;display:block}
+.promo .k2{font-size:14px;color:var(--mute);margin:0}
+.promo .big{font-size:clamp(48px,8vw,80px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
+.promo .big span{font-size:.3em;font-weight:500;letter-spacing:0;margin-left:6px}
+.promo .nm{font-weight:700;font-size:17px;margin:0;line-height:1.35}
+.promo .go{display:inline-block;margin-top:12px;background:var(--hi);color:var(--hiInk);font-weight:700;padding:6px 12px}
+#sort,#lang,#lic{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+#inds button{min-height:44px}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#inds button small,#cats button small{opacity:.7}
+li.k .m{text-align:right}
+@media(max-width:760px){li.k .m{text-align:left}}
+.fav{min-width:44px;min-height:44px;font-size:24px;line-height:1;border:1px solid var(--line);background:transparent;padding:0}
+.fav[aria-pressed=true]{background:var(--hi);color:var(--hiInk);border-color:var(--hiInk)}
+.bd{font-size:12px;font-weight:700;background:var(--hi);color:var(--hiInk);padding:1px 6px;vertical-align:middle;white-space:nowrap}
+.ib{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+.ib li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--plane)}
+.ib button{border:0;background:none;padding:0;min-height:40px;font-size:15px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.ib b{font-size:20px}
+</style>
+
+<!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
+<script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="brand" id="brand">开源项目发现<small id="tag"></small></div>
+  <div class="hd-r">
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html" aria-current="page"></a><a id="navCon" href="contests.html"></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
+    </div>
+  </div>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <div>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="promo" id="indBox"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="in">
+  <div class="controls">
+    <div class="chips" id="inds" role="group"></div>
+    <div class="chips" id="cats" role="group"></div>
+    <div class="row">
+      <select id="sort" aria-label="Sort"></select>
+      <select id="lang" aria-label="Language"></select>
+      <select id="lic" aria-label="License"></select>
+      <label class="tog"><input type="checkbox" id="active"><span id="activeL"></span></label>
+      <label class="tog"><input type="checkbox" id="favOnly"><span id="favL"></span></label>
+      <input id="q" type="search" autocomplete="off">
+    </div>
+  </div>
+  <p class="count" id="count"></p>
+  <ol id="list"><li class="load">…</li></ol>
+  <div class="pager" id="pager" hidden><button id="moreBtn"></button></div>
+  <p class="warn" id="warn"></p>
+</div></main>
+
+<footer class="band"><div class="in">
+  <h3 id="srcH"></h3>
+  <ul>
+    <li><a href="https://github.com/topics" target="_blank" rel="noopener">GitHub Topics</a></li>
+    <li><a href="./" id="srcTech"></a></li>
+  </ul>
+</div></footer>
+
+<script>
+{
+const T={
+ zh:{brand:'开源项目发现',tag:'按行业和用途找好用的开源项目',title:'开源项目发现｜按行业和用途分类的 GitHub 开源项目库',nav:['黑科技日榜','开源项目发现','AI比赛'],
+  h1:'按行业和用途，找能直接拿来用的开源项目',lede:'从 GitHub 按主题收集星数较多的开源项目，每天再把日榜上涨得快的新项目加进来，项目库会一直变大。可以按行业、用途、编程语言和许可证筛选，喜欢的点 ☆ 收藏（只存在这台设备上）。',
+  stP:'个项目',stI:'个行业',stN:'个本周新加入',upd:'更新',indK:'各行业项目数',
+  allInd:'全部行业',allUse:'全部用途',sort:{s:'按星数',p:'最近有更新',added:'最新加入',rise:'最近上日榜'},
+  langAll:'全部编程语言',licAll:'全部许可证',lic:{perm:'宽松许可（MIT、Apache、BSD 等）',copy:'开源传染性许可（GPL、AGPL 等）',none:'未标明许可证'},
+  activeL:'只看半年内有更新',favL:n=>`只看收藏 ★ ${n}`,q:'搜索名称、介绍或标签',count:n=>`共 ${n} 个项目`,none:'没有符合条件的项目',noFav:'还没有收藏。点项目右边的 ☆ 就能收藏。',more:'显示更多',
+  stars:'星',upd2:'最后更新',site:'官网',newB:'新加入',riseB:'上过日榜',fav:'收藏',unfav:'取消收藏',orig:'英文原文',
+  warn:'项目库由程序根据 GitHub 公开数据自动整理，行业和用途分类按关键词判断，可能不准，也不代表推荐或安全担保。使用前请自行确认项目的来源、许可证和维护情况。',
+  srcH:'数据来源',srcTech:'AI黑科技日榜（新项目来源）',load:'正在读取…',fail:'数据读取失败，请稍后刷新。'},
+ ja:{brand:'オープンソース発見',tag:'業界・用途別に使えるオープンソースを探す',title:'オープンソース発見｜業界・用途別の GitHub オープンソースプロジェクト集',nav:['テック日報','オープンソース発見','AIコンテスト'],
+  h1:'業界と用途から、すぐ使えるオープンソースを探す',lede:'GitHub のトピックからスターの多いオープンソースプロジェクトを集め、毎日テック日報で伸びている新作も追加しているので、一覧はどんどん増えていきます。業界・用途・言語・ライセンスで絞り込め、気になるものは ☆ でお気に入りに（この端末にだけ保存）。',
+  stP:'件のプロジェクト',stI:'業界',stN:'件が今週追加',upd:'更新',indK:'業界別のプロジェクト数',
+  allInd:'すべての業界',allUse:'すべての用途',sort:{s:'スター数順',p:'最近更新された順',added:'追加が新しい順',rise:'最近日報に載った順'},
+  langAll:'すべての言語',licAll:'すべてのライセンス',lic:{perm:'寛容なライセンス（MIT・Apache・BSD など）',copy:'コピーレフト（GPL・AGPL など）',none:'ライセンス表記なし'},
+  activeL:'半年以内に更新ありのみ',favL:n=>`お気に入りのみ ★ ${n}`,q:'名前・説明・タグで検索',count:n=>`${n}件`,none:'条件に合うプロジェクトはありません',noFav:'お気に入りはまだありません。各プロジェクト右の ☆ で追加できます。',more:'もっと見る',
+  stars:'スター',upd2:'最終更新',site:'公式サイト',newB:'新着',riseB:'日報掲載',fav:'お気に入りに追加',unfav:'お気に入りから外す',orig:'英語原文',
+  warn:'GitHub の公開データからプログラムで自動作成した一覧です。業界・用途の分類はキーワードによる判定のため、誤りがあり得ます。推薦や安全性の保証ではありません。使う前に配布元・ライセンス・保守状況をご確認ください。',
+  srcH:'データの出典',srcTech:'AIテック日報（新作の出典）',load:'読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。'},
+ en:{brand:'Open-Source Finder',tag:'Useful open-source projects by industry and use',title:'Open-Source Finder — GitHub projects by industry and use',nav:['Tech Daily','Open-Source Finder','AI Contests'],
+  h1:'Find open-source projects you can use, by industry and by use',lede:'Well-starred projects collected from GitHub topics, plus the fast-rising new repositories from the daily list, so the catalog keeps growing. Filter by industry, use, language and licence, and tap ☆ to keep favorites (saved on this device only).',
+  stP:'projects',stI:'industries',stN:'added this week',upd:'Updated',indK:'Projects per industry',
+  allInd:'All industries',allUse:'All uses',sort:{s:'Most stars',p:'Recently updated',added:'Newest in catalog',rise:'Recently on the daily list'},
+  langAll:'All languages',licAll:'All licences',lic:{perm:'Permissive (MIT, Apache, BSD…)',copy:'Copyleft (GPL, AGPL…)',none:'No licence stated'},
+  activeL:'Updated in the last 6 months',favL:n=>`Favorites only ★ ${n}`,q:'Search name, description or tag',count:n=>`${n} projects`,none:'Nothing matches',noFav:'No favorites yet. Tap ☆ next to a project to add it.',more:'Show more',
+  stars:'stars',upd2:'last update',site:'website',newB:'new',riseB:'on daily list',fav:'Add to favorites',unfav:'Remove from favorites',orig:'',
+  warn:'Compiled automatically from public GitHub data. Industry and use labels come from keywords and can be wrong; this is not an endorsement or a safety check. Check the source, licence and upkeep before you use a project.',
+  srcH:'Data from',srcTech:'AI Tech Daily (source of new projects)',load:'Loading…',fail:'Could not load the catalog. Please refresh later.'}
+};
+const INDS={commerce:['电商零售','EC・小売','Commerce & retail'],education:['教育学习','教育・学習','Education'],finance:['金融财务','金融・会計','Finance'],
+ health:['医疗健康','医療・健康','Health'],media:['内容营销','メディア・マーケ','Media & marketing'],office:['办公协作','業務・コラボ','Office & teamwork']};
+const CATS={agent:['Agent·自动化','エージェント・自動化','Agents & automation'],chat:['对话大模型','対話・LLM','Chat & LLMs'],code:['编程开发','開発ツール','Coding & dev tools'],
+ vision:['图像视觉','画像・ビジョン','Image & vision'],video:['视频','動画','Video'],audio:['语音音频','音声・音楽','Voice & audio'],'3d':['3D·游戏','3D・ゲーム','3D & games'],
+ knowledge:['知识库·文档','ナレッジ・文書','Knowledge & docs'],data:['数据分析','データ分析','Data'],infra:['本地部署·推理','ローカル実行・推論','Local & infra'],
+ security:['安全隐私','セキュリティ','Security & privacy'],productivity:['效率工具','効率化ツール','Productivity'],other:['其他','その他','Other']};
+const PERM=/^(MIT|Apache-2\.0|BSD-\d-Clause|ISC|Unlicense|0BSD|CC0-1\.0|Zlib|MPL-2\.0|BSL-1\.0)$/;
+const PAGE=30,FAVK='apb-oss-fav';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:(/^[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(u||'')?'https://'+u:'');
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const qp=new URLSearchParams(location.search);
+const SORTS=['s','p','added','rise'];
+const st={lang:'zh',ind:INDS[qp.get('ind')]?qp.get('ind'):'all',cat:CATS[qp.get('use')]?qp.get('use'):'all',sort:SORTS.includes(qp.get('sort'))?qp.get('sort'):'s',
+ pl:'',lic:'',active:false,favOnly:qp.get('fav')==='1',q:qp.get('q')||'',shown:PAGE};
+let D=null,FAILED=false,FIRST='',FAV=new Set();
+try{FAV=new Set(JSON.parse(store.get(FAVK)||'[]'))}catch(e){}
+const jst=()=>new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+const ago=d=>new Date(Date.parse(jst())-d*864e5).toISOString().slice(0,10);
+const n=(v,L)=>Number(v||0).toLocaleString({zh:'zh-CN',ja:'ja-JP',en:'en-US'}[L],{notation:v>=1e5?'compact':'standard',maximumFractionDigits:1});
+const li=L=>L==='zh'?0:L==='ja'?1:2;
+const usesOf=p=>p.use&&p.use.length?p.use:['other'];
+const licKind=p=>!p.lic?'none':PERM.test(p.lic)?'perm':'copy';
+
+function pickLang(){
+ const h=location.hash.slice(1);if(T[h])return h;
+ const s=store.get('apb-lang');if(T[s])return s;
+ for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
+ return'en';
+}
+// every filter except the one named, so each chip row can count what it would show
+function items(skip){
+ if(!D)return[];
+ const q=st.q.trim().toLowerCase(),since=ago(183);
+ return D.projects.filter(p=>(skip==='ind'||st.ind==='all'||p.ind.includes(st.ind))&&(skip==='cat'||st.cat==='all'||usesOf(p).includes(st.cat))
+  &&(!st.pl||p.l===st.pl)&&(!st.lic||licKind(p)===st.lic)&&(!st.active||p.p>=since)&&(!st.favOnly||FAV.has(p.n))
+  &&(!q||`${p.n} ${p.d} ${(p.t||[]).join(' ')}`.toLowerCase().includes(q)));
+}
+function sorted(r){
+ const k=st.sort;if(k==='s')return r;
+ const key=k==='rise'?p=>p.rise||'':k==='added'?p=>p.added||'':p=>p.p||'';
+ return r.slice().sort((a,b)=>key(a)<key(b)?1:key(a)>key(b)?-1:b.s-a.s);
+}
+function syncUrl(){
+ const p=new URLSearchParams();if(st.ind!=='all')p.set('ind',st.ind);if(st.cat!=='all')p.set('use',st.cat);if(st.sort!=='s')p.set('sort',st.sort);if(st.favOnly)p.set('fav','1');
+ history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang);
+}
+function row(p,i,L){
+ const t=T[L],x=li(L),hp=safeUrl(p.h),fav=FAV.has(p.n);
+ const sub=[`★ ${n(p.s,L)}`];
+ if(p.l)sub.push(esc(p.l));
+ if(p.lic)sub.push(esc(p.lic));
+ if(p.p)sub.push(`${esc(t.upd2)} ${esc(p.p)}`);
+ if(hp)sub.push(`<a href="${esc(hp)}" target="_blank" rel="noopener">${esc(t.site)}</a>`);
+ const badges=[];
+ if(FIRST&&p.added>FIRST&&p.added>=ago(14))badges.push(t.newB);
+ if(p.rise&&p.rise>=ago(14))badges.push(t.riseB);
+ const tags=[...p.ind.map(k=>INDS[k]?.[x]).filter(Boolean).map(s=>'◆ '+s),...usesOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>'#'+CATS[c][x])];
+ const orig=p.d&&L!=='en'&&!/[぀-ヿ一-鿿]/.test(p.d)&&t.orig?` <span class="sub">(${esc(t.orig)})</span>`:'';
+ const [owner,repo]=p.n.split('/');
+ return`<li class="k"><div class="rk${i<3&&st.sort==='s'?' top':''}">${i+1}</div>
+  <div><h2><a href="https://github.com/${esc(p.n)}" target="_blank" rel="noopener" data-go="${esc(p.n)}">${esc(repo)}</a>${badges.map(b=>` <span class="bd">${esc(b)}</span>`).join('')}</h2>
+   <p class="sub">${esc(owner)}</p>
+   ${p.d?`<p>${esc(p.d)}${orig}</p>`:''}
+   <p class="sub">${sub.join(' · ')}</p>
+   ${tags.length?`<div class="tags">${tags.map(g=>`<span>${esc(g)}</span>`).join('')}</div>`:''}</div>
+  <div class="m"><button class="fav" data-fav="${esc(p.n)}" aria-pressed="${fav}" aria-label="${esc(fav?t.unfav:t.fav)}: ${esc(p.n)}" title="${esc(fav?t.unfav:t.fav)}">${fav?'★':'☆'}</button></div></li>`;
+}
+function chips(el,all,dict,key,cnt,total,x){
+ const ks=Object.keys(dict).filter(k=>cnt[k]||st[key]===k);
+ el.innerHTML=[`<button data-v="all" aria-pressed="${st[key]==='all'}">${esc(all)} <small>${total}</small></button>`,
+  ...ks.map(k=>`<button data-v="${k}" aria-pressed="${st[key]===k}">${esc(dict[k][x])} <small>${cnt[k]||0}</small></button>`)].join('');
+}
+function render(){
+ const L=st.lang,t=T[L],x=li(L);
+ document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
+ $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
+ [['navTech','./'],['navOss','oss.html'],['navCon','contests.html']].forEach(([id,h],i)=>{$(id).textContent=t.nav[i];$(id).href=h+'#'+L});
+ $('srcTech').textContent=t.srcTech;$('srcTech').href='./#'+L;
+ $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('q').value=st.q;
+ $('activeL').textContent=t.activeL;$('favL').textContent=t.favL(FAV.size);$('favOnly').checked=st.favOnly;
+ $('warn').textContent=t.warn;$('srcH').textContent=t.srcH;$('moreBtn').textContent=t.more;
+ for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
+ $('sort').innerHTML=SORTS.map(k=>`<option value="${k}"${st.sort===k?' selected':''}>${esc(t.sort[k])}</option>`).join('');
+ $('lic').innerHTML=`<option value="">${esc(t.licAll)}</option>`+['perm','copy','none'].map(k=>`<option value="${k}"${st.lic===k?' selected':''}>${esc(t.lic[k])}</option>`).join('');
+ if(FAILED){$('list').innerHTML=`<li class="empty">${esc(t.fail)}</li>`;return}
+ if(!D){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
+ const lc={};for(const p of D.projects)if(p.l)lc[p.l]=(lc[p.l]||0)+1;
+ $('lang').innerHTML=`<option value="">${esc(t.langAll)}</option>`+Object.keys(lc).sort((a,b)=>lc[b]-lc[a]).slice(0,30).map(l=>`<option value="${esc(l)}"${st.pl===l?' selected':''}>${esc(l)} (${lc[l]})</option>`).join('');
+ const bi=items('ind'),ci={};for(const p of bi)for(const k of p.ind)ci[k]=(ci[k]||0)+1;
+ chips($('inds'),t.allInd,INDS,'ind',ci,bi.length,x);
+ const bc=items('cat'),cc={};for(const p of bc)for(const k of usesOf(p))cc[k]=(cc[k]||0)+1;
+ chips($('cats'),t.allUse,CATS,'cat',cc,bc.length,x);
+ const upd=(D.updated||'').slice(0,16).replace('T',' '),wk=ago(7);
+ const newN=FIRST?D.projects.filter(p=>p.added>FIRST&&p.added>=wk).length:0;
+ $('stats').innerHTML=`<div><b>${n(D.projects.length,L)}</b>${esc(t.stP)}</div><div><b>${Object.keys(INDS).length}</b>${esc(t.stI)}</div><div><b>${n(newN,L)}</b>${esc(t.stN)}</div>`+
+  (upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:'');
+ const all={};for(const p of D.projects)for(const k of p.ind)all[k]=(all[k]||0)+1;
+ $('indBox').innerHTML=`<p class="k2">${esc(t.indK)}</p><ul class="ib">${Object.keys(INDS).map(k=>`<li><button data-ind="${k}">${esc(INDS[k][x])}</button><b>${n(all[k]||0,L)}</b></li>`).join('')}</ul>`;
+ const r=sorted(items());
+ const lbl=[st.ind!=='all'?INDS[st.ind][x]:'',st.cat!=='all'?CATS[st.cat][x]:''].filter(Boolean).join(' · ');
+ $('count').textContent=(lbl?lbl+' · ':'')+t.count(r.length);
+ $('list').innerHTML=r.length?r.slice(0,st.shown).map((p,i)=>row(p,i,L)).join(''):`<li class="empty">${esc(st.favOnly&&!FAV.size?t.noFav:t.none)}</li>`;
+ $('pager').hidden=r.length<=st.shown;
+}
+function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
+const reset=()=>{st.shown=PAGE;syncUrl();render()};
+document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+$('inds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.ind=b.dataset.v;reset()}});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.cat=b.dataset.v;reset()}});
+$('indBox').addEventListener('click',e=>{const b=e.target.closest('button[data-ind]');if(b){st.ind=b.dataset.ind;reset();$('inds').scrollIntoView({behavior:'smooth',block:'start'})}});
+$('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
+$('lang').addEventListener('change',e=>{st.pl=e.target.value;reset()});
+$('lic').addEventListener('change',e=>{st.lic=e.target.value;reset()});
+$('active').addEventListener('change',e=>{st.active=e.target.checked;reset()});
+$('favOnly').addEventListener('change',e=>{st.favOnly=e.target.checked;reset()});
+$('q').addEventListener('input',e=>{st.q=e.target.value;st.shown=PAGE;render()});
+$('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+$('list').addEventListener('click',e=>{
+ const f=e.target.closest('button[data-fav]');
+ if(f){const k=f.dataset.fav;FAV.has(k)?FAV.delete(k):FAV.add(k);store.set(FAVK,JSON.stringify([...FAV]));
+  const on=FAV.has(k),t=T[st.lang];f.setAttribute('aria-pressed',on);f.textContent=on?'★':'☆';f.title=on?t.unfav:t.fav;f.setAttribute('aria-label',`${on?t.unfav:t.fav}: ${k}`);
+  $('favL').textContent=t.favL(FAV.size);return}
+ // count which projects visitors open (no personal data)
+ const a=e.target.closest('a[data-go]');if(!a||!window.goatcounter||!goatcounter.count)return;try{goatcounter.count({path:'oss/'+a.dataset.go,title:a.textContent.trim(),event:true})}catch(_){}
+});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
+st.lang=pickLang();render();
+fetch('data/oss.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ D=d;D.projects.forEach(p=>{p.ind=p.ind||[]});
+ FIRST=D.projects.reduce((m,p)=>!m||(p.added&&p.added<m)?p.added:m,'');render()}).catch(()=>{FAILED=true;render()});
+}
+</script>
+</body>
+</html>

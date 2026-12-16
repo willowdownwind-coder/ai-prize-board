@@ -113,7 +113,7 @@ li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9
 <header class="band"><div class="in">
   <div class="brand" id="brand">AI黑科技日榜<small id="tag"></small></div>
   <div class="hd-r">
-    <nav class="nav" aria-label="Pages"><a id="navTech" href="./" aria-current="page"></a><a id="navCon" href="contests.html"></a></nav>
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./" aria-current="page"></a><a id="navOss" href="oss.html"></a><a id="navCon" href="contests.html"></a></nav>
     <div class="langs" role="group" aria-label="Language">
       <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
     </div>
@@ -157,7 +157,7 @@ li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9
 <script>
 {
 const T={
- zh:{brand:'AI黑科技日榜',tag:'每天看看又冒出了什么新工具',title:'AI黑科技日榜｜GitHub新星·热门AI模型与应用·每日更新',navTech:'黑科技日榜',navCon:'AI比赛',
+ zh:{brand:'AI黑科技日榜',tag:'每天看看又冒出了什么新工具',title:'AI黑科技日榜｜GitHub新星·热门AI模型与应用·每日更新',navTech:'黑科技日榜',navOss:'开源项目发现',navCon:'AI比赛',
   h1:'今天值得一看的新工具和AI项目',lede:'每天自动从 GitHub、Hugging Face 和 Hacker News 收集刚出现、正在变热的开源工具、AI 模型和应用。点名称直达项目主页。',
   tabs:{all:'全部',github:'GitHub 新星',hf_spaces:'热门AI应用',hf_models:'热门模型',show_hn:'开发者新作'},allCat:'全部分类',
   sub:{all:'四个来源轮流排列，各取当日排名',github:'最近30天新建、星数涨得最快的开源项目',hf_spaces:'Hugging Face 上最近最火、能直接在线试用的 AI 应用',hf_models:'Hugging Face 上最近最火的 AI 模型',show_hn:'开发者在 Hacker News「Show HN」发布的新作品（两天内）'},
@@ -165,7 +165,7 @@ const T={
   today:'今天',gain:'今日新增星',perDay:'平均每天',stars:'星',created:'创建',likes:'喜欢',dl:'下载',pts:'点赞',cm:'条讨论',site:'官网',try:'在线试用',
   orig:'英文原文',warn:'榜单由程序根据公开数据自动生成，不代表推荐或安全担保。下载或运行开源软件前，请自行确认来源和许可证。',srcH:'数据来源',upd:'更新',
   promoK:'正在征集的AI比赛',promoU:'个',promoN:'下一个截止：',promoGo:'看比赛和奖金 →',load:'正在读取…',fail:'数据读取失败，请稍后刷新。',first:'从明天起这里会显示「今日新增星」，今天先按平均每天的星数排序。'},
- ja:{brand:'AIテック日報',tag:'今日生まれた新しいツールを毎日チェック',title:'AIテック日報｜GitHub注目の新作・話題のAIモデルとアプリ・毎日更新',navTech:'テック日報',navCon:'AIコンテスト',
+ ja:{brand:'AIテック日報',tag:'今日生まれた新しいツールを毎日チェック',title:'AIテック日報｜GitHub注目の新作・話題のAIモデルとアプリ・毎日更新',navTech:'テック日報',navOss:'オープンソース発見',navCon:'AIコンテスト',
   h1:'今日チェックしたい新しいツールとAIプロジェクト',lede:'GitHub・Hugging Face・Hacker News から、生まれたばかりで注目が集まっているオープンソースのツール、AIモデル、アプリを毎日自動で集めています。名前をタップするとプロジェクトのページへ移動します。',
   tabs:{all:'すべて',github:'GitHub 注目の新作',hf_spaces:'話題のAIアプリ',hf_models:'話題のモデル',show_hn:'開発者の新作'},allCat:'すべての分野',
   sub:{all:'4つの出典を順番に並べています（それぞれの当日の順位）',github:'作成から30日以内で、スターが急増しているリポジトリ',hf_spaces:'Hugging Face で今話題の、ブラウザですぐ試せるAIアプリ',hf_models:'Hugging Face で今話題のAIモデル',show_hn:'Hacker News「Show HN」で発表された開発者の新作（2日以内）'},
@@ -173,7 +173,7 @@ const T={
   today:'今日',gain:'今日のスター増',perDay:'1日平均',stars:'スター',created:'作成',likes:'いいね',dl:'DL',pts:'ポイント',cm:'件のコメント',site:'公式サイト',try:'試してみる',
   orig:'英語原文',warn:'公開データからプログラムで自動作成した一覧です。推薦や安全性の保証ではありません。オープンソースソフトを使う前に、配布元とライセンスをご確認ください。',srcH:'データの出典',upd:'更新',
   promoK:'募集中のAIコンテスト',promoU:'件',promoN:'次の締切：',promoGo:'コンテストと賞金を見る →',load:'読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',first:'明日から「今日のスター増」順になります。今日は1日平均のスター数で並べています。'},
- en:{brand:'AI Tech Daily',tag:'New tools worth a look, every day',title:'AI Tech Daily — rising GitHub repos, trending AI models and apps',navTech:'Tech Daily',navCon:'AI Contests',
+ en:{brand:'AI Tech Daily',tag:'New tools worth a look, every day',title:'AI Tech Daily — rising GitHub repos, trending AI models and apps',navTech:'Tech Daily',navOss:'Open-Source Finder',navCon:'AI Contests',
   h1:'New tools and AI projects worth a look today',lede:'Collected automatically every day from GitHub, Hugging Face and Hacker News: open-source tools, AI models and apps that just appeared and are taking off. Tap a name to open the project.',
   tabs:{all:'All',github:'Rising on GitHub',hf_spaces:'Trending AI apps',hf_models:'Trending models',show_hn:'Show HN'},allCat:'All topics',
   sub:{all:'The four sources interleaved, each in its own ranking order',github:'Repositories created in the last 30 days, ranked by stars gained',hf_spaces:'AI apps trending on Hugging Face that you can try in the browser',hf_models:'Models trending on Hugging Face',show_hn:'New projects posted to Hacker News “Show HN” in the last two days'},
@@ -260,7 +260,7 @@ function render(){
  const L=st.lang,t=T[L];
  document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
  $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
- $('navTech').textContent=t.navTech;$('navCon').textContent=t.navCon;$('navTech').href='./#'+L;$('navCon').href='contests.html#'+L;$('promo').href='contests.html#'+L;
+ $('navTech').textContent=t.navTech;$('navCon').textContent=t.navCon;$('navOss').textContent=t.navOss;$('navOss').href='oss.html#'+L;$('navTech').href='./#'+L;$('navCon').href='contests.html#'+L;$('promo').href='contests.html#'+L;
  $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('aiL').textContent=t.aiL;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);
  $('warn').textContent=t.warn;$('srcH').textContent=t.srcH;$('moreBtn').textContent=t.more;
  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);

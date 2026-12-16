@@ -6,6 +6,7 @@ A trilingual daily list of new and rising open-source tools and AI projects, wit
 ## Pages
 
 - `index.html` — the tech daily list: rising new GitHub repositories, trending Hugging Face apps and models, and Show HN launches; past days can be picked from a date menu.
+- `oss.html` — the open-source finder: a catalog of useful GitHub projects that keeps growing, by industry and by use.
 - `contests.html` — open AI contests sorted by deadline.
 - `posts.html` — ready-to-copy drafts for Xiaohongshu and X, built from the day's data (not linked from the site).
 
@@ -27,6 +28,17 @@ Hugging Face task. The page filters by topic and by source, and `?tab=github&cat
 Adult, gambling and similar entries are left out of the list; the post drafts also skip things such as
 "uncensored" models and face-swap apps.
 
+## Open-source finder
+
+`collector/oss.py` (standard library only) keeps `data/oss.json`, a catalog of GitHub projects with at least 300 stars.
+
+- Every day it adds the repositories from that day's tech list once they pass 300 stars (they are marked as having been on the daily list).
+- On the Monday run (`--full`) it also searches GitHub topics for each industry and each use (about 70 search requests, the 40 most-starred projects of each) and refreshes stars, activity and descriptions; projects that drop out of the searches keep their last numbers.
+- Industries: commerce, education, finance, health, media & marketing, office & teamwork. A project gets an industry from the topic search that found it, from its own GitHub topics, or from a clear phrase in its description (single words such as "learning" or "trading" are not enough). Uses are the same twelve topics as the tech list.
+- The adult/gambling filter of the tech list applies, plus the post drafts' skip list (uncensored models, face swap, deepfakes, cracks) and tools for watching people.
+
+The page filters by industry, use, programming language, licence type (permissive, copyleft, none) and recent activity, sorts by stars, last update or date added, and keeps favorites in the browser (`localStorage`, nothing is sent anywhere). `?ind=finance&use=agent` links straight to a view.
+
 ## Contests
 
 ## Files
@@ -37,7 +49,7 @@ Adult, gambling and similar entries are left out of the list; the post drafts al
   - `enrich.py pr` reads Japanese press releases on PR TIMES and asks Claude whether each one is an open AI contest call; the answers are kept in `data/pr_cache.json`, so each release is judged once.
   - `enrich.py translate` translates each contest's name, summary, prize and eligibility into the other two languages; kept in `data/i18n.json` and redone only when the text changes.
 - `data/manual.json` — optional hand-curated entries (same fields as collected ones), merged in on every run.
-- `.github/workflows/update.yml` — runs the collector every day at 06:17 JST and publishes the site to GitHub Pages.
+- `.github/workflows/update.yml` — runs the collectors every day at 06:17 JST (the open-source catalog's full refresh on Mondays) and publishes the site to GitHub Pages.
 
 ## Sources
 
@@ -62,6 +74,7 @@ python3 collector/enrich.py pr          # press releases -> data/pr_cache.json
 python3 collector/collect.py            # all sources (+ open calls from pr_cache.json)
 python3 collector/enrich.py translate   # -> data/i18n.json
 python3 collector/collect.py --only aibetas
+GITHUB_TOKEN=... python3 collector/oss.py --full   # open-source catalog -> data/oss.json
 python3 -m http.server                  # then open http://localhost:8000
 ```
 
@@ -74,6 +87,8 @@ python3 -m http.server                  # then open http://localhost:8000
    Optional: a repository variable `APB_MODEL` to choose the model (default `claude-opus-5-5`; `claude-haiku-5-5` costs about 1/40 as much).
 
 ## Known gaps
+
+- Open-source finder: project descriptions are shown in their original language (mostly English). Industry and use labels come from keywords and topics and can be wrong.
 
 - Without an API key, contest text is shown in its original language (the interface, categories, dates and prize amounts are still translated). Translations are machine translations; each card links back to the original text.
 - Press-release judgements come from a model and can be wrong; anything it marks as open is shown with the release as its source. At most 40 new releases are judged per run, so the first few runs work through the backlog.

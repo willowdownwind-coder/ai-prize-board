@@ -91,7 +91,7 @@ footer a{color:inherit}
 <header class="band"><div class="in">
   <div class="brand" id="brand">AI赏金榜<small id="tag">AI比赛与奖金情报汇总</small></div>
   <div class="hd-r">
-    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navCon" href="contests.html" aria-current="page"></a></nav>
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html"></a><a id="navCon" href="contests.html" aria-current="page"></a></nav>
     <div class="langs" role="group" aria-label="Language">
       <button id="l-zh" data-l="zh">中文</button><button id="l-ja" data-l="ja">日本語</button><button id="l-en" data-l="en">EN</button>
     </div>
@@ -144,7 +144,7 @@ const SRC={aifilmcontests:['aifilmcontests.com','https://aifilmcontests.com/'],a
 const RATE={JPY:1,USD:150,EUR:160,GBP:190,KRW:0.11,HKD:19,INR:1.8,CNY:21};
 const HOME={zh:'CNY',ja:'JPY',en:'USD'};
 const PAGE=40;
-const NAV={zh:['黑科技日榜','AI比赛'],ja:['テック日報','AIコンテスト'],en:['Tech Daily','AI Contests']};
+const NAV={zh:['黑科技日榜','AI比赛','开源项目发现'],ja:['テック日報','AIコンテスト','オープンソース発見'],en:['Tech Daily','AI Contests','Open-Source Finder']};
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -228,7 +228,7 @@ function render(){
  document.documentElement.lang=L==='zh'?'zh-CN':L;
  document.title=t.title;
  $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
- $('navTech').textContent=NAV[L][0];$('navCon').textContent=NAV[L][1];$('navTech').href='./#'+L;$('navCon').href='contests.html#'+L;
+ $('navTech').textContent=NAV[L][0];$('navCon').textContent=NAV[L][1];$('navTech').href='./#'+L;$('navCon').href='contests.html#'+L;$('navOss').textContent=NAV[L][2];$('navOss').href='oss.html#'+L;
  $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);
  $('freeL').textContent=t.freeL;$('sD').textContent=t.sD;$('sP').textContent=t.sP;$('sort').setAttribute('aria-label',t.sD+' / '+t.sP);
  $('warn').textContent=t.warn;$('srcH').textContent=t.srcH;$('moreBtn').textContent=t.more;
