@@ -1,65 +1,7 @@
 {
- "updated": "2026-12-16T23:13+09:00",
- "count": 110,
+ "updated": "2026-12-17T06:52+09:00",
+ "count": 108,
  "contests": [
-  {
-   "src": "manual",
-   "src_url": "https://prtimes.jp/main/html/rd/p/000000003.000190879.html",
-   "region": "jp",
-   "name": "AI WINTER MAGIC 2026",
-   "organizer": "一般社団法人 日本AI創造振興機構（JACC）",
-   "url": "https://prtimes.jp/main/html/rd/p/000000003.000190879.html",
-   "deadline": "2026-12-16",
-   "time": "23:59",
-   "cat": [
-    "video",
-    "image"
-   ],
-   "lang": "ja",
-   "prize_text": "賞金総額150万円：Newtake賞100万円、グランプリ20万円（ツール不問）、審査員特別賞5万円、部門賞7賞 各3万円",
-   "prize_amt": 1500000,
-   "prize_cur": "JPY",
-   "elig": "応募日時点で18歳以上。X（@JACC_AI）の投稿から応募",
-   "tools": "不問（Newtake賞はNewtake制作作品が対象）",
-   "free": true,
-   "summary": "テーマは冬・クリスマス・年末年始。生成AIで作った映像（15〜30秒）と画像をXで募集。受賞作は都内の街頭ビジョンで放映予定。",
-   "ai_focus": true,
-   "id": "50e6cadb45",
-   "also": [
-    {
-     "src": "koubo",
-     "src_url": "https://koubo.jp/contest/415110"
-    },
-    {
-     "src": "koubodatabase",
-     "src_url": "https://www.koubodatabase.com/archives/72782"
-    }
-   ]
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/ai-slop-2027",
-   "region": "global",
-   "name": "AI Slop Film Festival 2027 (Season 2)",
-   "organizer": "AI Slop Film Festival",
-   "url": "https://filmfreeway.com/aislopfest",
-   "deadline": "2026-12-16",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Nine award categories including Best AI Film and Slop of the Year Best AI Film Best Generative Short Slop of the Year Best Human x Machine Collaboration Best AI Animation, Best Meme Cinema, Visual Gl…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open worldwide. Films completed in 2023 or later, no runtime limit, AI must meaningfully feature in the creative process and submitters must describe how it was used. English subtitles required for n…",
-   "tools": "Any AI tools",
-   "free": null,
-   "summary": "Toronto-area festival that treats AI as a creative force in all its moods, welcoming polished AI films, hybrid productions, meme edits and deliberately chaotic experiments alike. Season 2 screens at Rumiversal Studio in Markham on 23 January 2027.",
-   "online": false,
-   "event": "2027-01-23",
-   "id": "0e1c3047e4"
-  },
   {
    "src": "manual",
    "src_url": "https://aicompe.com/contests/yokosuka-coming-of-age-ai-creative-award-2027",
