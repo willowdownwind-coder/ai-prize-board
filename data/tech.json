@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:01+09:00",
+ "updated": "2026-12-16T12:02+09:00",
  "date": "2026-12-16",
  "github": [
   {
@@ -9,9 +9,9 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "en",
-   "stars": 8068,
+   "stars": 8078,
    "gain": null,
-   "per_day": 8068,
+   "per_day": 8078,
    "created": "2026-12-15",
    "tags": [
     "Python",
@@ -61,7 +61,7 @@
    "url": "https://github.com/tiann/iDroid",
    "desc": "Open an app. You're in iOS.",
    "lang": "en",
-   "stars": 14071,
+   "stars": 14073,
    "gain": null,
    "per_day": 2010,
    "created": "2026-12-09",
@@ -110,7 +110,7 @@
    "url": "https://github.com/skuza-oss/vodka",
    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
    "lang": "en",
-   "stars": 11541,
+   "stars": 11544,
    "gain": null,
    "per_day": 1154,
    "created": "2026-12-06",
@@ -131,7 +131,7 @@
    "url": "https://github.com/HKUDS/Game-Anything",
    "desc": "Game-Anything: Play Games. Learn Anything",
    "lang": "en",
-   "stars": 7818,
+   "stars": 7820,
    "gain": null,
    "per_day": 782,
    "created": "2026-12-06",
@@ -250,7 +250,7 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "lang": "en",
-   "stars": 7505,
+   "stars": 7506,
    "gain": null,
    "per_day": 536,
    "created": "2026-12-02",
@@ -334,6 +334,32 @@
    ]
   },
   {
+   "id": "gh:saadkamal/opensky",
+   "src": "github",
+   "name": "saadkamal/opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "lang": "en",
+   "stars": 990,
+   "gain": null,
+   "per_day": 495,
+   "created": "2026-12-14",
+   "tags": [
+    "JavaScript",
+    "ai-agent",
+    "chatgpt",
+    "codex",
+    "computer-use"
+   ],
+   "homepage": "https://saadkamal.github.io/opensky/",
+   "ai": true,
+   "cats": [
+    "chat",
+    "productivity",
+    "agent"
+   ]
+  },
+  {
    "id": "gh:Misakago/langcore-live2d-studio",
    "src": "github",
    "name": "Misakago/langcore-live2d-studio",
@@ -357,32 +383,6 @@
     "agent",
     "vision",
     "video"
-   ]
-  },
-  {
-   "id": "gh:saadkamal/opensky",
-   "src": "github",
-   "name": "saadkamal/opensky",
-   "url": "https://github.com/saadkamal/opensky",
-   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-   "lang": "en",
-   "stars": 986,
-   "gain": null,
-   "per_day": 493,
-   "created": "2026-12-14",
-   "tags": [
-    "JavaScript",
-    "ai-agent",
-    "chatgpt",
-    "codex",
-    "computer-use"
-   ],
-   "homepage": "https://saadkamal.github.io/opensky/",
-   "ai": true,
-   "cats": [
-    "chat",
-    "productivity",
-    "agent"
    ]
   },
   {
@@ -579,9 +579,9 @@
    "url": "https://github.com/icodehq/icode-dive",
    "desc": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
    "lang": "en",
-   "stars": 361,
+   "stars": 362,
    "gain": null,
-   "per_day": 361,
+   "per_day": 362,
    "created": "2026-12-15",
    "tags": [
     "Go",
@@ -605,7 +605,7 @@
    "url": "https://github.com/sai2fast/zword",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "lang": "en",
-   "stars": 3098,
+   "stars": 3099,
    "gain": null,
    "per_day": 344,
    "created": "2026-12-07",
@@ -625,7 +625,7 @@
    "url": "https://github.com/nexu-io/opengame",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeCha…",
    "lang": "en",
-   "stars": 6997,
+   "stars": 6998,
    "gain": null,
    "per_day": 333,
    "created": "2026-11-25",
@@ -1071,9 +1071,9 @@
    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
    "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
    "lang": "en",
-   "stars": 949,
+   "stars": 950,
    "gain": null,
-   "per_day": 237,
+   "per_day": 238,
    "created": "2026-12-12",
    "tags": [
     "Python"
@@ -1093,7 +1093,7 @@
    "url": "https://github.com/erkamyaman/sleepytoken",
    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "lang": "en",
-   "stars": 1854,
+   "stars": 1855,
    "gain": null,
    "per_day": 232,
    "created": "2026-12-08",
@@ -1119,7 +1119,7 @@
    "url": "https://github.com/mrnote-ai/MRNote",
    "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built…",
    "lang": "en",
-   "stars": 3161,
+   "stars": 3162,
    "gain": null,
    "per_day": 226,
    "created": "2026-12-02",
@@ -1416,9 +1416,9 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "desc": "",
    "lang": "en",
-   "likes": 2889,
+   "likes": 2891,
    "downloads": 22018,
-   "trend": 2500,
+   "trend": 2502,
    "task": "image-text-to-text",
    "created": "2026-12-12",
    "tags": [
@@ -2708,7 +2708,7 @@
    "lang": "en",
    "url": "https://github.com/cleett/amda",
    "discuss": "https://news.ycombinator.com/item?id=50906026",
-   "points": 103,
+   "points": 104,
    "comments": 23,
    "created": "2026-12-15",
    "tags": [],
