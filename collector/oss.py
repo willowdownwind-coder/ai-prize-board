@@ -11,14 +11,15 @@ every project its searches return; projects that leave the searches keep their l
 The first run always does a full run. Set GITHUB_TOKEN for the higher search rate limit (the Actions
 token is enough).
 """
-import argparse, datetime as dt, json, os, re, sys, time, urllib.parse
+import argparse, datetime as dt, hashlib, json, os, re, sys, time, urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tech import BLOCK_RE, JST, categorize, clip, get_json  # noqa: E402
+from tech import BLOCK_RE, CATS, JST, clip, get_json  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 OUT = os.path.join(DATA, "oss.json")
+I18N = os.path.join(DATA, "oss_i18n.json")  # translated descriptions, see enrich.py oss
 MIN_STARS = 300
 
 # GitHub topics searched for each industry and each use; the most-starred projects of each are taken.
@@ -67,6 +68,22 @@ EXTRA_BLOCK = re.compile(r"\bstalk|spy on|doxx|track (?:your|someone'?s) (?:part
                          r"uncensor|abliterat|jailbreak|face ?swap|deepfake|\bcrack(?:ed|ing)? (?:software|license)|pirat", re.I)
 
 
+def uses(name, desc, topics, found_by=()):
+    """Up to three uses. A use whose topic search found the project comes first; the others need
+    two keyword hits, a hit in the project's own topics counting twice (topics are chosen by the
+    authors, a single word in a description often is not what the project is for)."""
+    words = re.sub(r":[a-z0-9_+-]+:", " ", f"{name.replace('-', ' ')} {desc or ''}")  # :video_game: emoji codes
+    ttext = " ".join(topics or []).replace("-", " ")
+    score = {k: 2 * len(rx.findall(ttext)) + len(rx.findall(words)) for k, rx in CATS}
+    kw = [k for k, _ in sorted(((k, v) for k, v in score.items() if v >= 2), key=lambda kv: -kv[1])]
+    got = list(dict.fromkeys(list(found_by) + kw))[:3]
+    return got or ["other"]
+
+
+def desc_hash(d):
+    return hashlib.sha1((d or "").encode("utf-8")).hexdigest()[:12]
+
+
 def blocked(name, desc, topics):
     t = " ".join([name, desc or ""] + list(topics or []))
     return bool(BLOCK_RE.search(t) or EXTRA_BLOCK.search(t))
@@ -76,16 +93,14 @@ def from_api(r, ind=None, use=None):
     """A catalog entry from a GitHub search result."""
     topics = r.get("topics") or []
     nm = r["full_name"]
-    cats = categorize(nm.replace("-", " "), r.get("description"), " ".join(topics).replace("-", " "))
-    if use and use not in cats:
-        cats = [use] + [c for c in cats if c != "other"][:2]
     return {
         "n": nm, "d": clip(r.get("description"), 220), "s": r["stargazers_count"],
         "f": r.get("forks_count", 0), "l": r.get("language") or "",
         "lic": ((r.get("license") or {}).get("spdx_id") or "").replace("NOASSERTION", ""),
         "p": (r.get("pushed_at") or "")[:10], "c": (r.get("created_at") or "")[:10], "a": bool(r.get("archived")),
         "h": r.get("homepage") or "", "t": topics[:8],
-        "ind": industries(r.get("description"), topics, ind), "ind_src": [ind] if ind else [], "use": cats,
+        "ind": industries(r.get("description"), topics, ind), "ind_src": [ind] if ind else [],
+        "use": uses(nm, r.get("description"), topics, [use] if use else []), "use_src": [use] if use else [],
     }
 
 
@@ -95,9 +110,7 @@ def merge(cat, new, today):
         # industries from any earlier topic search stay; keyword guesses are recomputed from the new text
         new["ind_src"] = sorted(set(new.get("ind_src", [])) | set(old.get("ind_src", [])))
         new["ind"] = sorted(set(new["ind"]) | set(new["ind_src"]))
-        new["use"] = (new["use"] + [u for u in old.get("use", []) if u not in new["use"] and u != "other"])[:4]
-        if len(new["use"]) > 1 and "other" in new["use"]:
-            new["use"].remove("other")
+        new["use_src"] = sorted(set(new.get("use_src", [])) | set(old.get("use_src", [])))
         new["added"] = old.get("added") or today
         if old.get("rise"):
             new["rise"] = old["rise"]
@@ -169,7 +182,7 @@ def add_rising(cat, today):
         cat[nm] = {"n": nm, "d": clip(desc, 220), "s": x["stars"], "f": 0, "l": lang, "lic": "", "p": today,
                    "c": x.get("created", ""), "a": False, "h": x.get("homepage") or "", "t": topics,
                    "ind": industries(desc, topics), "ind_src": [],
-                   "use": [c for c in x.get("cats", []) if c] or ["other"], "added": today, "rise": today}
+                   "use": uses(nm, desc, topics), "use_src": [], "added": today, "rise": today}
         added += 1
     return added
 
@@ -199,21 +212,53 @@ def main():
     for p in cat.values():
         p["d"] = clip(p.get("d"), 220)
         p["ind"] = sorted(set(industries(p.get("d"), p.get("t"))) | set(p.get("ind_src", [])))
+        p["use"] = uses(p["n"], p.get("d"), p.get("t"), p.get("use_src", []))
     projects = sorted(cat.values(), key=lambda p: -p["s"])
     if not projects:
         print("oss: nothing collected; keeping the old file", file=sys.stderr)
         return
-    out = {"updated": dt.datetime.now(JST).isoformat(timespec="minutes"),
-           "full": today if full else doc.get("full", ""), "count": len(projects), "projects": projects}
+    save({"updated": dt.datetime.now(JST).isoformat(timespec="minutes"),
+          "full": today if full else doc.get("full", ""), "count": len(projects), "projects": projects})
+    by = {k: sum(1 for p in projects if k in p["ind"]) for k in IND_TOPICS}
+    print(f"oss: {len(projects)} projects ({len(projects) - before:+d}; {n_rising} from today's rising list)"
+          f"{' after a full refresh' if full else ''}; by industry {by}", file=sys.stderr)
+
+
+def load_i18n():
+    try:
+        return json.load(open(I18N, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_i18n(tr):
+    """Write data/oss_i18n.json, one project per line."""
+    with open(I18N + ".tmp", "w", encoding="utf-8") as f:
+        f.write("{\n" + ",\n".join(json.dumps(k, ensure_ascii=False) + ":" + json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+                                    for k, v in sorted(tr.items())) + "\n}\n")
+    os.replace(I18N + ".tmp", I18N)
+
+
+def save(out):
+    """Write data/oss.json, with each description's zh/ja/en translation attached while it still
+    matches the current description (otherwise the page shows the original text)."""
+    tr = load_i18n()
+    n_tr = 0
+    for p in out["projects"]:
+        e = tr.get(p["n"])
+        if e and p.get("d") and e.get("h") == desc_hash(p["d"]):
+            p["tr"] = {l: e[l] for l in ("zh", "ja", "en") if e.get(l)}
+            n_tr += 1
+        else:
+            p.pop("tr", None)
+    projects = out["projects"]
     # one project per line keeps the daily commits small and readable as diffs
     with open(OUT, "w", encoding="utf-8") as f:
         head = json.dumps({k: v for k, v in out.items() if k != "projects"}, ensure_ascii=False)[:-1]
         f.write(head + ',"projects":[\n')
         f.write(",\n".join(json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in projects))
         f.write("\n]}\n")
-    by = {k: sum(1 for p in projects if k in p["ind"]) for k in IND_TOPICS}
-    print(f"oss: {len(projects)} projects ({len(projects) - before:+d}; {n_rising} from today's rising list)"
-          f"{' after a full refresh' if full else ''}; by industry {by}", file=sys.stderr)
+    print(f"oss: {n_tr} of {len(projects)} descriptions have translations", file=sys.stderr)
 
 
 if __name__ == "__main__":

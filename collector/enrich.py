@@ -6,6 +6,8 @@
                                 data/pr_cache.json (collect.py merges the open ones)
   python3 enrich.py translate   translate name / summary / prize / eligibility of every listed
                                 contest into zh, ja and en; stored in data/i18n.json
+  python3 enrich.py oss         translate open-source project descriptions (data/oss.json) that have
+                                no translation yet into zh, ja and en; stored in data/oss_i18n.json
 
 Both steps cache their results in the repo, so each release is judged once and each contest is
 translated once (again only if its text changes). Without ANTHROPIC_API_KEY both steps do nothing.
@@ -287,14 +289,57 @@ def run_translate():
     save(i18n_p, {k: v for k, v in i18n.items() if k in live})
 
 
+OSS_BATCH = 40
+OSS_MAX = 400          # descriptions sent per run at most
+OSS_SYSTEM = """You translate one-line descriptions of open-source GitHub projects for a trilingual catalog.
+For each item give natural, concise Simplified Chinese (zh), Japanese (ja) and English (en) versions.
+Keep product names, code names and technical terms as they are. Keep the meaning; do not add claims.
+If the source is already in one of the languages, return it lightly cleaned for that language. Max 120 characters each."""
+OSS_SCHEMA = {
+    "type": "object",
+    "properties": {"items": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"n": {"type": "string"}, "zh": {"type": "string"}, "ja": {"type": "string"}, "en": {"type": "string"}},
+        "required": ["n", "zh", "ja", "en"], "additionalProperties": False}}},
+    "required": ["items"], "additionalProperties": False,
+}
+
+
+def run_oss():
+    import oss
+    doc = load(oss.OUT, {})
+    projects = doc.get("projects", [])
+    tr = oss.load_i18n()
+    todo = [p for p in projects if p.get("d") and tr.get(p["n"], {}).get("h") != oss.desc_hash(p["d"])][:OSS_MAX]
+    print(f"oss: {len(projects)} projects, {len(todo)} descriptions to translate this run", file=sys.stderr)
+    cl = claude_or_none() if todo else None
+    if cl:
+        for i in range(0, len(todo), OSS_BATCH):
+            batch = todo[i:i + OSS_BATCH]
+            res = cl.ask(OSS_SYSTEM, json.dumps({"items": [{"n": p["n"], "d": p["d"]} for p in batch]}, ensure_ascii=False), OSS_SCHEMA)
+            got = {x["n"]: x for x in (res or {}).get("items", [])}
+            for p in batch:
+                x = got.get(p["n"])
+                if x and all(x[l].strip() for l in LANGS):
+                    tr[p["n"]] = {"h": oss.desc_hash(p["d"]), **{l: x[l].strip() for l in LANGS}}
+            print(f"  translated {min(i + OSS_BATCH, len(todo))}/{len(todo)}", file=sys.stderr)
+        cl.report()
+    live = {p["n"] for p in projects}
+    oss.save_i18n({k: v for k, v in tr.items() if k in live})
+    if projects:
+        oss.save(doc)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["pr", "translate"])
+    ap.add_argument("step", choices=["pr", "translate", "oss"])
     ap.add_argument("--cache", default=os.path.join(HERE, ".cache"))
     ap.add_argument("--today", default=dt.datetime.now(JST).date().isoformat())
     a = ap.parse_args()
     if a.step == "pr":
         run_pr(Fetcher(a.cache), a.today)
+    elif a.step == "oss":
+        run_oss()
     else:
         run_translate()
 

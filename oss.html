@@ -238,7 +238,7 @@ function items(skip){
  const q=st.q.trim().toLowerCase(),since=ago(183);
  return D.projects.filter(p=>(skip==='ind'||st.ind==='all'||p.ind.includes(st.ind))&&(skip==='cat'||st.cat==='all'||usesOf(p).includes(st.cat))
   &&(!st.pl||p.l===st.pl)&&(!st.lic||licKind(p)===st.lic)&&(!st.active||p.p>=since)&&(!st.favOnly||FAV.has(p.n))
-  &&(!q||`${p.n} ${p.d} ${(p.t||[]).join(' ')}`.toLowerCase().includes(q)));
+  &&(!q||`${p.n} ${p.d} ${p.tr?Object.values(p.tr).join(' '):''} ${(p.t||[]).join(' ')}`.toLowerCase().includes(q)));
 }
 function sorted(r){
  const k=st.sort;if(k==='s')return r;
@@ -260,12 +260,12 @@ function row(p,i,L){
  if(FIRST&&p.added>FIRST&&p.added>=ago(14))badges.push(t.newB);
  if(p.rise&&p.rise>=ago(14))badges.push(t.riseB);
  const tags=[...p.ind.map(k=>INDS[k]?.[x]).filter(Boolean).map(s=>'◆ '+s),...usesOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>'#'+CATS[c][x])];
- const orig=p.d&&L!=='en'&&!/[぀-ヿ一-鿿]/.test(p.d)&&t.orig?` <span class="sub">(${esc(t.orig)})</span>`:'';
+ const d=(p.tr&&p.tr[L])||p.d,orig=d===p.d&&p.d&&L!=='en'&&!/[぀-ヿ一-鿿]/.test(p.d)&&t.orig?` <span class="sub">(${esc(t.orig)})</span>`:'';
  const [owner,repo]=p.n.split('/');
  return`<li class="k"><div class="rk${i<3&&st.sort==='s'?' top':''}">${i+1}</div>
   <div><h2><a href="https://github.com/${esc(p.n)}" target="_blank" rel="noopener" data-go="${esc(p.n)}">${esc(repo)}</a>${badges.map(b=>` <span class="bd">${esc(b)}</span>`).join('')}</h2>
    <p class="sub">${esc(owner)}</p>
-   ${p.d?`<p>${esc(p.d)}${orig}</p>`:''}
+   ${d?`<p${d!==p.d?` title="${esc(p.d)}"`:''}>${esc(d)}${orig}</p>`:''}
    <p class="sub">${sub.join(' · ')}</p>
    ${tags.length?`<div class="tags">${tags.map(g=>`<span>${esc(g)}</span>`).join('')}</div>`:''}</div>
   <div class="m"><button class="fav" data-fav="${esc(p.n)}" aria-pressed="${fav}" aria-label="${esc(fav?t.unfav:t.fav)}: ${esc(p.n)}" title="${esc(fav?t.unfav:t.fav)}">${fav?'★':'☆'}</button></div></li>`;

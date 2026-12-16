@@ -28,12 +28,12 @@ BLOCK_RE = re.compile(r"nsfw|porn|hentai|nude|naked|nudify|undress|deepnude|only
 
 # what a project is for; an item can be in up to three categories (checked in this order)
 CATS = [
-    ("agent", r"\bagents?\b|agentic|\bmcp\b|automat|workflow|computer[- ]use|browser[- ]use|autonomous|\bskills?\b"),
+    ("agent", r"\bagents?\b|agentic|\bmcp\b|\bautomat(?:e[ds]?|ion|ions|ing)\b|workflow|computer[- ]use|browser[- ]use|autonomous|\bskills?\b"),
     ("code", r"\bcod(e|ing)\b|\bide\b|terminal|\bcli\b|compiler|devtool|developer|programming|vscode|neovim|\bvim\b|copilot|\blsp\b|\bgit\b|debug|refactor|\brust\b|typescript|python library"),
-    ("vision", r"image|photo|vision|\bocr\b|diffusion|comfyui|\blora\b|segment|detection|\bface\b|avatar|upscal|\bsvg\b|illustrat|drawing|paint|\bdesign\b|text-to-image|image-to-image"),
+    ("vision", r"image|photo|vision|\bocr\b|diffusion|comfyui|\blora\b|segment|detection|\bface\b|avatar|upscal|\bsvg\b|illustrat|\bdrawing|\bpaint(?:ing|er|s)?\b|\bdesign\b|text-to-image|image-to-image"),
     ("video", r"video|animation|\bfilm\b|movie|\banime\b|text-to-video|image-to-video|lip-?sync"),
-    ("audio", r"audio|speech|voice|\btts\b|\basr\b|whisper|music|\bsongs?\b|sound|podcast|text-to-speech|automatic-speech-recognition|text-to-audio|transcri"),
-    ("3d", r"\b3d\b|\bgames?\b|gaming|unity|unreal|blender|\bcad\b|\bmesh\b|gaussian|nerf|robot|image-to-3d|text-to-3d|emulat|xbox|nintendo"),
+    ("audio", r"audio|speech|\bvoices?\b|\btts\b|\basr\b|whisper|music|\bsongs?\b|\bsounds?\b|podcast|text-to-speech|automatic-speech-recognition|text-to-audio|transcri"),
+    ("3d", r"\b3d\b|\bgames?\b|gaming|\bunity\b|unreal|blender|\bcad\b|\bmesh\b|gaussian|nerf|robot|image-to-3d|text-to-3d|emulat|xbox|nintendo"),
     ("knowledge", r"\brag\b|knowledge|\bpdf\b|document|\bdocs\b|\bnotes?\b|retriev|embedding|feature-extraction|sentence-similarity|\bwiki\b|markdown|obsidian|notion|\bsearch\b|research|paper"),
     ("data", r"\bdata\b|dataset|analytic|database|\bsql\b|dashboard|spreadsheet|\betl\b|scrap|crawl|finance|trading|stock"),
     ("infra", r"\blocal\b|self-host|inference|\bgguf\b|ollama|llama\.cpp|\bvllm\b|quantiz|\bgpu\b|cuda|\brocm\b|serving|kubernetes|docker|\bcloud\b|\bserver\b|post-training|fine-?tun|training"),

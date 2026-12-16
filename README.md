@@ -48,6 +48,7 @@ The page filters by industry, use, programming language, licence type (permissiv
 - `collector/enrich.py` — the two AI steps (needs the `anthropic` package and an API key; does nothing without a key):
   - `enrich.py pr` reads Japanese press releases on PR TIMES and asks Claude whether each one is an open AI contest call; the answers are kept in `data/pr_cache.json`, so each release is judged once.
   - `enrich.py translate` translates each contest's name, summary, prize and eligibility into the other two languages; kept in `data/i18n.json` and redone only when the text changes.
+  - `enrich.py oss` translates open-source project descriptions that have no translation yet into Chinese, Japanese and English (up to 400 a run); kept in `data/oss_i18n.json` and attached to `data/oss.json`.
 - `data/manual.json` — optional hand-curated entries (same fields as collected ones), merged in on every run.
 - `.github/workflows/update.yml` — runs the collectors every day at 06:17 JST (the open-source catalog's full refresh on Mondays) and publishes the site to GitHub Pages.
 
@@ -73,6 +74,7 @@ pip install anthropic
 python3 collector/enrich.py pr          # press releases -> data/pr_cache.json
 python3 collector/collect.py            # all sources (+ open calls from pr_cache.json)
 python3 collector/enrich.py translate   # -> data/i18n.json
+python3 collector/enrich.py oss         # -> data/oss_i18n.json
 python3 collector/collect.py --only aibetas
 GITHUB_TOKEN=... python3 collector/oss.py --full   # open-source catalog -> data/oss.json
 python3 -m http.server                  # then open http://localhost:8000
@@ -88,7 +90,7 @@ python3 -m http.server                  # then open http://localhost:8000
 
 ## Known gaps
 
-- Open-source finder: project descriptions are shown in their original language (mostly English). Industry and use labels come from keywords and topics and can be wrong.
+- Open-source finder: descriptions of the current catalog are translated into Chinese, Japanese and English (`data/oss_i18n.json`). Projects added later, or whose description changes, show the original text until `enrich.py oss` runs with an API key. Industry and use labels come from GitHub topics and keyword scores and can still be wrong.
 
 - Without an API key, contest text is shown in its original language (the interface, categories, dates and prize amounts are still translated). Translations are machine translations; each card links back to the original text.
 - Press-release judgements come from a model and can be wrong; anything it marks as open is shown with the release as its source. At most 40 new releases are judged per run, so the first few runs work through the backlog.
