@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T12:50+09:00",
- "count": 109,
+ "updated": "2026-12-16T14:24+09:00",
+ "count": 110,
  "contests": [
   {
    "src": "manual",
@@ -26,6 +26,10 @@
    "ai_focus": true,
    "id": "50e6cadb45",
    "also": [
+    {
+     "src": "koubo",
+     "src_url": "https://koubo.jp/contest/415110"
+    },
     {
      "src": "koubodatabase",
      "src_url": "https://www.koubodatabase.com/archives/72782"
@@ -79,6 +83,10 @@
    "ai_focus": true,
    "id": "fe67d7952f",
    "also": [
+    {
+     "src": "koubo",
+     "src_url": "https://koubo.jp/contest/406529"
+    },
     {
      "src": "koubodatabase",
      "src_url": "https://www.koubodatabase.com/archives/72164"
@@ -350,30 +358,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/metamorph-tapnow-winter-2027",
-   "region": "global",
-   "name": "MetaMorph x TapNow — Winter Activation",
-   "organizer": "MetaMorph × TapNow",
-   "url": "https://filmfreeway.com/MetaMorphxTapNow",
-   "deadline": "2026-12-30",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "£500 cash plus 20,000 TapNow credits to the seasonal winner (10,000 to runner-up); finalists advance to the MetaMorph Award 2027 Winter: opens Oct 16, closes Dec 30, winner announced Jan 15, 2027 Spr…",
-   "prize_amt": 500,
-   "prize_cur": "GBP",
-   "elig": "Worldwide, free entry. At least 50% of the film must be generated using TapNow with a public canvas.",
-   "tools": "TapNow",
-   "free": true,
-   "summary": "Second of four free seasonal AI filmmaking competitions leading to the MetaMorph AI Award 2027; at least 50% of each film must be generated with TapNow on a public canvas.",
-   "online": false,
-   "event": "2027-01-15",
-   "id": "4db37728e7"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/dobogo-ai-series-awards-2027",
    "region": "global",
    "name": "Dobogó AI Series Awards 2027",
@@ -395,6 +379,30 @@
    "online": false,
    "event": "2027-03-05",
    "id": "f9cd2cb647"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/metamorph-tapnow-winter-2027",
+   "region": "global",
+   "name": "MetaMorph x TapNow — Winter Activation",
+   "organizer": "MetaMorph × TapNow",
+   "url": "https://filmfreeway.com/MetaMorphxTapNow",
+   "deadline": "2026-12-30",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "£500 cash plus 20,000 TapNow credits to the seasonal winner (10,000 to runner-up); finalists advance to the MetaMorph Award 2027 Winter: opens Oct 16, closes Dec 30, winner announced Jan 15, 2027 Spr…",
+   "prize_amt": 500,
+   "prize_cur": "GBP",
+   "elig": "Worldwide, free entry. At least 50% of the film must be generated using TapNow with a public canvas.",
+   "tools": "TapNow",
+   "free": true,
+   "summary": "Second of four free seasonal AI filmmaking competitions leading to the MetaMorph AI Award 2027; at least 50% of each film must be generated with TapNow on a public canvas.",
+   "online": false,
+   "event": "2027-01-15",
+   "id": "4db37728e7"
   },
   {
    "src": "aibetas",
@@ -421,99 +429,27 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/reelflix-ai-series-competition-2026",
+   "src_url": "https://aifilmcontests.com/contests/berlin-ai-film-festival-2026",
    "region": "global",
-   "name": "The ReelFlix AI Series Competition",
-   "organizer": "ReelFlix",
-   "url": "https://reelflix.app/competition",
+   "name": "Berlin AI Film Festival (2nd Edition)",
+   "organizer": "Berlin AI Film Festival",
+   "url": "https://filmfreeway.com/AIBerlin",
    "deadline": "2026-12-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "$100,000 total: $50,000 / $30,000 / $20,000 , plus five $1,000 runner-up prizes Three winners each get a 24-month distribution deal on ReelFlix Finalists announced Feb 15, 2027; winners announced Mar…",
-   "prize_amt": 100000,
-   "prize_cur": "USD",
-   "elig": "Open worldwide to creators 18+, solo or team, where entering is legal. ReelFlix staff and close family cannot enter. Series must be AI-made; live-action work is not eligible.",
-   "tools": "Any AI tool.",
-   "free": true,
-   "summary": "A free competition for original, fully AI-made vertical drama series of at least 20 episodes, with cash prizes and a distribution deal on ReelFlix for the top three series.",
-   "online": false,
-   "event": "2027-03-01",
-   "id": "75fec67624"
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/reel-sessions-black-ai-film-festival-2026",
-   "region": "global",
-   "name": "Reel Sessions: The Black AI Film Festival",
-   "organizer": "Playground Pastime & The Referral Store, LLC (Founder/Curator: Kimberly Offord)",
-   "url": "https://filmfreeway.com/ReelSessionsBlackAIFilmFest",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Official Selection laurels; annual Film of the Year, Visionary of the Year, and Audience Choice awards Quarterly: Best Film, Best Afro-Futures Film, Best Micro-Series Pilot, Curator's Choice Annual:…",
+   "prize_text": "TBA Awards across categories Best Full AI Film Best Mixed AI Film",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Open to filmmakers worldwide; fully online.",
-   "tools": "AI-assisted",
+   "elig": "Open internationally; FilmFreeway submissions",
+   "tools": "Any AI tools — either 100% AI-generated or meaningful AI integration",
    "free": null,
-   "summary": "A quarterly showcase built specifically for Black creators working with AI — one of the few recurring AI film programs centered on Afro-Futurism and Black storytelling. Reel Sessions welcomes AI-assisted, AI-generated, and AI-themed short films where AI serve…",
+   "summary": "Second edition of the Berlin AI film festival accepting both 100% AI-generated films and hybrid works with meaningful AI integration. Low entry fees ($10–$40 depending on deadline tier). Event February 16–17, 2027.",
    "online": false,
-   "event": "2026-12-31",
-   "id": "c535d83874"
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/waiff-africa-abidjan-2027",
-   "region": "global",
-   "name": "WAIFF Africa — Abidjan 2027",
-   "organizer": "World AI Film Festival (WAIFF) / Institut EuropIA",
-   "url": "https://worldaifilmfestival.com/abidjan/",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Festival selection; top 5 films advance to WAIFF Cannes 2027 Road to Cannes Selection (no cash prize published)",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open only to creators of, or legally residing in: Benin, Burkina Faso, Cote d'Ivoire, Guinea, Mali, Mauritania, Nigeria, Senegal, Chad, Togo. Fully AI-generated or hybrid (AI + live-action) works eli…",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "Pan-African regional edition of the World AI Film Festival based in Abidjan, open to creators from ten Francophone West/Central African countries; the five jury-selected films advance to the WAIFF Cannes 2027 Road to Cannes Selection.",
-   "online": false,
-   "event": "2027-02-06",
-   "id": "cb3813730b"
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/ai-film-ads-awards-india-2026",
-   "region": "global",
-   "name": "AI Film & Ads Awards India",
-   "organizer": "KM Universe",
-   "url": "https://filmfreeway.com/aifilmawardsIndia",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Crystal Brain Award + category prizes Crystal Brain Award for the top winner 5 competitive categories: Best Short Hybrid (0-5 min), Best Feature Hybrid (6-30 min), Best Impact (0-5 min), Best Concept…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open globally, films 0-30 minutes",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "India's international AI film + ads awards from KM Universe — five competitive categories all eligible for the Crystal Brain Award. Currently offering a 50% discount with code AIFILMAWARDSMUMBAI. One of the few AI awards specifically welcoming both narrative…",
-   "online": false,
-   "event": "2026-12-31",
-   "id": "4dd62dfdcc"
+   "event": "2027-02-16",
+   "id": "d4215780db"
   },
   {
    "src": "aifilmcontests",
@@ -541,27 +477,51 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/neocinema-ai-film-festival-2026",
+   "src_url": "https://aifilmcontests.com/contests/ai-film-ads-awards-india-2026",
    "region": "global",
-   "name": "NeoCinema AI Film Festival — The Statuette for Algorithmic Art",
-   "organizer": "NeoCinema",
-   "url": "https://filmfreeway.com/NeoCinemaAIFilmFestival",
+   "name": "AI Film & Ads Awards India",
+   "organizer": "KM Universe",
+   "url": "https://filmfreeway.com/aifilmawardsIndia",
    "deadline": "2026-12-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "NeoCinema AI Statuette Official NeoCinema AI Statuette (custom-fabricated) Featured Winner Profile + Interview Full festival-season promotion across social",
+   "prize_text": "Crystal Brain Award + category prizes Crystal Brain Award for the top winner 5 competitive categories: Best Short Hybrid (0-5 min), Best Feature Hybrid (6-30 min), Best Impact (0-5 min), Best Concept…",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Original AI work under 3 min. English subtitles required for non-English films. Filmmaker must own all rights",
+   "elig": "Open globally, films 0-30 minutes",
    "tools": "Any AI tool",
    "free": null,
-   "summary": "A new statuette enters the AI film circuit. NeoCinema awards a custom-fabricated trophy plus dedicated winner profiles across festival channels — three categories cover AI music videos, microshorts under 3 min, and hybrid live-action/AI films. Built for filmm…",
+   "summary": "India's international AI film + ads awards from KM Universe — five competitive categories all eligible for the Crystal Brain Award. Currently offering a 50% discount with code AIFILMAWARDSMUMBAI. One of the few AI awards specifically welcoming both narrative…",
    "online": false,
    "event": "2026-12-31",
-   "id": "7cc8ff6a64"
+   "id": "4dd62dfdcc"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/reelflix-ai-series-competition-2026",
+   "region": "global",
+   "name": "The ReelFlix AI Series Competition",
+   "organizer": "ReelFlix",
+   "url": "https://reelflix.app/competition",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "$100,000 total: $50,000 / $30,000 / $20,000 , plus five $1,000 runner-up prizes Three winners each get a 24-month distribution deal on ReelFlix Finalists announced Feb 15, 2027; winners announced Mar…",
+   "prize_amt": 100000,
+   "prize_cur": "USD",
+   "elig": "Open worldwide to creators 18+, solo or team, where entering is legal. ReelFlix staff and close family cannot enter. Series must be AI-made; live-action work is not eligible.",
+   "tools": "Any AI tool.",
+   "free": true,
+   "summary": "A free competition for original, fully AI-made vertical drama series of at least 20 episodes, with cash prizes and a distribution deal on ReelFlix for the top three series.",
+   "online": false,
+   "event": "2027-03-01",
+   "id": "75fec67624"
   },
   {
    "src": "aifilmcontests",
@@ -613,27 +573,75 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/berlin-ai-film-festival-2026",
+   "src_url": "https://aifilmcontests.com/contests/reel-sessions-black-ai-film-festival-2026",
    "region": "global",
-   "name": "Berlin AI Film Festival (2nd Edition)",
-   "organizer": "Berlin AI Film Festival",
-   "url": "https://filmfreeway.com/AIBerlin",
+   "name": "Reel Sessions: The Black AI Film Festival",
+   "organizer": "Playground Pastime & The Referral Store, LLC (Founder/Curator: Kimberly Offord)",
+   "url": "https://filmfreeway.com/ReelSessionsBlackAIFilmFest",
    "deadline": "2026-12-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "TBA Awards across categories Best Full AI Film Best Mixed AI Film",
+   "prize_text": "Official Selection laurels; annual Film of the Year, Visionary of the Year, and Audience Choice awards Quarterly: Best Film, Best Afro-Futures Film, Best Micro-Series Pilot, Curator's Choice Annual:…",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Open internationally; FilmFreeway submissions",
-   "tools": "Any AI tools — either 100% AI-generated or meaningful AI integration",
+   "elig": "Open to filmmakers worldwide; fully online.",
+   "tools": "AI-assisted",
    "free": null,
-   "summary": "Second edition of the Berlin AI film festival accepting both 100% AI-generated films and hybrid works with meaningful AI integration. Low entry fees ($10–$40 depending on deadline tier). Event February 16–17, 2027.",
+   "summary": "A quarterly showcase built specifically for Black creators working with AI — one of the few recurring AI film programs centered on Afro-Futurism and Black storytelling. Reel Sessions welcomes AI-assisted, AI-generated, and AI-themed short films where AI serve…",
    "online": false,
-   "event": "2027-02-16",
-   "id": "d4215780db"
+   "event": "2026-12-31",
+   "id": "c535d83874"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/waiff-africa-abidjan-2027",
+   "region": "global",
+   "name": "WAIFF Africa — Abidjan 2027",
+   "organizer": "World AI Film Festival (WAIFF) / Institut EuropIA",
+   "url": "https://worldaifilmfestival.com/abidjan/",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Festival selection; top 5 films advance to WAIFF Cannes 2027 Road to Cannes Selection (no cash prize published)",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open only to creators of, or legally residing in: Benin, Burkina Faso, Cote d'Ivoire, Guinea, Mali, Mauritania, Nigeria, Senegal, Chad, Togo. Fully AI-generated or hybrid (AI + live-action) works eli…",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "Pan-African regional edition of the World AI Film Festival based in Abidjan, open to creators from ten Francophone West/Central African countries; the five jury-selected films advance to the WAIFF Cannes 2027 Road to Cannes Selection.",
+   "online": false,
+   "event": "2027-02-06",
+   "id": "cb3813730b"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/neocinema-ai-film-festival-2026",
+   "region": "global",
+   "name": "NeoCinema AI Film Festival — The Statuette for Algorithmic Art",
+   "organizer": "NeoCinema",
+   "url": "https://filmfreeway.com/NeoCinemaAIFilmFestival",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "NeoCinema AI Statuette Official NeoCinema AI Statuette (custom-fabricated) Featured Winner Profile + Interview Full festival-season promotion across social",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Original AI work under 3 min. English subtitles required for non-English films. Filmmaker must own all rights",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "A new statuette enters the AI film circuit. NeoCinema awards a custom-fabricated trophy plus dedicated winner profiles across festival channels — three categories cover AI music videos, microshorts under 3 min, and hybrid live-action/AI films. Built for filmm…",
+   "online": false,
+   "event": "2026-12-31",
+   "id": "7cc8ff6a64"
   },
   {
    "src": "aifilmcontests",
@@ -1357,30 +1365,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/expo-ai-film-festival-dubai-2027",
-   "region": "global",
-   "name": "Expo AI Film Festival Dubai 2027",
-   "organizer": "Expo City Dubai / Dubai Film & TV Commission",
-   "url": "https://www.aifilmfest.ae/",
-   "deadline": "2027-01-21",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Official Expo City Dubai screening + government-backed recognition Best AI Short Film award Live screening at Expo City Dubai Industry exposure across the UAE creative economy",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open globally; films under 10 minutes incorporating AI in text, audio, or video",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "Dubai's official government-backed AI film festival, hosted at the Expo City venue. Best AI Short Film category accepting films under 10 minutes built with AI tools across script, image, video, or sound. Earlybird May 14, final deadline January 21, 2027, even…",
-   "online": false,
-   "event": "2027-03-18",
-   "id": "18700eb90e"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/lundinstudio-ai-film-festival-2027",
    "region": "global",
    "name": "LundinStudio AI Film Festival 2027 (Australia's First)",
@@ -1426,6 +1410,30 @@
    "online": false,
    "event": "2027-06-25",
    "id": "a77a65a2dd"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/expo-ai-film-festival-dubai-2027",
+   "region": "global",
+   "name": "Expo AI Film Festival Dubai 2027",
+   "organizer": "Expo City Dubai / Dubai Film & TV Commission",
+   "url": "https://www.aifilmfest.ae/",
+   "deadline": "2027-01-21",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Official Expo City Dubai screening + government-backed recognition Best AI Short Film award Live screening at Expo City Dubai Industry exposure across the UAE creative economy",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open globally; films under 10 minutes incorporating AI in text, audio, or video",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "Dubai's official government-backed AI film festival, hosted at the Expo City venue. Best AI Short Film category accepting films under 10 minutes built with AI tools across script, image, video, or sound. Earlybird May 14, final deadline January 21, 2027, even…",
+   "online": false,
+   "event": "2027-03-18",
+   "id": "18700eb90e"
   },
   {
    "src": "aifilmcontests",
@@ -1477,27 +1485,27 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/altera-festival-2027",
+   "src_url": "https://aifilmcontests.com/contests/chicago-ai-film-festival-2027",
    "region": "global",
-   "name": "Altera Festival 2027",
-   "organizer": "Altera Media",
-   "url": "https://filmfreeway.com/alterafestival",
+   "name": "Chicago AI Film Festival 2027 (Playground Pastime)",
+   "organizer": "Playground Pastime / The Referral Store, LLC",
+   "url": "https://filmfreeway.com/PlaygroundPastime_Chicago",
    "deadline": "2027-01-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "Best of Festival + 8 category winners; no guaranteed cash — winners get a 1:1 industry mentorship session and screening in front of distributors/platforms Earlybird deadline Dec 15, 2026 Regular dead…",
+   "prize_text": "Festival screening in Chicago + filmmaker spotlight (no cash prize stated) Festival screening in Chicago and filmmaker spotlight Industry visibility with film/entertainment professionals Festival rec…",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Open worldwide, 18+ (or parental consent). Film must be completed on/after Apr 1, 2026, max 30 minutes, AI must be central to the work.",
+   "elig": "Open to creators worldwide, 18+. Films must be created using AI tools; traditional filmmaking techniques may be incorporated.",
    "tools": "Any AI tool",
-   "free": null,
-   "summary": "An AI film festival in Atlanta where AI must be central to the work (hybrid live-action/AI welcome). Two days of filmmaker talks and industry sessions culminate in the Altera Awards across 8 genre categories, with Official Selections screened for distributors…",
+   "free": true,
+   "summary": "A Chicago-based AI film festival welcoming short AI films, long-form AI films, trailers, music videos and micro-series made with AI tools, with a strong focus on underrepresented voices. Final deadline Jan 31, 2027.",
    "online": false,
-   "event": "2027-04-17",
-   "id": "ce0134810f"
+   "event": "2027-01-31",
+   "id": "f4983c34ef"
   },
   {
    "src": "aifilmcontests",
@@ -1525,27 +1533,51 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/chicago-ai-film-festival-2027",
+   "src_url": "https://aifilmcontests.com/contests/hapeel-greenlight-challenge-2027",
    "region": "global",
-   "name": "Chicago AI Film Festival 2027 (Playground Pastime)",
-   "organizer": "Playground Pastime / The Referral Store, LLC",
-   "url": "https://filmfreeway.com/PlaygroundPastime_Chicago",
+   "name": "Hapeel Greenlight Challenge",
+   "organizer": "Hapeel",
+   "url": "https://www.hapeel.com/#/competition",
    "deadline": "2027-01-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "Festival screening in Chicago + filmmaker spotlight (no cash prize stated) Festival screening in Chicago and filmmaker spotlight Industry visibility with film/entertainment professionals Festival rec…",
+   "prize_text": "Top 10 projects packaged and pitched to distributors (no cash prize) Hapeel publishes a winner page for each of the top 10 and they may use the award logo Filmmakers keep all rights to their project…",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Open to creators worldwide, 18+. Films must be created using AI tools; traditional filmmaking techniques may be incorporated.",
-   "tools": "Any AI tool",
-   "free": true,
-   "summary": "A Chicago-based AI film festival welcoming short AI films, long-form AI films, trailers, music videos and micro-series made with AI tools, with a strong focus on underrepresented voices. Final deadline Jan 31, 2027.",
+   "elig": "Open to adults 18 or older who control the rights to their reel. No limit on entries; each submission requires its own $100 entry fee. Submissions outside the Christmas, romance or fantasy genres may…",
+   "tools": "Any-ai-tool",
+   "free": null,
+   "summary": "A paid pitch competition for a feature film proof-of-concept: submit a 60-second-plus reel (made in Hapeel or any tool) plus a 1-3 page treatment in the Christmas, romance or fantasy genre. The top 10 entries are packaged and pitched to distributors by former…",
    "online": false,
    "event": "2027-01-31",
-   "id": "f4983c34ef"
+   "id": "a65a0d5068"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/altera-festival-2027",
+   "region": "global",
+   "name": "Altera Festival 2027",
+   "organizer": "Altera Media",
+   "url": "https://filmfreeway.com/alterafestival",
+   "deadline": "2027-01-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Best of Festival + 8 category winners; no guaranteed cash — winners get a 1:1 industry mentorship session and screening in front of distributors/platforms Earlybird deadline Dec 15, 2026 Regular dead…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open worldwide, 18+ (or parental consent). Film must be completed on/after Apr 1, 2026, max 30 minutes, AI must be central to the work.",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "An AI film festival in Atlanta where AI must be central to the work (hybrid live-action/AI welcome). Two days of filmmaker talks and industry sessions culminate in the Altera Awards across 8 genre categories, with Official Selections screened for distributors…",
+   "online": false,
+   "event": "2027-04-17",
+   "id": "ce0134810f"
   },
   {
    "src": "aifilmcontests",
@@ -1934,30 +1966,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/quince-international-15-second-film-festival-2027",
-   "region": "global",
-   "name": "QUINCE – International 15-Second Film Festival",
-   "organizer": "QUINCE Festival",
-   "url": "https://sites.google.com/view/quincefestival",
-   "deadline": "2027-03-15",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "QUINCE Grand Prize, AI mentions (Best Idea, Visuals, Sound), and Audience Award Diploma, laurels, and a spot in the online gala; no cash prize Verdict and written critiques: Apr 15, 2027 Online gala…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open to any country, any language. Entrants must declare which AI tools they used.",
-   "tools": "Any AI tool.",
-   "free": true,
-   "summary": "An online festival for films of 15 seconds or less (plus up to 3 seconds of credits) made with AI imagery. Entries are judged blind by an AI against a public rubric, and every eligible film gets a written critique.",
-   "online": false,
-   "event": "2027-05-15",
-   "id": "3d7fca418d"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/metamorph-tapnow-spring-2027",
    "region": "global",
    "name": "MetaMorph x TapNow — Spring Activation",
@@ -1979,6 +1987,30 @@
    "online": false,
    "event": "2027-03-30",
    "id": "be6285788c"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/quince-international-15-second-film-festival-2027",
+   "region": "global",
+   "name": "QUINCE – International 15-Second Film Festival",
+   "organizer": "QUINCE Festival",
+   "url": "https://sites.google.com/view/quincefestival",
+   "deadline": "2027-03-15",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "QUINCE Grand Prize, AI mentions (Best Idea, Visuals, Sound), and Audience Award Diploma, laurels, and a spot in the online gala; no cash prize Verdict and written critiques: Apr 15, 2027 Online gala…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open to any country, any language. Entrants must declare which AI tools they used.",
+   "tools": "Any AI tool.",
+   "free": true,
+   "summary": "An online festival for films of 15 seconds or less (plus up to 3 seconds of credits) made with AI imagery. Entries are judged blind by an AI against a public rubric, and every eligible film gets a written critique.",
+   "online": false,
+   "event": "2027-05-15",
+   "id": "3d7fca418d"
   },
   {
    "src": "aibetas",
@@ -2267,30 +2299,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/seoul-ai-film-festival-2027",
-   "region": "global",
-   "name": "Seoul International AI Film Festival (SIAFF) 2027 — 6th Edition",
-   "organizer": "Seoul International AI Film Festival",
-   "url": "https://filmfreeway.com/SEOULINTERNATIONALAIFILMFESTIVAL",
-   "deadline": "2027-04-30",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Trophies and certificates across all award categories Trophy or certificate for each award winner Ten award-winning films screened at the ceremony Winners nominated twice a year for the annual Grand…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open worldwide via online screener only. Non-English films must carry English subtitles. Multiple entries allowed and each entry may be entered in multiple categories.",
-   "tools": "Any AI tools",
-   "free": null,
-   "summary": "Sixth edition of Seoul's AI film festival, with an awards ceremony, screening and gala on 30 May 2027 at the enTravel Cultural Complex in Gangnam, followed by a director–audience talk on 31 May. Around eighteen award categories cover AI film, music video, ani…",
-   "online": false,
-   "event": "2027-05-30",
-   "id": "c28ff4990e"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/global-ai-music-video-awards-2027",
    "region": "global",
    "name": "Global AI Music Video Awards (GAIMVA) 2027",
@@ -2312,6 +2320,30 @@
    "online": false,
    "event": "2027-04-24",
    "id": "63d1650130"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/seoul-ai-film-festival-2027",
+   "region": "global",
+   "name": "Seoul International AI Film Festival (SIAFF) 2027 — 6th Edition",
+   "organizer": "Seoul International AI Film Festival",
+   "url": "https://filmfreeway.com/SEOULINTERNATIONALAIFILMFESTIVAL",
+   "deadline": "2027-04-30",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Trophies and certificates across all award categories Trophy or certificate for each award winner Ten award-winning films screened at the ceremony Winners nominated twice a year for the annual Grand…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open worldwide via online screener only. Non-English films must carry English subtitles. Multiple entries allowed and each entry may be entered in multiple categories.",
+   "tools": "Any AI tools",
+   "free": null,
+   "summary": "Sixth edition of Seoul's AI film festival, with an awards ceremony, screening and gala on 30 May 2027 at the enTravel Cultural Complex in Gangnam, followed by a director–audience talk on 31 May. Around eighteen award categories cover AI film, music video, ani…",
+   "online": false,
+   "event": "2027-05-30",
+   "id": "c28ff4990e"
   },
   {
    "src": "aifilmcontests",
