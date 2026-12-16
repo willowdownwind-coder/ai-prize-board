@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Prize Board</title>
-<meta name="claude:search" content="A trilingual (Chinese, Japanese, English) board of open AI video, image, music, writing and app contests with prizes, collected automatically from public contest listings and sorted by deadline. Visitors filter by category, region and free entry, sort by prize, search, and see days left. Also known as AI赏金榜 or AIコンテストナビ; a contest aggregator or prize tracker.">
+<title>AI黑科技日榜</title>
+<meta name="description" content="每天自动更新的 GitHub 新星项目、Hugging Face 热门模型与 AI 应用、Hacker News 开发者新作。中文、日本語、English。">
+<meta name="claude:search" content="A trilingual (Chinese, Japanese, English) daily list of new and rising open-source tools and AI projects: fast-growing new GitHub repositories, trending Hugging Face models and apps, and Show HN launches, updated automatically every day with an archive by date. Also known as AI黑科技日榜, AIテック日報 or AI Tech Daily; includes a sub-page listing open AI contests with prizes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -79,78 +80,119 @@ footer h3{font-size:17px;margin:0 0 10px}
 footer ul{margin:0;padding-left:1.2em}
 footer li{margin:4px 0}
 footer a{color:inherit}
+
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+.nav a[aria-current=page]{border-bottom-color:var(--hi);font-weight:700}
+.hd-r{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9em);gap:6px 20px;padding:18px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.k{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}li.k .m{grid-column:2}}
+.rk{font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.rk.top{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.k h2{font-size:18px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.k h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.k p{margin:3px 0;font-size:15px}
+.k .sub{font-size:14px;color:var(--mute)}
+.k .sub a{color:inherit}
+.m .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.m small{display:block;font-size:14px;color:var(--mute);margin-top:2px;line-height:1.4}
+#day{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.promo{background:var(--bg);border:1px solid var(--line);padding:20px;color:inherit;text-decoration:none;display:block}
+.promo .k2{font-size:14px;color:var(--mute);margin:0}
+.promo .big{font-size:clamp(48px,8vw,80px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
+.promo .big span{font-size:.3em;font-weight:500;letter-spacing:0;margin-left:6px}
+.promo .nm{font-weight:700;font-size:17px;margin:0;line-height:1.35}
+.promo .go{display:inline-block;margin-top:12px;background:var(--hi);color:var(--hiInk);font-weight:700;padding:6px 12px}
 </style>
 <!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
 <script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="band"><div class="in">
-  <div class="brand" id="brand">AI赏金榜<small id="tag">AI比赛与奖金情报汇总</small></div>
-  <div class="langs" role="group" aria-label="Language">
-    <button id="l-zh" data-l="zh">中文</button><button id="l-ja" data-l="ja">日本語</button><button id="l-en" data-l="en">EN</button>
+  <div class="brand" id="brand">AI黑科技日榜<small id="tag"></small></div>
+  <div class="hd-r">
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./" aria-current="page"></a><a id="navCon" href="contests.html"></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
+    </div>
   </div>
 </div></header>
 
 <section class="band hero"><div class="in">
   <div>
-    <h1 id="h1">正在征集的AI比赛，按截止时间排好了</h1>
-    <p class="lede" id="lede">每天自动从中国、日本和海外的比赛信息源收集AI视频、图像、音乐、写作和开发类比赛。</p>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
     <div class="stats" id="stats"></div>
   </div>
-  <div class="next" id="next" aria-live="polite"></div>
+  <a class="promo" id="promo" href="contests.html"></a>
 </div></section>
 
 <main class="band" style="padding-top:0"><div class="in">
   <div class="controls">
-    <div class="chips" id="cats" role="group"></div>
+    <div class="chips" id="tabs" role="group"></div>
     <div class="row">
-      <div class="chips" id="regs" role="group"></div>
-      <label class="tog"><input type="checkbox" id="free"><span id="freeL">只看免费参加</span></label>
-    </div>
-    <div class="row">
+      <label class="tog"><input type="checkbox" id="ai"><span id="aiL"></span></label>
+      <select id="day" aria-label="Date"></select>
       <input id="q" type="search" autocomplete="off">
-      <select id="sort"><option value="d" id="sD">按截止时间</option><option value="p" id="sP">按奖金高低</option></select>
     </div>
   </div>
   <p class="count" id="count"></p>
-  <ol id="list"><li class="load" id="loading">…</li></ol>
+  <ol id="list"><li class="load">…</li></ol>
   <div class="pager" id="pager" hidden><button id="moreBtn"></button></div>
   <p class="warn" id="warn"></p>
 </div></main>
 
 <footer class="band"><div class="in">
-  <h3 id="srcH">信息来源</h3>
-  <ul id="src"></ul>
+  <h3 id="srcH"></h3>
+  <ul>
+    <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://huggingface.co/" target="_blank" rel="noopener">Hugging Face</a></li>
+    <li><a href="https://news.ycombinator.com/show" target="_blank" rel="noopener">Hacker News · Show HN</a></li>
+  </ul>
 </div></footer>
 
 <script>
 {
 const T={
- zh:{brand:'AI赏金榜',tag:'AI比赛与奖金情报汇总',h1:'正在征集的AI比赛，按截止时间排好了',lede:'每天自动从中国、日本和海外的比赛信息源收集AI视频、图像、音乐、写作和开发类比赛。点名称直达主办方报名页。',open:'个比赛正在征集',week:'个7天内截止',pool:'奖金合计（约）',upd:'更新于',next:'下一个截止',days:'天',today:'今天截止',tbd:'截止待定',all:'全部',q:'搜索比赛名称、主办方',freeL:'只看免费参加',sD:'按截止时间',sP:'按奖金高低',count:n=>`共 ${n} 项`,none:'没有符合条件的比赛',more:'显示更多',warn:'信息由程序从公开页面自动整理，可能有误或已变更。报名前请务必以主办方官网为准。外文比赛的名称和介绍由AI自动翻译，仅供参考。',srcH:'信息来源',elig:'资格',prize:'奖金',tools:'工具',free:'免费参加',detail:'详情来源',orig:{zh:'中文原文',ja:'日文原文',en:'英文原文'},mt:'AI翻译 · 看原文',showTr:'看译文',unk:'奖金见官网',top:'奖金',approx:'约',load:'正在读取比赛数据…',fail:'数据读取失败，请稍后刷新。',title:'AI赏金榜｜AI比赛与奖金情报汇总'},
- ja:{brand:'AIコンテストナビ',tag:'生成AIコンテスト・賞金情報まとめ',h1:'募集中の生成AIコンテストを締切順に',lede:'日本・中国・海外のコンテスト情報源から、AI映像・画像・音楽・文章・開発のコンテストを毎日自動で集めています。名前をタップすると主催者の応募ページへ移動します。',open:'件が募集中',week:'件が7日以内に締切',pool:'賞金合計（概算）',upd:'更新',next:'次の締切',days:'日',today:'本日締切',tbd:'締切未定',all:'すべて',q:'コンテスト名・主催者で検索',freeL:'参加無料のみ',sD:'締切が近い順',sP:'賞金が高い順',count:n=>`${n}件`,none:'条件に合うコンテストはありません',more:'もっと見る',warn:'公開ページからプログラムで自動整理した情報です。誤りや変更の可能性があるため、応募前に必ず主催者の公式ページをご確認ください。外国語のコンテスト名と紹介文はAIによる自動翻訳です。',srcH:'情報源',elig:'応募資格',prize:'賞',tools:'ツール',free:'参加無料',detail:'掲載元',orig:{zh:'中国語原文',ja:'日本語原文',en:'英語原文'},mt:'AI翻訳・原文を表示',showTr:'翻訳を表示',unk:'賞金は公式参照',top:'賞金',approx:'約',load:'コンテスト情報を読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',title:'AIコンテストナビ｜生成AIコンテスト・賞金情報まとめ'},
- en:{brand:'AI Prize Board',tag:'Open AI contests and prizes, in one list',h1:'Open AI contests, sorted by deadline',lede:'Collected daily from contest listings in China, Japan and worldwide: AI video, image, music, writing and app contests. Tap a name to go to the organizer’s entry page.',open:'contests open',week:'close within 7 days',pool:'in prizes (approx.)',upd:'Updated',next:'Next deadline',days:'days',today:'Closes today',tbd:'Deadline TBD',all:'All',q:'Search name or organizer',freeL:'Free to enter only',sD:'Deadline soonest',sP:'Biggest prize',count:n=>`${n} contests`,none:'No contests match',more:'Show more',warn:'Compiled automatically from public pages; details may be wrong or out of date. Always check the organizer’s official page before entering. Names and descriptions in other languages are translated by AI.',srcH:'Sources',elig:'Eligibility',prize:'Prize',tools:'Tools',free:'Free entry',detail:'Listed on',orig:{zh:'in Chinese',ja:'in Japanese',en:'in English'},mt:'AI-translated · Show original',showTr:'Show translation',unk:'Prize on official site',top:'Prize',approx:'≈',load:'Loading contests…',fail:'Could not load contests. Please refresh later.',title:'AI Prize Board'}
+ zh:{brand:'AI黑科技日榜',tag:'每天看看又冒出了什么新工具',title:'AI黑科技日榜｜GitHub新星·热门AI模型与应用·每日更新',navTech:'黑科技日榜',navCon:'AI比赛',
+  h1:'今天值得一看的新工具和AI项目',lede:'每天自动从 GitHub、Hugging Face 和 Hacker News 收集刚出现、正在变热的开源工具、AI 模型和应用。点名称直达项目主页。',
+  tabs:{github:'GitHub 新星',hf_spaces:'热门AI应用',hf_models:'热门模型',show_hn:'开发者新作'},
+  sub:{github:'最近30天新建、星数涨得最快的开源项目',hf_spaces:'Hugging Face 上最近最火、能直接在线试用的 AI 应用',hf_models:'Hugging Face 上最近最火的 AI 模型',show_hn:'开发者在 Hacker News「Show HN」发布的新作品（两天内）'},
+  aiL:'只看AI相关',q:'搜索名称或介绍',count:n=>`共 ${n} 项`,none:'没有符合条件的项目',more:'显示更多',
+  today:'今天',gain:'今日新增星',perDay:'平均每天',stars:'星',created:'创建',likes:'喜欢',dl:'下载',pts:'点赞',cm:'条讨论',site:'官网',try:'在线试用',
+  orig:'英文原文',warn:'榜单由程序根据公开数据自动生成，不代表推荐或安全担保。下载或运行开源软件前，请自行确认来源和许可证。',srcH:'数据来源',upd:'更新',
+  promoK:'正在征集的AI比赛',promoU:'个',promoN:'下一个截止：',promoGo:'看比赛和奖金 →',load:'正在读取…',fail:'数据读取失败，请稍后刷新。',first:'从明天起这里会显示「今日新增星」，今天先按平均每天的星数排序。'},
+ ja:{brand:'AIテック日報',tag:'今日生まれた新しいツールを毎日チェック',title:'AIテック日報｜GitHub注目の新作・話題のAIモデルとアプリ・毎日更新',navTech:'テック日報',navCon:'AIコンテスト',
+  h1:'今日チェックしたい新しいツールとAIプロジェクト',lede:'GitHub・Hugging Face・Hacker News から、生まれたばかりで注目が集まっているオープンソースのツール、AIモデル、アプリを毎日自動で集めています。名前をタップするとプロジェクトのページへ移動します。',
+  tabs:{github:'GitHub 注目の新作',hf_spaces:'話題のAIアプリ',hf_models:'話題のモデル',show_hn:'開発者の新作'},
+  sub:{github:'作成から30日以内で、スターが急増しているリポジトリ',hf_spaces:'Hugging Face で今話題の、ブラウザですぐ試せるAIアプリ',hf_models:'Hugging Face で今話題のAIモデル',show_hn:'Hacker News「Show HN」で発表された開発者の新作（2日以内）'},
+  aiL:'AI関連のみ',q:'名前・説明で検索',count:n=>`${n}件`,none:'条件に合う項目はありません',more:'もっと見る',
+  today:'今日',gain:'今日のスター増',perDay:'1日平均',stars:'スター',created:'作成',likes:'いいね',dl:'DL',pts:'ポイント',cm:'件のコメント',site:'公式サイト',try:'試してみる',
+  orig:'英語原文',warn:'公開データからプログラムで自動作成した一覧です。推薦や安全性の保証ではありません。オープンソースソフトを使う前に、配布元とライセンスをご確認ください。',srcH:'データの出典',upd:'更新',
+  promoK:'募集中のAIコンテスト',promoU:'件',promoN:'次の締切：',promoGo:'コンテストと賞金を見る →',load:'読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',first:'明日から「今日のスター増」順になります。今日は1日平均のスター数で並べています。'},
+ en:{brand:'AI Tech Daily',tag:'New tools worth a look, every day',title:'AI Tech Daily — rising GitHub repos, trending AI models and apps',navTech:'Tech Daily',navCon:'AI Contests',
+  h1:'New tools and AI projects worth a look today',lede:'Collected automatically every day from GitHub, Hugging Face and Hacker News: open-source tools, AI models and apps that just appeared and are taking off. Tap a name to open the project.',
+  tabs:{github:'Rising on GitHub',hf_spaces:'Trending AI apps',hf_models:'Trending models',show_hn:'Show HN'},
+  sub:{github:'Repositories created in the last 30 days, ranked by stars gained',hf_spaces:'AI apps trending on Hugging Face that you can try in the browser',hf_models:'Models trending on Hugging Face',show_hn:'New projects posted to Hacker News “Show HN” in the last two days'},
+  aiL:'AI only',q:'Search name or description',count:n=>`${n} items`,none:'Nothing matches',more:'Show more',
+  today:'today',gain:'stars today',perDay:'per day on average',stars:'stars',created:'created',likes:'likes',dl:'downloads',pts:'points',cm:'comments',site:'website',try:'try it',
+  orig:'',warn:'Generated automatically from public data; not an endorsement or a safety check. Check the source and licence before you install or run open-source software.',srcH:'Data from',upd:'Updated',
+  promoK:'Open AI contests',promoU:'',promoN:'Next deadline: ',promoGo:'See contests and prizes →',load:'Loading…',fail:'Could not load the list. Please refresh later.',first:'From tomorrow this list is ranked by stars gained today; for now it uses average stars per day.'}
 };
-const CAT={video:{zh:'视频',ja:'映像',en:'Video'},image:{zh:'图像',ja:'画像',en:'Image'},music:{zh:'音乐',ja:'音楽',en:'Music'},writing:{zh:'写作',ja:'文章',en:'Writing'},dev:{zh:'开发',ja:'開発',en:'Apps'},idea:{zh:'点子',ja:'アイデア',en:'Idea'},multi:{zh:'综合',ja:'総合',en:'Mixed'}};
-const REG={jp:{zh:'日本',ja:'日本',en:'Japan'},cn:{zh:'中国',ja:'中国',en:'China'},global:{zh:'海外',ja:'海外',en:'Global'}};
-const SRC={aifilmcontests:['aifilmcontests.com','https://aifilmcontests.com/'],aibetas:['AIBetas','https://www.aibetas.com/'],koubo:['公募ガイド koubo.jp','https://koubo.jp/'],koubodatabase:['公募データベース','https://www.koubodatabase.com/'],compenavi:['コンペナビ','https://compe.sterfield.jp/'],dle:['デジタルコンテスト（学生向け）','https://dle.or.jp/contests/'],prtimes:['PR TIMES','https://prtimes.jp/']};
-// approximate yen value per unit, for sorting and "about" conversions only
-const RATE={JPY:1,USD:150,EUR:160,GBP:190,KRW:0.11,HKD:19,INR:1.8,CNY:21};
-const HOME={zh:'CNY',ja:'JPY',en:'USD'};
-const PAGE=40;
-
+const TASK={'text-generation':['文本生成','テキスト生成','Text generation'],'image-text-to-text':['看图对话','画像＋テキスト','Image + text'],'text-to-image':['文生图','画像生成','Text to image'],
+ 'image-to-image':['图像编辑','画像編集','Image editing'],'text-to-video':['文生视频','動画生成','Text to video'],'image-to-video':['图生视频','画像から動画','Image to video'],
+ 'text-to-speech':['语音合成','音声合成','Text to speech'],'automatic-speech-recognition':['语音识别','音声認識','Speech recognition'],'text-to-audio':['音频生成','音声・音楽生成','Text to audio'],
+ 'feature-extraction':['向量/检索','埋め込み','Embeddings'],'sentence-similarity':['向量/检索','埋め込み','Embeddings'],'any-to-any':['多模态','マルチモーダル','Any to any'],
+ 'image-to-3d':['图生3D','画像から3D','Image to 3D'],'text-to-3d':['文生3D','テキストから3D','Text to 3D'],'robotics':['机器人','ロボティクス','Robotics'],'translation':['翻译','翻訳','Translation']};
+const ORDER=['github','hf_spaces','hf_models','show_hn'];
+const PAGE=30;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const st={lang:'zh',cat:'all',reg:'all',q:'',free:false,sort:'d',shown:PAGE};
-let DATA=[],UPDATED='',FAILED=false,I18N={};
-const ORIG=new Set();// ids the visitor switched back to the original text
-// fields in the visitor's language: AI translation when there is one, else the organizer's original
-function tx(c,L){
- const x=c.lang!==L&&!ORIG.has(c.id)&&I18N[c.id]&&I18N[c.id][L];
- return{name:x&&x.name||c.name,summary:x&&x.summary||c.summary,prize_text:x&&x.prize_text||c.prize_text,elig:x&&x.elig||c.elig,
-  mt:!!x,can:c.lang!==L&&!!(I18N[c.id]&&I18N[c.id][L])};
-}
+const st={lang:'zh',tab:'github',ai:false,q:'',shown:PAGE,day:''};
+let D=null,DAYS=[],FAILED=false,CON=null;
+const n=(v,L)=>Number(v||0).toLocaleString({zh:'zh-CN',ja:'ja-JP',en:'en-US'}[L],{notation:v>=1e5?'compact':'standard',maximumFractionDigits:1});
 
 function pickLang(){
  const h=location.hash.slice(1);if(T[h])return h;
@@ -158,106 +200,76 @@ function pickLang(){
  for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
  return'en';
 }
-// deadlines are calendar dates in the organizer's listing; treat as end of that day, Japan time
-const endMs=d=>{if(!d)return null;const[y,m,dd]=d.split('-').map(Number);return Date.UTC(y,m-1,dd,23-9,59)};
-const left=c=>{const t=endMs(c.deadline);return t==null?null:(t-Date.now())/864e5};
-const yen=c=>c.prize_amt&&RATE[c.prize_cur]?c.prize_amt*RATE[c.prize_cur]:0;
-const loc={zh:'zh-CN',ja:'ja-JP',en:'en-US'};
-function money(v,cur,L){try{return new Intl.NumberFormat(loc[L],{style:'currency',currency:cur,maximumFractionDigits:0,notation:v>=1e5&&L!=='en'?'compact':'standard'}).format(v)}catch(e){return cur+' '+Math.round(v)}}
-function dateTxt(d,L){if(!d)return T[L].tbd;const[y,m,dd]=d.split('-').map(Number);return L==='en'?`${y}-${String(m).padStart(2,'0')}-${String(dd).padStart(2,'0')}`:`${y}/${m}/${dd}`}
-
-function chips(el,map,key){
- const L=st.lang;
- el.innerHTML=[['all',T[L].all],...Object.keys(map).map(k=>[k,map[k][L]])].map(([k,v])=>`<button data-k="${k}" aria-pressed="${st[key]===k}">${esc(v)}</button>`).join('');
+function items(){
+ const q=st.q.trim().toLowerCase();
+ return(D&&D[st.tab]||[]).filter(x=>(!st.ai||x.ai)&&(!q||`${x.name} ${x.full||''} ${x.desc||''} ${(x.tags||[]).join(' ')}`.toLowerCase().includes(q)));
 }
-function filtered(){
- const L=st.lang,q=st.q.trim().toLowerCase();
- const r=DATA.map(c=>({c,l:left(c)})).filter(({c,l})=>{
-  if(l!=null&&l<0)return false;
-  if(st.cat!=='all'&&!(c.cat||[]).includes(st.cat))return false;
-  if(st.reg!=='all'&&c.region!==st.reg)return false;
-  if(st.free&&c.free!==true)return false;
-  const x=I18N[c.id]&&I18N[c.id][L]||{};
-  if(q&&!`${c.name} ${c.organizer||''} ${c.summary||''} ${x.name||''} ${x.summary||''}`.toLowerCase().includes(q))return false;
-  return true;
- });
- return st.sort==='p'?r.sort((a,b)=>yen(b.c)-yen(a.c)||a.l-b.l):r.sort((a,b)=>(a.l??1e9)-(b.l??1e9));
+function metric(x,t,L){
+ if(x.src==='github')return x.gain!=null?`<div class="a">+${n(x.gain,L)}</div><small>${esc(t.gain)}</small>`:`<div class="a">${n(x.stars,L)}</div><small>${esc(t.stars)} · ${esc(t.perDay)} ${n(x.per_day,L)}</small>`;
+ if(x.src==='show_hn')return`<div class="a">▲ ${n(x.points,L)}</div><small>${esc(t.pts)}</small>`;
+ return`<div class="a">♥ ${n(x.likes,L)}</div><small>${esc(t.likes)}</small>`;
 }
-function prizeHtml(c,L){
+function row(x,i,L){
+ const t=T[L],li=L==='zh'?0:L==='ja'?1:2;
+ const orig=x.desc&&L!=='en'?` <span class="sub">(${esc(t.orig)})</span>`:'';
+ let sub=[];
+ if(x.src==='github'){sub.push(`★ ${n(x.stars,L)}`,`${t.created} ${x.created}`);if(x.homepage)sub.push(`<a href="${esc(safeUrl(x.homepage))}" target="_blank" rel="noopener">${esc(t.site)}</a>`)}
+ if(x.src==='hf_model'){if(x.task)sub.push(esc(TASK[x.task]?.[li]||x.task));sub.push(`${t.dl} ${n(x.downloads,L)}`)}
+ if(x.src==='hf_space'){sub.push(`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(t.try)}</a>`,esc(x.full))}
+ if(x.src==='show_hn')sub.push(`<a href="${esc(safeUrl(x.discuss))}" target="_blank" rel="noopener">${n(x.comments,L)} ${esc(t.cm)}</a>`);
+ const tags=(x.tags||[]).filter(Boolean).slice(0,5);
+ return`<li class="k"><div class="rk${i<3?' top':''}">${i+1}</div>
+  <div><h2><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" data-go="${esc(x.id)}">${x.emoji?esc(x.emoji)+' ':''}${esc(x.name)}</a></h2>
+   ${x.desc?`<p>${esc(x.desc)}${orig}</p>`:''}
+   <p class="sub">${sub.join(' · ')}</p>
+   ${tags.length?`<div class="tags">${tags.map(g=>`<span>${esc(g)}</span>`).join('')}</div>`:''}</div>
+  <div class="m">${metric(x,t,L)}</div></li>`;
+}
+function promo(L){
  const t=T[L];
- if(!c.prize_amt)return `<div class="a">${esc(t.unk)}</div>`;
- const home=HOME[L];let sub='';
- if(c.prize_cur!==home)sub=`<small>${esc(t.approx)} ${esc(money(yen(c)/RATE[home],home,L))}</small>`;
- return `<div class="a">${esc(t.top)} ${esc(money(c.prize_amt,c.prize_cur,L))}</div>${sub}`;
-}
-function row({c,l},L){
- const t=T[L];
- let num,unit;
- if(l==null){num='—';unit=t.tbd}else if(l<1){num='0';unit=t.today}else{num=Math.floor(l);unit=L==='en'?'days left':t.days}
- const hot=l!=null&&l<=3,w=l==null?0:Math.min(100,l/60*100);
- const tags=[REG[c.region]?.[L],...(c.cat||[]).map(k=>CAT[k]?.[L]),c.free?t.free:null].filter(Boolean);
- let host='';try{host=new URL(c.src_url).hostname.replace(/^www\./,'')}catch(e){}
- const s=SRC[c.src]||[host||c.src,c.src_url];
- const v=tx(c,L);
- const orig=v.mt?` <button class="mt" data-id="${esc(c.id)}">${esc(t.mt)}</button>`
-  :v.can?` <button class="mt" data-id="${esc(c.id)}">${esc(t.orig[c.lang]||c.lang)} · ${esc(t.showTr)}</button>`
-  :c.lang!==L?` <span class="lbl">(${esc(t.orig[c.lang]||c.lang)})</span>`:'';
- return `<li class="c">
-  <div class="d"><div class="n${hot?' hot':''}">${esc(num)}</div><div class="u">${esc(unit)}</div><div class="dt">${esc(dateTxt(c.deadline,L))}</div><div class="bar"><i style="width:${w}%"></i></div></div>
-  <div class="t"><h2><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener" data-go="${esc(c.id)}"${v.mt?` title="${esc(c.name)}"`:''}>${esc(v.name)}</a></h2>
-   ${c.organizer?`<p class="org">${esc(c.organizer)}</p>`:''}
-   ${v.summary?`<p>${esc(v.summary)}${orig}</p>`:orig?`<p>${orig}</p>`:''}
-   ${v.prize_text?`<p><span class="lbl">${esc(t.prize)}：</span>${esc(v.prize_text)}</p>`:''}
-   ${v.elig?`<p><span class="lbl">${esc(t.elig)}：</span>${esc(v.elig)}</p>`:''}
-   ${c.tools?`<p><span class="lbl">${esc(t.tools)}：</span>${esc(c.tools)}</p>`:''}
-   <div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
-   <p class="more">${esc(t.detail)}：<a href="${esc(safeUrl(c.src_url))}" target="_blank" rel="noopener">${esc(s[0])}</a></p></div>
-  <div class="p">${prizeHtml(c,L)}</div>
- </li>`;
+ if(!CON)return'';
+ const td=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+ const open=CON.filter(c=>!c.deadline||c.deadline>=td),nx=open.filter(c=>c.deadline).sort((a,b)=>a.deadline<b.deadline?-1:1)[0];
+ return`<p class="k2">${esc(t.promoK)}</p><p class="big">${open.length}<span>${esc(t.promoU)}</span></p>${nx?`<p class="nm">${esc(t.promoN)}${esc(nx.name)}（${esc(nx.deadline.slice(5).replace('-','/'))}）</p>`:''}<span class="go">${esc(t.promoGo)}</span>`;
 }
 function render(){
  const L=st.lang,t=T[L];
- document.documentElement.lang=L==='zh'?'zh-CN':L;
- document.title=t.title;
+ document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
  $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
- $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);
- $('freeL').textContent=t.freeL;$('sD').textContent=t.sD;$('sP').textContent=t.sP;$('sort').setAttribute('aria-label',t.sD+' / '+t.sP);
+ $('navTech').textContent=t.navTech;$('navCon').textContent=t.navCon;$('navTech').href='./#'+L;$('navCon').href='contests.html#'+L;$('promo').href='contests.html#'+L;
+ $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('aiL').textContent=t.aiL;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);
  $('warn').textContent=t.warn;$('srcH').textContent=t.srcH;$('moreBtn').textContent=t.more;
  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
- chips($('cats'),CAT,'cat');chips($('regs'),REG,'reg');
- $('src').innerHTML=Object.values(SRC).map(([n,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join('');
+ $('tabs').innerHTML=ORDER.map(k=>`<button data-k="${k}" aria-pressed="${st.tab===k}">${esc(t.tabs[k])}${D?` <small>${(D[k]||[]).length}</small>`:''}</button>`).join('');
+ $('day').innerHTML=DAYS.map(d=>`<option value="${d}"${d===st.day?' selected':''}>${d}${d===DAYS[0]?' ('+esc(t.today)+')':''}</option>`).join('');$('day').hidden=DAYS.length<2;
+ $('promo').innerHTML=promo(L);$('promo').hidden=!CON;
  if(FAILED){$('list').innerHTML=`<li class="empty">${esc(t.fail)}</li>`;return}
- if(!DATA.length){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
- const open=DATA.map(c=>({c,l:left(c)})).filter(x=>x.l==null||x.l>=0);
- const wk=open.filter(x=>x.l!=null&&x.l<=7).length;
- const pool=open.reduce((s,x)=>s+yen(x.c),0)/RATE[HOME[L]];
- const upd=UPDATED?UPDATED.slice(0,16).replace('T',' '):'';
- $('stats').innerHTML=`<div><b>${open.length}</b>${esc(t.open)}</div><div><b>${wk}</b>${esc(t.week)}</div><div><b>${esc(money(pool,HOME[L],L))}</b>${esc(t.pool)}</div>${upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:''}`;
- const nx=open.filter(x=>x.l!=null).sort((a,b)=>a.l-b.l)[0];
- $('next').innerHTML=nx?`<p class="k">${esc(t.next)}</p><p class="big">${nx.l<1?'0':Math.floor(nx.l)}<span>${esc(nx.l<1?t.today:t.days)}</span></p><p class="nm">${esc(tx(nx.c,L).name)}</p><p class="pz">${nx.c.prize_amt?`<span class="hl">${esc(t.top)} ${esc(money(nx.c.prize_amt,nx.c.prize_cur,L))}</span> · `:''}${esc(dateTxt(nx.c.deadline,L))}</p>`:'';
- const rows=filtered();
- $('count').textContent=t.count(rows.length);
- $('list').innerHTML=rows.length?rows.slice(0,st.shown).map(r=>row(r,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
- $('pager').hidden=rows.length<=st.shown;
+ if(!D){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
+ const upd=(D.updated||'').slice(0,16).replace('T',' ');
+ $('stats').innerHTML=ORDER.map(k=>`<div><b>${(D[k]||[]).length}</b>${esc(t.tabs[k])}</div>`).join('')+(upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:'');
+ const r=items(),noGain=st.tab==='github'&&r.length&&r.every(x=>x.gain==null);
+ $('count').textContent=t.sub[st.tab]+' · '+t.count(r.length)+(noGain?' · '+t.first:'');
+ $('list').innerHTML=r.length?r.slice(0,st.shown).map((x,i)=>row(x,i,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
+ $('pager').hidden=r.length<=st.shown;
+}
+function load(day){
+ const url=!day||day===DAYS[0]?'data/tech.json':`data/tech/${day}.json`;
+ return fetch(url,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;st.day=d.date||day;FAILED=false;render()}).catch(()=>{FAILED=true;render()});
 }
 function setLang(l){st.lang=l;store.set('apb-lang',l);if(location.hash.slice(1)!==l)history.replaceState(null,'','#'+l);render()}
 const reset=()=>{st.shown=PAGE;render()};
 document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
-$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.cat=b.dataset.k;reset()}});
-$('regs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.reg=b.dataset.k;reset()}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.tab=b.dataset.k;reset()}});
+$('ai').addEventListener('change',e=>{st.ai=e.target.checked;reset()});
 $('q').addEventListener('input',e=>{st.q=e.target.value;reset()});
-$('free').addEventListener('change',e=>{st.free=e.target.checked;reset()});
-$('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
+$('day').addEventListener('change',e=>{st.shown=PAGE;load(e.target.value)});
 $('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
-// count which contests visitors open (event name = contest name; no personal data)
-$('list').addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a||!window.goatcounter||!goatcounter.count)return;
- const c=DATA.find(x=>x.id===a.dataset.go);try{goatcounter.count({path:'open/'+a.dataset.go,title:c?c.name:'',event:true})}catch(_){}});
-$('list').addEventListener('click',e=>{const b=e.target.closest('button.mt');if(!b)return;const id=b.dataset.id;ORIG.has(id)?ORIG.delete(id):ORIG.add(id);render()});
+// count which projects visitors open (no personal data)
+$('list').addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a||!window.goatcounter||!goatcounter.count)return;try{goatcounter.count({path:'open/'+a.dataset.go,title:a.textContent.trim(),event:true})}catch(_){}});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
 st.lang=pickLang();render();
-fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{DATA=Array.isArray(d.contests)?d.contests:[];UPDATED=String(d.updated||'');render()}).catch(()=>{FAILED=true;render()});
-fetch('data/i18n.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{I18N=d&&typeof d==='object'?d:{};render()}).catch(()=>{});
-setInterval(render,300000);
+fetch('data/tech/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{DAYS=Array.isArray(d)?d:[];return load()});
+fetch('data/contests.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{CON=d&&d.contests||null;render()}).catch(()=>{});
 }
 </script>
 </body>

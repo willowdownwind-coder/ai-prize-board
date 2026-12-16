@@ -1,10 +1,33 @@
-# AI Prize Board / AI赏金榜 / AIコンテストナビ
+# AI Tech Daily / AI黑科技日榜 / AIテック日報
 
-A trilingual list of open AI contests (video, image, music, writing, apps), collected automatically and sorted by deadline.
+A trilingual daily list of new and rising open-source tools and AI projects, with a sub-page of open AI contests
+(AI Prize Board / AI赏金榜 / AIコンテストナビ). Everything is collected automatically every morning.
+
+## Pages
+
+- `index.html` — the tech daily list: rising new GitHub repositories, trending Hugging Face apps and models, and Show HN launches; past days can be picked from a date menu.
+- `contests.html` — open AI contests sorted by deadline.
+- `posts.html` — ready-to-copy drafts for Xiaohongshu and X, built from the day's data (not linked from the site).
+
+## Tech daily list
+
+`collector/tech.py` (standard library only) writes `data/tech.json`, a copy per day in `data/tech/`, and the
+star counts it needs to rank repositories by stars gained since the previous day (`data/tech_stars.json`).
+
+| Source | What | How |
+|---|---|---|
+| GitHub | Repositories created in the last 30 days | search API; ranked by stars gained per day (from the second day on) |
+| Hugging Face | Trending models and Spaces (apps) | `/api/models` and `/api/spaces` sorted by `trendingScore` |
+| Hacker News | Show HN posts from the last two days | Algolia search API, more than 20 points |
+
+Adult, gambling and similar entries are left out of the list; the post drafts also skip things such as
+"uncensored" models and face-swap apps.
+
+## Contests
 
 ## Files
 
-- `index.html` — the site. Reads `data/contests.json`. Picks Chinese, Japanese or English from the browser language; `#zh`, `#ja`, `#en` force one.
+- `contests.html` — the contest page. Reads `data/contests.json`. Picks Chinese, Japanese or English from the browser language; `#zh`, `#ja`, `#en` force one.
 - `collector/collect.py` — the collector (Python 3, standard library only). Writes `data/contests.json`.
 - `collector/enrich.py` — the two AI steps (needs the `anthropic` package and an API key; does nothing without a key):
   - `enrich.py pr` reads Japanese press releases on PR TIMES and asks Claude whether each one is an open AI contest call; the answers are kept in `data/pr_cache.json`, so each release is judged once.

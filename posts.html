@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>本周发帖文案 · AI赏金榜</title>
+<title>发帖文案 · AI黑科技日榜</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#f0f0ed,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600}
 *{box-sizing:border-box;min-width:0}
@@ -28,20 +28,24 @@ a{color:inherit}
 </head>
 <body>
 <main>
-<h1>本周发帖文案</h1>
+<h1>发帖文案</h1>
 <p class="sub" id="sub">读取数据中…</p>
 <div class="tabs" role="group" aria-label="平台">
- <button data-k="ja" aria-pressed="true">X（日文）</button>
- <button data-k="zh" aria-pressed="false">小红书（中文）</button>
- <button data-k="en" aria-pressed="false">X（英文）</button>
+ <button data-k="t-zh" aria-pressed="true">日榜 · 小红书</button>
+ <button data-k="t-ja" aria-pressed="false">日榜 · X日文</button>
+ <button data-k="t-en" aria-pressed="false">日榜 · X英文</button>
+ <button data-k="ja" aria-pressed="false">比赛 · X日文</button>
+ <button data-k="zh" aria-pressed="false">比赛 · 小红书</button>
+ <button data-k="en" aria-pressed="false">比赛 · X英文</button>
 </div>
 <div id="out"></div>
 <ul class="tips">
- <li>文案根据网站数据自动生成，每天更新，覆盖从明天起 7 天内截止的比赛（小红书为 14 天）。日文帖只选日本和海外比赛，中文帖只选中国和海外比赛，英文帖只选海外比赛。</li>
+ <li><b>日榜</b>：取当天 GitHub 新星的前几名和最火的 AI 应用。介绍是项目作者写的英文，发小红书前请改成一句你自己的中文点评（用了什么感觉、适合谁），这是账号和别人拉开差距的地方。</li>
+ <li><b>比赛</b>：文案根据网站数据自动生成，每天更新，覆盖从明天起 7 天内截止的比赛（小红书为 14 天）。日文帖只选日本和海外比赛，中文帖只选中国和海外比赛，英文帖只选海外比赛。</li>
  <li>海外比赛可能有国家或地区限制，发布前点一下比赛官网确认。</li>
  <li>X：正文不放链接；发完后把「回复」那段作为自己的第一条回复发出。</li>
 </ul>
-<p class="tips"><a href="./">← 回到比赛列表</a></p>
+<p class="tips"><a href="./">← 黑科技日榜</a> · <a href="contests.html">AI比赛</a></p>
 </main>
 <script>
 {
@@ -51,7 +55,7 @@ const EMO={video:'🎬',image:'🎨',music:'🎵',writing:'✍️',dev:'💻',id
 const UNIT={
  ja:{JPY:'円',CNY:'元',USD:'ドル',EUR:'ユーロ',GBP:'ポンド',KRW:'ウォン',HKD:'香港ドル',INR:'ルピー',w:'万',y:'億'},
  zh:{JPY:'日元',CNY:'元',USD:'美元',EUR:'欧元',GBP:'英镑',KRW:'韩元',HKD:'港元',INR:'卢比',w:'万',y:'亿'}};
-let DATA=[],I18N={},TAB='ja';
+let DATA=[],I18N={},TAB='t-zh',TECH=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -104,24 +108,56 @@ function build(L){
  const out=[];
  if(L==='ja'){
   out.push({h:'正文',t:fitX('【今週締切のAIコンテスト】','#AIコンテスト #生成AI'),x:true});
-  out.push({h:'回复（发完正文后，作为自己的第一条回复）',t:`締切順の全${open}件（毎日自動更新）はこちら👇\n${SITE}#ja`,x:true});
+  out.push({h:'回复（发完正文后，作为自己的第一条回复）',t:`締切順の全${open}件（毎日自動更新）はこちら👇\n${SITE}contests.html#ja`,x:true});
  }else if(L==='en'){
   out.push({h:'Post',t:fitX('AI contests closing this week 🗓','#AIart #AIfilm #AIcontest'),x:true});
-  out.push({h:'Reply (post as your first reply)',t:`All ${open} open AI contests, sorted by deadline and updated daily 👇\n${SITE}#en`,x:true});
+  out.push({h:'Reply (post as your first reply)',t:`All ${open} open AI contests, sorted by deadline and updated daily 👇\n${SITE}contests.html#en`,x:true});
  }else{
   const top=[...list.filter(c=>prize(c,'zh')),...list.filter(c=>!prize(c,'zh'))].slice(0,6).sort((a,b)=>a.deadline<b.deadline?-1:1);
   const best=list.reduce((m,c)=>yen(c)>yen(m||{})?c:m,null);
   out.push({h:'标题（20字以内）',t:`两周内截止AI比赛${best&&prize(best,'zh')?'｜最高'+prize(best,'zh'):''}💰`});
-  out.push({h:'正文',t:top.map(line).join('\n')+`\n\n每个都写了截止日，看准时间别错过⏰\n完整清单每天自动更新，共${open}个👇\nwillowdownwind-coder.github.io/ai-prize-board\n\n#AI比赛 #AIGC #AI视频 #AI绘画 #副业`});
+  out.push({h:'正文',t:top.map(line).join('\n')+`\n\n每个都写了截止日，看准时间别错过⏰\n完整清单每天自动更新，共${open}个👇\nwillowdownwind-coder.github.io/ai-prize-board/contests.html\n\n#AI比赛 #AIGC #AI视频 #AI绘画 #副业`});
  }
  return{out,from,to,n:list.length};
 }
+// daily tech list drafts: top rising GitHub repos plus the hottest Hugging Face apps
+// kept out of social posts (they stay on the list): risky for an account on Xiaohongshu or X
+const POST_SKIP=/uncensor|abliterat|jailbreak|face ?swap|deepfake|nsfw|undress|crack|pirat/i;
+function buildTech(L){
+ const fine=x=>!POST_SKIP.test(`${x.name} ${x.full||''} ${x.desc||''} ${(x.tags||[]).join(' ')}`);
+ const gh=(TECH.github||[]).filter(fine).slice(0,10),sp=(TECH.hf_spaces||[]).filter(fine).slice(0,10);
+ const st=x=>x.gain!=null?`+${x.gain.toLocaleString('en-US')}★`:`★${x.stars.toLocaleString('en-US')}`;
+ const out=[];
+ if(L==='zh'){
+  const g=gh.slice(0,5),a=sp.filter(x=>x.desc).slice(0,2),num=['1️⃣','2️⃣','3️⃣','4️⃣','5️⃣'];
+  out.push({h:'标题（20字以内）',t:'今天GitHub上冒出的5个新项目🔥'});
+  out.push({h:'正文（英文介绍请改成你自己的一句中文点评）',t:g.map((x,i)=>`${num[i]} ${x.name.split('/')[1]}\n👉 ${x.desc||''}\n⭐ ${x.gain!=null?'今日新增 '+x.gain.toLocaleString('en-US')+' 星':'共 '+x.stars.toLocaleString('en-US')+' 星'}`).join('\n\n')+
+   (a.length?'\n\n🤗 今天最火的在线AI应用\n'+a.map(x=>`· ${x.name}：${x.desc}`).join('\n'):'')+
+   `\n\n每天自动更新的完整榜单👇\nwillowdownwind-coder.github.io/ai-prize-board\n\n#GitHub #开源项目 #AI工具 #效率工具 #黑科技`});
+ }else{
+  const head=L==='ja'?'【今日のGitHub注目の新作】':'Rising on GitHub today 🚀',tail=L==='ja'?'#GitHub #OSS #生成AI':'#GitHub #opensource #AI';
+  const line=(x,i)=>`${i+1}. ${cut(x.name,32)} ${st(x)}`;
+  let sel=[];for(const x of gh){const t=head+'\n\n'+[...sel,x].map(line).join('\n')+'\n\n'+tail;if(sel.length<5&&xLen(t)<=280)sel.push(x)}
+  out.push({h:L==='ja'?'正文':'Post',t:head+'\n\n'+sel.map(line).join('\n')+'\n\n'+tail,x:true});
+  out.push({h:L==='ja'?'回复（作为自己的第一条回复）':'Reply (post as your first reply)',
+   t:(L==='ja'?'説明つきの全リスト（毎日自動更新）はこちら👇\n':'Full list with descriptions, updated daily 👇\n')+SITE+'#'+L,x:true});
+ }
+ return out;
+}
 function render(){
  for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-pressed',b.dataset.k===TAB);
+ if(TAB.startsWith('t-')){
+  if(!TECH)return;
+  $('sub').textContent=`${TECH.date} 的黑科技日榜（每天早上 6:17 更新）。`;
+  return show(buildTech(TAB.slice(2)));
+ }
  if(!DATA.length)return;
  const r=build(TAB);
  $('sub').textContent=`${md(r.from)} – ${md(r.to)} 截止、这个平台的读者能参加的比赛共 ${r.n} 个，已挑出奖金最大的几个。`;
- $('out').innerHTML=r.out.map((o,i)=>{const n=o.x?xLen(o.t):[...o.t].length,over=o.x&&n>280;
+ show(r.out);
+}
+function show(out){
+ $('out').innerHTML=out.map((o,i)=>{const n=o.x?xLen(o.t):[...o.t].length,over=o.x&&n>280;
   return`<section><h2>${esc(o.h)}</h2><p class="meta${over?' over':''}">${o.x?`X 字数 ${n} / 280${over?'（超出，请删一行）':''}`:`${n} 字`}</p>
   <textarea id="t${i}" rows="${Math.min(14,o.t.split('\n').length+1)}">${esc(o.t)}</textarea><button class="copy" data-i="${i}">复制</button></section>`}).join('');
 }
@@ -134,6 +170,7 @@ Promise.all([
  fetch('data/contests.json',{cache:'no-cache'}).then(r=>r.json()),
  fetch('data/i18n.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
 ]).then(([d,i])=>{DATA=d.contests||[];I18N=i||{};render()}).catch(()=>{$('sub').textContent='数据读取失败，请稍后刷新。'});
+fetch('data/tech.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{TECH=d;render()}).catch(()=>{});
 }
 </script>
 </body>
