@@ -20,6 +20,10 @@ star counts it needs to rank repositories by stars gained since the previous day
 | Hugging Face | Trending models and Spaces (apps) | `/api/models` and `/api/spaces` sorted by `trendingScore` |
 | Hacker News | Show HN posts from the last two days | Algolia search API, more than 20 points |
 
+Each item gets up to three topics (agents, chat & LLMs, coding, image & vision, video, voice & audio, 3D & games,
+knowledge & docs, data, local & infra, security, productivity) from keywords in its name, description, topics or
+Hugging Face task. The page filters by topic and by source, and `?tab=github&cat=vision` links straight to a view.
+
 Adult, gambling and similar entries are left out of the list; the post drafts also skip things such as
 "uncensored" models and face-swap apps.
 

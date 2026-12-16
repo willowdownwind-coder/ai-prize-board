@@ -97,6 +97,8 @@ li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9
 .m .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
 .m small{display:block;font-size:14px;color:var(--mute);margin-top:2px;line-height:1.4}
 #day{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#cats button small,#tabs button small{opacity:.7}
 .promo{background:var(--bg);border:1px solid var(--line);padding:20px;color:inherit;text-decoration:none;display:block}
 .promo .k2{font-size:14px;color:var(--mute);margin:0}
 .promo .big{font-size:clamp(48px,8vw,80px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
@@ -130,6 +132,7 @@ li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9
 <main class="band" style="padding-top:0"><div class="in">
   <div class="controls">
     <div class="chips" id="tabs" role="group"></div>
+    <div class="chips" id="cats" role="group"></div>
     <div class="row">
       <label class="tog"><input type="checkbox" id="ai"><span id="aiL"></span></label>
       <select id="day" aria-label="Date"></select>
@@ -156,24 +159,24 @@ li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9
 const T={
  zh:{brand:'AI黑科技日榜',tag:'每天看看又冒出了什么新工具',title:'AI黑科技日榜｜GitHub新星·热门AI模型与应用·每日更新',navTech:'黑科技日榜',navCon:'AI比赛',
   h1:'今天值得一看的新工具和AI项目',lede:'每天自动从 GitHub、Hugging Face 和 Hacker News 收集刚出现、正在变热的开源工具、AI 模型和应用。点名称直达项目主页。',
-  tabs:{github:'GitHub 新星',hf_spaces:'热门AI应用',hf_models:'热门模型',show_hn:'开发者新作'},
-  sub:{github:'最近30天新建、星数涨得最快的开源项目',hf_spaces:'Hugging Face 上最近最火、能直接在线试用的 AI 应用',hf_models:'Hugging Face 上最近最火的 AI 模型',show_hn:'开发者在 Hacker News「Show HN」发布的新作品（两天内）'},
+  tabs:{all:'全部',github:'GitHub 新星',hf_spaces:'热门AI应用',hf_models:'热门模型',show_hn:'开发者新作'},allCat:'全部分类',
+  sub:{all:'四个来源轮流排列，各取当日排名',github:'最近30天新建、星数涨得最快的开源项目',hf_spaces:'Hugging Face 上最近最火、能直接在线试用的 AI 应用',hf_models:'Hugging Face 上最近最火的 AI 模型',show_hn:'开发者在 Hacker News「Show HN」发布的新作品（两天内）'},
   aiL:'只看AI相关',q:'搜索名称或介绍',count:n=>`共 ${n} 项`,none:'没有符合条件的项目',more:'显示更多',
   today:'今天',gain:'今日新增星',perDay:'平均每天',stars:'星',created:'创建',likes:'喜欢',dl:'下载',pts:'点赞',cm:'条讨论',site:'官网',try:'在线试用',
   orig:'英文原文',warn:'榜单由程序根据公开数据自动生成，不代表推荐或安全担保。下载或运行开源软件前，请自行确认来源和许可证。',srcH:'数据来源',upd:'更新',
   promoK:'正在征集的AI比赛',promoU:'个',promoN:'下一个截止：',promoGo:'看比赛和奖金 →',load:'正在读取…',fail:'数据读取失败，请稍后刷新。',first:'从明天起这里会显示「今日新增星」，今天先按平均每天的星数排序。'},
  ja:{brand:'AIテック日報',tag:'今日生まれた新しいツールを毎日チェック',title:'AIテック日報｜GitHub注目の新作・話題のAIモデルとアプリ・毎日更新',navTech:'テック日報',navCon:'AIコンテスト',
   h1:'今日チェックしたい新しいツールとAIプロジェクト',lede:'GitHub・Hugging Face・Hacker News から、生まれたばかりで注目が集まっているオープンソースのツール、AIモデル、アプリを毎日自動で集めています。名前をタップするとプロジェクトのページへ移動します。',
-  tabs:{github:'GitHub 注目の新作',hf_spaces:'話題のAIアプリ',hf_models:'話題のモデル',show_hn:'開発者の新作'},
-  sub:{github:'作成から30日以内で、スターが急増しているリポジトリ',hf_spaces:'Hugging Face で今話題の、ブラウザですぐ試せるAIアプリ',hf_models:'Hugging Face で今話題のAIモデル',show_hn:'Hacker News「Show HN」で発表された開発者の新作（2日以内）'},
+  tabs:{all:'すべて',github:'GitHub 注目の新作',hf_spaces:'話題のAIアプリ',hf_models:'話題のモデル',show_hn:'開発者の新作'},allCat:'すべての分野',
+  sub:{all:'4つの出典を順番に並べています（それぞれの当日の順位）',github:'作成から30日以内で、スターが急増しているリポジトリ',hf_spaces:'Hugging Face で今話題の、ブラウザですぐ試せるAIアプリ',hf_models:'Hugging Face で今話題のAIモデル',show_hn:'Hacker News「Show HN」で発表された開発者の新作（2日以内）'},
   aiL:'AI関連のみ',q:'名前・説明で検索',count:n=>`${n}件`,none:'条件に合う項目はありません',more:'もっと見る',
   today:'今日',gain:'今日のスター増',perDay:'1日平均',stars:'スター',created:'作成',likes:'いいね',dl:'DL',pts:'ポイント',cm:'件のコメント',site:'公式サイト',try:'試してみる',
   orig:'英語原文',warn:'公開データからプログラムで自動作成した一覧です。推薦や安全性の保証ではありません。オープンソースソフトを使う前に、配布元とライセンスをご確認ください。',srcH:'データの出典',upd:'更新',
   promoK:'募集中のAIコンテスト',promoU:'件',promoN:'次の締切：',promoGo:'コンテストと賞金を見る →',load:'読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。',first:'明日から「今日のスター増」順になります。今日は1日平均のスター数で並べています。'},
  en:{brand:'AI Tech Daily',tag:'New tools worth a look, every day',title:'AI Tech Daily — rising GitHub repos, trending AI models and apps',navTech:'Tech Daily',navCon:'AI Contests',
   h1:'New tools and AI projects worth a look today',lede:'Collected automatically every day from GitHub, Hugging Face and Hacker News: open-source tools, AI models and apps that just appeared and are taking off. Tap a name to open the project.',
-  tabs:{github:'Rising on GitHub',hf_spaces:'Trending AI apps',hf_models:'Trending models',show_hn:'Show HN'},
-  sub:{github:'Repositories created in the last 30 days, ranked by stars gained',hf_spaces:'AI apps trending on Hugging Face that you can try in the browser',hf_models:'Models trending on Hugging Face',show_hn:'New projects posted to Hacker News “Show HN” in the last two days'},
+  tabs:{all:'All',github:'Rising on GitHub',hf_spaces:'Trending AI apps',hf_models:'Trending models',show_hn:'Show HN'},allCat:'All topics',
+  sub:{all:'The four sources interleaved, each in its own ranking order',github:'Repositories created in the last 30 days, ranked by stars gained',hf_spaces:'AI apps trending on Hugging Face that you can try in the browser',hf_models:'Models trending on Hugging Face',show_hn:'New projects posted to Hacker News “Show HN” in the last two days'},
   aiL:'AI only',q:'Search name or description',count:n=>`${n} items`,none:'Nothing matches',more:'Show more',
   today:'today',gain:'stars today',perDay:'per day on average',stars:'stars',created:'created',likes:'likes',dl:'downloads',pts:'points',cm:'comments',site:'website',try:'try it',
   orig:'',warn:'Generated automatically from public data; not an endorsement or a safety check. Check the source and licence before you install or run open-source software.',srcH:'Data from',upd:'Updated',
@@ -185,12 +188,19 @@ const TASK={'text-generation':['文本生成','テキスト生成','Text generat
  'feature-extraction':['向量/检索','埋め込み','Embeddings'],'sentence-similarity':['向量/检索','埋め込み','Embeddings'],'any-to-any':['多模态','マルチモーダル','Any to any'],
  'image-to-3d':['图生3D','画像から3D','Image to 3D'],'text-to-3d':['文生3D','テキストから3D','Text to 3D'],'robotics':['机器人','ロボティクス','Robotics'],'translation':['翻译','翻訳','Translation']};
 const ORDER=['github','hf_spaces','hf_models','show_hn'];
+const TABS=['all',...ORDER];
+const CATS={agent:['Agent·自动化','エージェント・自動化','Agents & automation'],chat:['对话大模型','対話・LLM','Chat & LLMs'],code:['编程开发','開発ツール','Coding & dev tools'],
+ vision:['图像视觉','画像・ビジョン','Image & vision'],video:['视频','動画','Video'],audio:['语音音频','音声・音楽','Voice & audio'],'3d':['3D·游戏','3D・ゲーム','3D & games'],
+ knowledge:['知识库·文档','ナレッジ・文書','Knowledge & docs'],data:['数据分析','データ分析','Data'],infra:['本地部署·推理','ローカル実行・推論','Local & infra'],
+ security:['安全隐私','セキュリティ','Security & privacy'],productivity:['效率工具','効率化ツール','Productivity'],other:['其他','その他','Other']};
+const SRCN={github:'GitHub',hf_space:'Hugging Face',hf_model:'Hugging Face',show_hn:'Show HN'};
 const PAGE=30;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const st={lang:'zh',tab:'github',ai:false,q:'',shown:PAGE,day:''};
+const qp=new URLSearchParams(location.search);
+const st={lang:'zh',tab:TABS.includes(qp.get('tab'))?qp.get('tab'):'all',cat:CATS[qp.get('cat')]?qp.get('cat'):'all',ai:false,q:'',shown:PAGE,day:''};
 let D=null,DAYS=[],FAILED=false,CON=null;
 const n=(v,L)=>Number(v||0).toLocaleString({zh:'zh-CN',ja:'ja-JP',en:'en-US'}[L],{notation:v>=1e5?'compact':'standard',maximumFractionDigits:1});
 
@@ -200,9 +210,22 @@ function pickLang(){
  for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
  return'en';
 }
-function items(){
+// "all": the four sources taken in turn, so no single source fills the top of the list
+function pool(){
+ if(!D)return[];
+ if(st.tab!=='all')return D[st.tab]||[];
+ const ls=ORDER.map(k=>D[k]||[]),out=[];
+ for(let i=0;i<Math.max(...ls.map(l=>l.length));i++)for(const l of ls)if(l[i])out.push(l[i]);
+ return out;
+}
+const catsOf=x=>x.cats&&x.cats.length?x.cats:['other'];
+function items(skipCat){
  const q=st.q.trim().toLowerCase();
- return(D&&D[st.tab]||[]).filter(x=>(!st.ai||x.ai)&&(!q||`${x.name} ${x.full||''} ${x.desc||''} ${(x.tags||[]).join(' ')}`.toLowerCase().includes(q)));
+ return pool().filter(x=>(!st.ai||x.ai)&&(skipCat||st.cat==='all'||catsOf(x).includes(st.cat))&&(!q||`${x.name} ${x.full||''} ${x.desc||''} ${(x.tags||[]).join(' ')}`.toLowerCase().includes(q)));
+}
+function syncUrl(){
+ const p=new URLSearchParams();if(st.tab!=='all')p.set('tab',st.tab);if(st.cat!=='all')p.set('cat',st.cat);
+ history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang);
 }
 function metric(x,t,L){
  if(x.src==='github')return x.gain!=null?`<div class="a">+${n(x.gain,L)}</div><small>${esc(t.gain)}</small>`:`<div class="a">${n(x.stars,L)}</div><small>${esc(t.stars)} · ${esc(t.perDay)} ${n(x.per_day,L)}</small>`;
@@ -217,7 +240,8 @@ function row(x,i,L){
  if(x.src==='hf_model'){if(x.task)sub.push(esc(TASK[x.task]?.[li]||x.task));sub.push(`${t.dl} ${n(x.downloads,L)}`)}
  if(x.src==='hf_space'){sub.push(`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(t.try)}</a>`,esc(x.full))}
  if(x.src==='show_hn')sub.push(`<a href="${esc(safeUrl(x.discuss))}" target="_blank" rel="noopener">${n(x.comments,L)} ${esc(t.cm)}</a>`);
- const tags=(x.tags||[]).filter(Boolean).slice(0,5);
+ if(st.tab==='all')sub.unshift(esc(SRCN[x.src]||x.src));
+ const tags=[...catsOf(x).filter(c=>c!=='other').map(c=>'#'+CATS[c][li]),...(x.tags||[]).filter(Boolean).slice(0,3)];
  return`<li class="k"><div class="rk${i<3?' top':''}">${i+1}</div>
   <div><h2><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" data-go="${esc(x.id)}">${x.emoji?esc(x.emoji)+' ':''}${esc(x.name)}</a></h2>
    ${x.desc?`<p>${esc(x.desc)}${orig}</p>`:''}
@@ -240,15 +264,20 @@ function render(){
  $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('aiL').textContent=t.aiL;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);
  $('warn').textContent=t.warn;$('srcH').textContent=t.srcH;$('moreBtn').textContent=t.more;
  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
- $('tabs').innerHTML=ORDER.map(k=>`<button data-k="${k}" aria-pressed="${st.tab===k}">${esc(t.tabs[k])}${D?` <small>${(D[k]||[]).length}</small>`:''}</button>`).join('');
+ const li=L==='zh'?0:L==='ja'?1:2;
+ $('tabs').innerHTML=TABS.map(k=>`<button data-k="${k}" aria-pressed="${st.tab===k}">${esc(t.tabs[k])}${D?` <small>${k==='all'?ORDER.reduce((a,o)=>a+(D[o]||[]).length,0):(D[k]||[]).length}</small>`:''}</button>`).join('');
+ const base=items(true),cnt={};for(const x of base)for(const c of catsOf(x))cnt[c]=(cnt[c]||0)+1;
+ const ck=Object.keys(CATS).filter(c=>cnt[c]||st.cat===c);
+ $('cats').innerHTML=[`<button data-c="all" aria-pressed="${st.cat==='all'}">${esc(t.allCat)} <small>${base.length}</small></button>`,
+  ...ck.map(c=>`<button data-c="${c}" aria-pressed="${st.cat===c}">${esc(CATS[c][li])} <small>${cnt[c]||0}</small></button>`)].join('');
  $('day').innerHTML=DAYS.map(d=>`<option value="${d}"${d===st.day?' selected':''}>${d}${d===DAYS[0]?' ('+esc(t.today)+')':''}</option>`).join('');$('day').hidden=DAYS.length<2;
  $('promo').innerHTML=promo(L);$('promo').hidden=!CON;
  if(FAILED){$('list').innerHTML=`<li class="empty">${esc(t.fail)}</li>`;return}
  if(!D){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
  const upd=(D.updated||'').slice(0,16).replace('T',' ');
  $('stats').innerHTML=ORDER.map(k=>`<div><b>${(D[k]||[]).length}</b>${esc(t.tabs[k])}</div>`).join('')+(upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:'');
- const r=items(),noGain=st.tab==='github'&&r.length&&r.every(x=>x.gain==null);
- $('count').textContent=t.sub[st.tab]+' · '+t.count(r.length)+(noGain?' · '+t.first:'');
+ const r=items(),noGain=(st.tab==='github'||st.tab==='all')&&D.github&&D.github.length&&D.github.every(x=>x.gain==null);
+ $('count').textContent=(st.cat!=='all'?CATS[st.cat][li]+' · ':'')+t.sub[st.tab]+' · '+t.count(r.length)+(noGain?' · '+t.first:'');
  $('list').innerHTML=r.length?r.slice(0,st.shown).map((x,i)=>row(x,i,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
  $('pager').hidden=r.length<=st.shown;
 }
@@ -256,10 +285,11 @@ function load(day){
  const url=!day||day===DAYS[0]?'data/tech.json':`data/tech/${day}.json`;
  return fetch(url,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;st.day=d.date||day;FAILED=false;render()}).catch(()=>{FAILED=true;render()});
 }
-function setLang(l){st.lang=l;store.set('apb-lang',l);if(location.hash.slice(1)!==l)history.replaceState(null,'','#'+l);render()}
+function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
 const reset=()=>{st.shown=PAGE;render()};
 document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.tab=b.dataset.k;reset()}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.tab=b.dataset.k;syncUrl();reset()}});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.cat=b.dataset.c;syncUrl();reset()}});
 $('ai').addEventListener('change',e=>{st.ai=e.target.checked;reset()});
 $('q').addEventListener('input',e=>{st.q=e.target.value;reset()});
 $('day').addEventListener('change',e=>{st.shown=PAGE;load(e.target.value)});

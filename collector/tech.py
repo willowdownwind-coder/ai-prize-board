@@ -22,7 +22,34 @@ AI_RE = re.compile(r"\b(ai|llms?|gpt|agents?|agentic|diffusion|ml|neural|transfo
                    r"ollama|embeddings?|tts|asr|whisper|stable[- ]diffusion|comfyui|lora|vlm|copilot|chatbot|"
                    r"machine learning|deep learning|inference|fine-?tun\w*|prompts?|qwen|llama|deepseek|mistral)\b", re.I)
 # kept off a public list
-BLOCK_RE = re.compile(r"nsfw|porn|hentai|nude|nudify|undress|deepnude|onlyfans|xxx|casino|airdrop", re.I)
+BLOCK_RE = re.compile(r"nsfw|porn|hentai|nude|naked|nudify|undress|deepnude|onlyfans|xxx|\bcum\b|erotic|lewd|sexy|\br-?18\b|18\+|"
+                      r"fetish|casino|gambl|airdrop", re.I)
+
+
+# what a project is for; an item can be in up to three categories (checked in this order)
+CATS = [
+    ("agent", r"\bagents?\b|agentic|\bmcp\b|automat|workflow|computer[- ]use|browser[- ]use|autonomous|\bskills?\b"),
+    ("code", r"\bcod(e|ing)\b|\bide\b|terminal|\bcli\b|compiler|devtool|developer|programming|vscode|neovim|\bvim\b|copilot|\blsp\b|\bgit\b|debug|refactor|\brust\b|typescript|python library"),
+    ("vision", r"image|photo|vision|\bocr\b|diffusion|comfyui|\blora\b|segment|detection|\bface\b|avatar|upscal|\bsvg\b|illustrat|drawing|paint|\bdesign\b|text-to-image|image-to-image"),
+    ("video", r"video|animation|\bfilm\b|movie|\banime\b|text-to-video|image-to-video|lip-?sync"),
+    ("audio", r"audio|speech|voice|\btts\b|\basr\b|whisper|music|\bsongs?\b|sound|podcast|text-to-speech|automatic-speech-recognition|text-to-audio|transcri"),
+    ("3d", r"\b3d\b|\bgames?\b|gaming|unity|unreal|blender|\bcad\b|\bmesh\b|gaussian|nerf|robot|image-to-3d|text-to-3d|emulat|xbox|nintendo"),
+    ("knowledge", r"\brag\b|knowledge|\bpdf\b|document|\bdocs\b|\bnotes?\b|retriev|embedding|feature-extraction|sentence-similarity|\bwiki\b|markdown|obsidian|notion|\bsearch\b|research|paper"),
+    ("data", r"\bdata\b|dataset|analytic|database|\bsql\b|dashboard|spreadsheet|\betl\b|scrap|crawl|finance|trading|stock"),
+    ("infra", r"\blocal\b|self-host|inference|\bgguf\b|ollama|llama\.cpp|\bvllm\b|quantiz|\bgpu\b|cuda|\brocm\b|serving|kubernetes|docker|\bcloud\b|\bserver\b|post-training|fine-?tun|training"),
+    ("security", r"secur|privacy|vulnerab|pentest|malware|encrypt|\bauth\b|firewall|\bctf\b|exploit"),
+    ("productivity", r"productiv|macos|\bmac\b|windows|desktop|launcher|clipboard|screenshot|extension|\btodo\b|calendar|\bemail\b|menu ?bar|keyboard|\bios\b|android|\bapp\b"),
+    ("chat", r"\bllms?\b|\bchat|\bgpt|language model|\bqwen|llama|deepseek|mistral|gemma|text-generation|image-text-to-text|assistant|claude|gemini|openai"),
+]
+CATS = [(k, re.compile(v, re.I)) for k, v in CATS]
+
+
+def categorize(*texts):
+    t = " ".join(x for x in texts if x)
+    # most keyword hits first; ties keep the list order
+    hits = [(len(rx.findall(t)), i, k) for i, (k, rx) in enumerate(CATS)]
+    got = [k for n, i, k in sorted(hits, key=lambda h: (-h[0], h[1])) if n]
+    return got[:3] or ["other"]
 
 
 def get_json(url, headers=None):
@@ -94,6 +121,7 @@ def src_github(today, stars_path):
             "tags": ([r["language"]] if r.get("language") else []) + topics[:4],
             "homepage": r.get("homepage") or None,
             "ai": bool(AI_RE.search(" ".join([name, r.get("description") or ""] + topics))),
+            "cats": categorize(name.replace("-", " "), r.get("description"), " ".join(topics).replace("-", " ")),
         })
     # rank by today's gain; repos seen for the first time use their average stars per day
     rows.sort(key=lambda x: x["gain"] if x["gain"] is not None else x["per_day"], reverse=True)
@@ -117,6 +145,7 @@ def src_hf_models():
             "desc": "", "lang": "en", "likes": m.get("likes", 0), "downloads": m.get("downloads", 0),
             "trend": m.get("trendingScore", 0), "task": m.get("pipeline_tag"), "created": (m.get("createdAt") or "")[:10],
             "tags": [t for t in tags if t.startswith("license:")][:1], "ai": True,
+            "cats": categorize(m.get("pipeline_tag"), m["id"].split("/")[-1].replace("-", " "), " ".join(tags)),
         })
     print(f"hf models: {len(rows)}", file=sys.stderr)
     return rows[:30]
@@ -135,6 +164,7 @@ def src_hf_spaces():
             "full": s["id"], "url": "https://huggingface.co/spaces/" + s["id"], "emoji": c.get("emoji"),
             "desc": clip(desc), "lang": "en", "likes": s.get("likes", 0), "trend": s.get("trendingScore", 0),
             "created": (s.get("createdAt") or "")[:10], "tags": [s.get("sdk")] if s.get("sdk") else [], "ai": True,
+            "cats": categorize(c.get("title"), desc, " ".join(t for t in s.get("tags") or [] if not t.startswith("region:"))),
         })
     print(f"hf spaces: {len(rows)}", file=sys.stderr)
     return rows[:30]
@@ -157,6 +187,7 @@ def src_show_hn():
             "discuss": f"https://news.ycombinator.com/item?id={h['objectID']}",
             "points": h.get("points", 0), "comments": h.get("num_comments", 0),
             "created": (h.get("created_at") or "")[:10], "tags": [], "ai": bool(AI_RE.search(title)),
+            "cats": categorize(title),
         })
     rows.sort(key=lambda x: x["points"], reverse=True)
     print(f"show hn: {len(rows)}", file=sys.stderr)
