@@ -15,7 +15,7 @@
     "Baiang Li"
    ],
    "nau": 17,
-   "up": 41,
+   "up": 42,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/OpenEnvision/WorldAtlas",
@@ -89,6 +89,31 @@
    ]
   },
   {
+   "id": "2612.29132",
+   "day": "2026-12-18",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "sum": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.",
+   "aisum": false,
+   "abs": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer la…",
+   "au": [
+    "Yilong Xu",
+    "Zilin Wang",
+    "Hangyu Ran",
+    "Shuangjie Fan"
+   ],
+   "nau": 18,
+   "up": 15,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/LARK-AI-Lab/Recurva",
+   "ghs": 3,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "code"
+   ]
+  },
+  {
    "id": "2612.22854",
    "day": "2026-12-18",
    "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
@@ -120,31 +145,6 @@
     "audio",
     "chat",
     "infra"
-   ]
-  },
-  {
-   "id": "2612.29132",
-   "day": "2026-12-18",
-   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-   "sum": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.",
-   "aisum": false,
-   "abs": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer la…",
-   "au": [
-    "Yilong Xu",
-    "Zilin Wang",
-    "Hangyu Ran",
-    "Shuangjie Fan"
-   ],
-   "nau": 18,
-   "up": 14,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/LARK-AI-Lab/Recurva",
-   "ghs": 3,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "code"
    ]
   },
   {
@@ -338,6 +338,32 @@
    ]
   },
   {
+   "id": "2612.28590",
+   "day": "2026-12-18",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "sum": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI.",
+   "aisum": false,
+   "abs": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoi…",
+   "au": [
+    "Runjia Qian",
+    "Yunhan Zhou",
+    "Fan Wu",
+    "Jiaxing Li"
+   ],
+   "nau": 23,
+   "up": 8,
+   "cm": 2,
+   "pub": "2026-12-17",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://unia0735.github.io/roboforcing/",
+   "kw": [],
+   "cats": [
+    "video",
+    "3d"
+   ]
+  },
+  {
    "id": "2612.28028",
    "day": "2026-12-18",
    "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
@@ -362,32 +388,6 @@
     "knowledge",
     "infra",
     "chat"
-   ]
-  },
-  {
-   "id": "2612.28590",
-   "day": "2026-12-18",
-   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-   "sum": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI.",
-   "aisum": false,
-   "abs": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoi…",
-   "au": [
-    "Runjia Qian",
-    "Yunhan Zhou",
-    "Fan Wu",
-    "Jiaxing Li"
-   ],
-   "nau": 23,
-   "up": 6,
-   "cm": 2,
-   "pub": "2026-12-17",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://unia0735.github.io/roboforcing/",
-   "kw": [],
-   "cats": [
-    "video",
-    "3d"
    ]
   },
   {
@@ -679,6 +679,33 @@
    ]
   },
   {
+   "id": "2612.26210",
+   "day": "2026-12-18",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "sum": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views.",
+   "aisum": false,
+   "abs": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them…",
+   "au": [
+    "Yiming Zhang",
+    "Yixiang Hu",
+    "Peijun Dong",
+    "Shaofeng Zhang"
+   ],
+   "nau": 8,
+   "up": 1,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/Visionary-Laboratory/SceneCompiler",
+   "ghs": null,
+   "proj": "https://visionary-laboratory.github.io/SceneCompiler/",
+   "kw": [],
+   "cats": [
+    "code",
+    "video",
+    "3d"
+   ]
+  },
+  {
    "id": "2612.27258",
    "day": "2026-12-18",
    "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
@@ -862,33 +889,6 @@
    ]
   },
   {
-   "id": "2612.26210",
-   "day": "2026-12-18",
-   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-   "sum": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views.",
-   "aisum": false,
-   "abs": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them…",
-   "au": [
-    "Yiming Zhang",
-    "Yixiang Hu",
-    "Peijun Dong",
-    "Shaofeng Zhang"
-   ],
-   "nau": 8,
-   "up": 0,
-   "cm": 1,
-   "pub": "2026-12-16",
-   "gh": "https://github.com/Visionary-Laboratory/SceneCompiler",
-   "ghs": null,
-   "proj": "https://visionary-laboratory.github.io/SceneCompiler/",
-   "kw": [],
-   "cats": [
-    "code",
-    "video",
-    "3d"
-   ]
-  },
-  {
    "id": "2612.28819",
    "day": "2026-12-18",
    "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
@@ -1008,5 +1008,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T16:52+09:00"
+ "updated": "2026-12-18T16:56+09:00"
 }
