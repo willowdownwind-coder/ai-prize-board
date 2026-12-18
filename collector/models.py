@@ -101,6 +101,16 @@ def openrouter():
             "ii": num(aa.get("intelligence_index"), 2), "ci": num(aa.get("coding_index"), 2),
             "agi": num(aa.get("agentic_index"), 2), "cai": num(aa.get("coding_agent_index"), 2),
         })
+    # "...:batch" entries are the same model at batch-API prices: keep them as extra prices on the model
+    byid = {x["or"]: x for x in rows}
+    kept = []
+    for x in rows:
+        base = byid.get(x["or"][:-6]) if x["or"].endswith(":batch") else None
+        if base:
+            base["bpin"], base["bpout"] = x["pin"], x["pout"]
+        else:
+            kept.append(x)
+    rows = kept
     print(f"OpenRouter: {len(rows)} models, {sum(r['ii'] is not None for r in rows)} with an AA index")
     return rows
 

@@ -223,7 +223,7 @@ const T={
   calcL:'示例任务：',inL:'输入',outL:'输出 tokens',
   count:n=>`共 ${n} 个模型`,none:'没有符合条件的模型',more:'显示更多',
   col:{rk:'#',m:'模型',ii:'智能指数',ar:'LMArena 文本分',pin:'输入价',pout:'输出价',task:'示例任务成本',cost:'AA 整套测试成本',tps:'输出速度',ttft:'首字延迟'},
-  unit:{pm:'美元/百万 tokens',tps:'tokens/秒',s:'秒'},ctx:'上下文',open:'开放权重',viaOR:'价格：OpenRouter',viaAA:'价格：AA',rank:'第',rankS:'名',
+  unit:{pm:'美元/百万 tokens',tps:'tokens/秒',s:'秒'},ctx:'上下文',open:'开放权重',viaOR:'价格：OpenRouter',batch:'批量',viaAA:'价格：AA',rank:'第',rankS:'名',
   noteAll:d=>`智能指数是 Artificial Analysis 用多项考试算出的综合分（越高越强）。价格单位是每百万 tokens 的美元价；“示例任务成本”是按你上面填的输入、输出 tokens 用这个价格算出来的，不是实测。${d.aa?'“AA 整套测试成本”是 Artificial Analysis 实际跑完它整套智能指数测试花的钱，速度和首字延迟也是它测的。':'输出速度、首字延迟和 AA 整套测试成本需要 Artificial Analysis 的数据接口，暂无数据。'}LMArena 分数按模型名自动对应，名字对不上的显示为 —。`,
   boards:{text:'文本总榜',coding:'编程',math:'数学',hard:'难题',creative:'创意写作',chinese:'中文',japanese:'日语',webdev:'网页开发',vision:'看图'},
   col2:{rk:'排名',m:'模型',org:'厂商',sc:'分数',ci:'95% 区间',v:'投票数',lic:'许可'},
@@ -241,7 +241,7 @@ const T={
   calcL:'例のタスク：',inL:'入力',outL:'出力トークン',
   count:n=>`${n} モデル`,none:'条件に合うモデルはありません',more:'もっと見る',
   col:{rk:'#',m:'モデル',ii:'知能指数',ar:'LMArena テキスト',pin:'入力価格',pout:'出力価格',task:'例のタスクのコスト',cost:'AA テスト一式コスト',tps:'出力速度',ttft:'最初の応答'},
-  unit:{pm:'ドル／100万トークン',tps:'トークン／秒',s:'秒'},ctx:'コンテキスト',open:'オープンウェイト',viaOR:'価格：OpenRouter',viaAA:'価格：AA',rank:'',rankS:'位',
+  unit:{pm:'ドル／100万トークン',tps:'トークン／秒',s:'秒'},ctx:'コンテキスト',open:'オープンウェイト',viaOR:'価格：OpenRouter',batch:'バッチ',viaAA:'価格：AA',rank:'',rankS:'位',
   noteAll:d=>`知能指数は Artificial Analysis が複数の試験から算出した総合スコア（高いほど強い）です。価格は 100 万トークンあたりの米ドル。「例のタスクのコスト」は上で入力したトークン数とこの価格から計算した目安で、実測ではありません。${d.aa?'「AA テスト一式コスト」は Artificial Analysis が知能指数のテスト一式を実際に走らせた費用で、速度と最初の応答までの時間も同社の計測です。':'出力速度・最初の応答までの時間・AA テスト一式コストは Artificial Analysis のデータ API が必要なため、まだ表示できません。'}LMArena のスコアはモデル名で自動的に対応づけており、一致しないものは — です。`,
   boards:{text:'テキスト総合',coding:'コーディング',math:'数学',hard:'難問',creative:'創作',chinese:'中国語',japanese:'日本語',webdev:'Web開発',vision:'画像理解'},
   col2:{rk:'順位',m:'モデル',org:'提供元',sc:'スコア',ci:'95%区間',v:'投票数',lic:'ライセンス'},
@@ -259,7 +259,7 @@ const T={
   calcL:'Sample task:',inL:'input',outL:'output tokens',
   count:n=>`${n} models`,none:'Nothing matches',more:'Show more',
   col:{rk:'#',m:'Model',ii:'Intelligence',ar:'LMArena text',pin:'Input',pout:'Output',task:'Sample task cost',cost:'AA test-suite cost',tps:'Output speed',ttft:'First token'},
-  unit:{pm:'USD / 1M tokens',tps:'tokens/s',s:'s'},ctx:'context',open:'open weights',viaOR:'price: OpenRouter',viaAA:'price: AA',rank:'#',rankS:'',
+  unit:{pm:'USD / 1M tokens',tps:'tokens/s',s:'s'},ctx:'context',open:'open weights',viaOR:'price: OpenRouter',batch:'batch',viaAA:'price: AA',rank:'#',rankS:'',
   noteAll:d=>`The Intelligence Index is Artificial Analysis's composite score over several evaluations (higher is stronger). Prices are US dollars per million tokens. "Sample task cost" is worked out from these prices and the token counts you enter above; it is not measured. ${d.aa?'"AA test-suite cost" is what Artificial Analysis actually spent running its full Intelligence Index, and speed and first-token time are its measurements too.':'Output speed, first-token time and AA test-suite cost need the Artificial Analysis data API and are not available yet.'} LMArena scores are matched by model name; models whose names don\'t match show —.`,
   boards:{text:'Text overall',coding:'Coding',math:'Math',hard:'Hard prompts',creative:'Creative writing',chinese:'Chinese',japanese:'Japanese',webdev:'WebDev',vision:'Vision'},
   col2:{rk:'Rank',m:'Model',org:'Provider',sc:'Score',ci:'95% CI',v:'Votes',lic:'Licence'},
@@ -322,7 +322,7 @@ function line(m,i,L){
   <td>${m.ii!=null?`<span class="big2">${fmt(m.ii,L,1)}</span>`:NA}</td>
   <td>${m.ar!=null?`${fmt(m.ar,L)}<span class="s2">${esc(t.rank)}${m.arRk}${esc(t.rankS)}</span>`:NA}</td>
   <td>${m.pin!=null?usd(m.pin):NA}</td>
-  <td>${m.pout!=null?usd(m.pout):NA}<span class="s2">${esc(via)}</span></td>
+  <td>${m.pout!=null?usd(m.pout):NA}<span class="s2">${esc(via)}</span>${m.bpout!=null?`<span class="s2">${esc(t.batch)} ${usd(m.bpin)} / ${usd(m.bpout)}</span>`:''}</td>
   <td>${tc!=null?`<span class="big2">${usd(tc)}</span>`:NA}</td>
   ${HASAA?`<td>${m.cost!=null?usd(m.cost):NA}</td>
   <td>${m.tps!=null?fmt(m.tps,L,0):NA}</td>
