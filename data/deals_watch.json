@@ -513,7 +513,7 @@
    "checked": "2026-12-18",
    "status": "error",
    "why": "读取失败：HTTPError",
-   "fails": 2,
+   "fails": 3,
    "ok": null
   },
   "https://inference-docs.cerebras.ai/support/rate-limits": {
@@ -615,10 +615,7 @@
   "https://docs.volcengine.com/docs/ark/free-tokens-only-mode": {
    "sig": "284d7e8d2602",
    "checked": "2026-12-18",
-   "status": "error",
-   "why": "读取失败：TimeoutError",
-   "fails": 1,
-   "ok": "2026-12-18",
+   "status": "ok",
    "lines": [
     "安心体验模式细则说明 - 火山方舟 - 火山引擎",
     "文档中心",
@@ -677,7 +674,9 @@
     "Q：为什么我之前可以看到安心体验模式，但现在看不到对应入口了？ ​",
     "A：安心体验模式是针对未开通过模型服务的新用户更方便体验免费额度设计的，在开通任一模型服务、且开通模型服务时未选择开启安心体验模式后，将不满足账户开启安心体验模式的条件 ​",
     "​"
-   ]
+   ],
+   "ok": "2026-12-18",
+   "fails": 0
   },
   "https://docs.cloud.google.com/free": {
    "sig": "95e6d808b0ab",
@@ -704,7 +703,7 @@
     "When you create a new AWS Free Tier account, you get $100 in credits immediately. As you explore key services, you can earn up to $100 more. That's up to $200 over 6 months to build, break things, and experiment with no charges and no surprise bills on the Free plan. The account closes on its own 6 months after you open it or when your credits run out, whichever comes first. You won't be charged u",
     "Play",
     "### Free plan",
-    "![Teal line icon of a code document with a gear and a cloud](https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/developer/approved/images/a23938d9-5867-49a8-803a-0e962a21aa15.42a7b1af23908f65d9f4508bd2a796ad53c198f8.png) Start building on AWS with up to $200 in credits. Get access to over 90 services for up to 6 months as you build and experiment with no charges and no surprise o",
+    "![Teal line icon of a code document with a gear and a cloud](https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/developer/approved/images/….….png) Start building on AWS with up to $200 in credits. Get access to over 90 services for up to 6 months as you build and experiment with no charges and no surprise o",
     "### Paid plan"
    ],
    "ok": "2026-12-18",
@@ -888,7 +887,7 @@
    "status": "ok",
    "lines": [
     "Azure for Students | Microsoft Azure",
-    "This is the Trace Id: ea0bb8850b05faa30a32f8144de39a45",
+    "This is the Trace Id: …",
     "Sign in",
     "Build in the cloud&nbsp;with Azure for Students for&nbsp;free \">",
     "Build in the cloud with Azure for Students for free",
@@ -928,7 +927,7 @@
    "checked": "2026-12-18",
    "status": "error",
    "why": "读取失败：HTTPError",
-   "fails": 2,
+   "fails": 3,
    "ok": null
   },
   "https://cloud.google.com/startup/ai": {
