@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:30+09:00",
+ "updated": "2026-12-18T15:34+09:00",
  "date": "2026-12-18",
  "github": [
   {
@@ -9,9 +9,9 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "en",
-   "stars": 27189,
-   "gain": 9449,
-   "per_day": 9063,
+   "stars": 27206,
+   "gain": 9466,
+   "per_day": 9069,
    "created": "2026-12-15",
    "tags": [
     "Python",
@@ -35,9 +35,9 @@
    "url": "https://github.com/saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "lang": "en",
-   "stars": 5059,
-   "gain": 2398,
-   "per_day": 1265,
+   "stars": 5065,
+   "gain": 2404,
+   "per_day": 1266,
    "created": "2026-12-14",
    "tags": [
     "JavaScript",
@@ -61,8 +61,8 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "lang": "en",
-   "stars": 31578,
-   "gain": 1722,
+   "stars": 31580,
+   "gain": 1724,
    "per_day": 1974,
    "created": "2026-12-02",
    "tags": [
@@ -87,8 +87,8 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "lang": "en",
-   "stars": 10524,
-   "gain": 1676,
+   "stars": 10530,
+   "gain": 1682,
    "per_day": 658,
    "created": "2026-12-02",
    "tags": [
@@ -111,9 +111,9 @@
    "url": "https://github.com/lymvista/DeskDive",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "lang": "en",
-   "stars": 2464,
-   "gain": 1442,
-   "per_day": 821,
+   "stars": 2465,
+   "gain": 1443,
+   "per_day": 822,
    "created": "2026-12-15",
    "tags": [
     "Rust",
@@ -137,8 +137,8 @@
    "url": "https://github.com/azakhary/humanoit",
    "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
    "lang": "en",
-   "stars": 1766,
-   "gain": 1296,
+   "stars": 1768,
+   "gain": 1298,
    "per_day": 589,
    "created": "2026-12-15",
    "tags": [
@@ -185,8 +185,8 @@
    "url": "https://github.com/rokartur/rscode",
    "desc": "Visual Studio Code, rebuilt in Rust",
    "lang": "en",
-   "stars": 12951,
-   "gain": 1223,
+   "stars": 12955,
+   "gain": 1227,
    "per_day": 563,
    "created": "2026-11-25",
    "tags": [
@@ -205,8 +205,8 @@
    "url": "https://github.com/PopostAI/popost",
    "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents includin…",
    "lang": "en",
-   "stars": 3849,
-   "gain": 1136,
+   "stars": 3852,
+   "gain": 1139,
    "per_day": 133,
    "created": "2026-11-19",
    "tags": [
@@ -231,8 +231,8 @@
    "url": "https://github.com/skuza-oss/vodka",
    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
    "lang": "en",
-   "stars": 13467,
-   "gain": 1090,
+   "stars": 13470,
+   "gain": 1093,
    "per_day": 1122,
    "created": "2026-12-06",
    "tags": [
@@ -252,8 +252,8 @@
    "url": "https://github.com/tiann/iDroid",
    "desc": "Open an app. You're in iOS.",
    "lang": "en",
-   "stars": 15747,
-   "gain": 1036,
+   "stars": 15751,
+   "gain": 1040,
    "per_day": 1750,
    "created": "2026-12-09",
    "tags": [
@@ -275,9 +275,9 @@
    "url": "https://github.com/SirilLM/siri-llm",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "lang": "en",
-   "stars": 1749,
+   "stars": 1753,
    "gain": null,
-   "per_day": 874,
+   "per_day": 876,
    "created": "2026-12-16",
    "tags": [
     "JavaScript"
@@ -321,9 +321,9 @@
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "lang": "en",
-   "stars": 7604,
-   "gain": 453,
-   "per_day": 950,
+   "stars": 7606,
+   "gain": 455,
+   "per_day": 951,
    "created": "2026-12-10",
    "tags": [
     "Python",
@@ -347,8 +347,8 @@
    "url": "https://github.com/future-agi/omega",
    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "lang": "en",
-   "stars": 1886,
-   "gain": 440,
+   "stars": 1888,
+   "gain": 442,
    "per_day": 236,
    "created": "2026-12-10",
    "tags": [
@@ -418,9 +418,9 @@
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "lang": "en",
-   "stars": 379,
+   "stars": 383,
    "gain": null,
-   "per_day": 379,
+   "per_day": 383,
    "created": "2026-12-17",
    "tags": [
     "PowerShell"
@@ -485,9 +485,9 @@
    "url": "https://github.com/challmy/Sharkode",
    "desc": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
    "lang": "en",
-   "stars": 345,
+   "stars": 346,
    "gain": null,
-   "per_day": 345,
+   "per_day": 346,
    "created": "2026-12-17",
    "tags": [
     "Go",
@@ -510,7 +510,7 @@
    "url": "https://github.com/TiElixir/blender-anything",
    "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
    "lang": "en",
-   "stars": 679,
+   "stars": 680,
    "gain": null,
    "per_day": 340,
    "created": "2026-12-16",
@@ -552,13 +552,33 @@
    ]
   },
   {
+   "id": "gh:naklecha/caramel-2",
+   "src": "github",
+   "name": "naklecha/caramel-2",
+   "url": "https://github.com/naklecha/caramel-2",
+   "desc": "Caramel-2, a voice model that runs on your MacBook",
+   "lang": "en",
+   "stars": 702,
+   "gain": 299,
+   "per_day": 351,
+   "created": "2026-12-16",
+   "tags": [
+    "Python"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "audio"
+   ]
+  },
+  {
    "id": "gh:nexu-io/opentv",
    "src": "github",
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 l…",
    "lang": "en",
-   "stars": 1193,
+   "stars": 1194,
    "gain": null,
    "per_day": 298,
    "created": "2026-12-14",
@@ -578,35 +598,15 @@
    ]
   },
   {
-   "id": "gh:naklecha/caramel-2",
-   "src": "github",
-   "name": "naklecha/caramel-2",
-   "url": "https://github.com/naklecha/caramel-2",
-   "desc": "Caramel-2, a voice model that runs on your MacBook",
-   "lang": "en",
-   "stars": 701,
-   "gain": 298,
-   "per_day": 350,
-   "created": "2026-12-16",
-   "tags": [
-    "Python"
-   ],
-   "homepage": null,
-   "ai": false,
-   "cats": [
-    "audio"
-   ]
-  },
-  {
    "id": "gh:huizhi-ai/AI-IAM",
    "src": "github",
    "name": "huizhi-ai/AI-IAM",
    "url": "https://github.com/huizhi-ai/AI-IAM",
    "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
    "lang": "en",
-   "stars": 492,
+   "stars": 494,
    "gain": null,
-   "per_day": 246,
+   "per_day": 247,
    "created": "2026-12-16",
    "tags": [
     "Java",
@@ -698,15 +698,41 @@
    ]
   },
   {
+   "id": "gh:web-casa/divemakeup",
+   "src": "github",
+   "name": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &…",
+   "lang": "en",
+   "stars": 212,
+   "gain": null,
+   "per_day": 212,
+   "created": "2026-12-17",
+   "tags": [
+    "Go",
+    "ai-agent",
+    "byok",
+    "computer-use",
+    "computer-use-agent"
+   ],
+   "homepage": "https://dive.makeup",
+   "ai": true,
+   "cats": [
+    "agent",
+    "chat",
+    "productivity"
+   ]
+  },
+  {
    "id": "gh:DeadInternetStudios/100x-engineer-skill",
    "src": "github",
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
    "lang": "en",
-   "stars": 7712,
-   "gain": 207,
-   "per_day": 308,
+   "stars": 7714,
+   "gain": 209,
+   "per_day": 309,
    "created": "2026-11-23",
    "tags": [
     "JavaScript",
@@ -847,8 +873,8 @@
    "url": "https://github.com/mxhm11cr/WSM",
    "desc": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm1…",
    "lang": "en",
-   "stars": 7765,
-   "gain": 173,
+   "stars": 7766,
+   "gain": 174,
    "per_day": 485,
    "created": "2026-12-02",
    "tags": [
@@ -867,9 +893,9 @@
    "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
    "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
    "lang": "en",
-   "stars": 675,
-   "gain": 168,
-   "per_day": 112,
+   "stars": 676,
+   "gain": 169,
+   "per_day": 113,
    "created": "2026-12-12",
    "tags": [
     "JavaScript",
@@ -893,8 +919,8 @@
    "url": "https://github.com/crispens/fanqiecli",
    "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
    "lang": "en",
-   "stars": 405,
-   "gain": 164,
+   "stars": 407,
+   "gain": 166,
    "per_day": 81,
    "created": "2026-12-13",
    "tags": [
@@ -919,8 +945,8 @@
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
    "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & a…",
    "lang": "en",
-   "stars": 1100,
-   "gain": 162,
+   "stars": 1101,
+   "gain": 163,
    "per_day": 220,
    "created": "2026-12-13",
    "tags": [
@@ -944,8 +970,8 @@
    "url": "https://github.com/baidu/Unlimited-SVG",
    "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
    "lang": "en",
-   "stars": 5641,
-   "gain": 158,
+   "stars": 5642,
+   "gain": 159,
    "per_day": 245,
    "created": "2026-11-25",
    "tags": [
@@ -964,9 +990,9 @@
    "url": "https://github.com/huami1314/Facet",
    "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
    "lang": "en",
-   "stars": 1287,
-   "gain": 158,
-   "per_day": 214,
+   "stars": 1288,
+   "gain": 159,
+   "per_day": 215,
    "created": "2026-12-12",
    "tags": [
     "Swift"
@@ -976,6 +1002,56 @@
    "cats": [
     "productivity",
     "vision"
+   ]
+  },
+  {
+   "id": "gh:xuliang2024/lowb",
+   "src": "github",
+   "name": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price…",
+   "lang": "en",
+   "stars": 314,
+   "gain": null,
+   "per_day": 157,
+   "created": "2026-12-16",
+   "tags": [
+    "TypeScript",
+    "ai",
+    "ai-agent",
+    "ai-pricing",
+    "ai-subscription"
+   ],
+   "homepage": "https://lowb.cc",
+   "ai": true,
+   "cats": [
+    "chat",
+    "code",
+    "agent"
+   ]
+  },
+  {
+   "id": "gh:anomalyco/blood",
+   "src": "github",
+   "name": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+   "lang": "en",
+   "stars": 2409,
+   "gain": 156,
+   "per_day": 402,
+   "created": "2026-12-12",
+   "tags": [
+    "algebraic-effects",
+    "blood",
+    "cli",
+    "compiler"
+   ],
+   "homepage": "https://blood-lang.org",
+   "ai": false,
+   "cats": [
+    "code",
+    "infra"
    ]
   },
   {
@@ -1005,32 +1081,6 @@
    ]
   },
   {
-   "id": "gh:xuliang2024/lowb",
-   "src": "github",
-   "name": "xuliang2024/lowb",
-   "url": "https://github.com/xuliang2024/lowb",
-   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price…",
-   "lang": "en",
-   "stars": 312,
-   "gain": null,
-   "per_day": 156,
-   "created": "2026-12-16",
-   "tags": [
-    "TypeScript",
-    "ai",
-    "ai-agent",
-    "ai-pricing",
-    "ai-subscription"
-   ],
-   "homepage": "https://lowb.cc",
-   "ai": true,
-   "cats": [
-    "chat",
-    "code",
-    "agent"
-   ]
-  },
-  {
    "id": "gh:alesha-pro/llm.asm",
    "src": "github",
    "name": "alesha-pro/llm.asm",
@@ -1056,39 +1106,15 @@
    ]
   },
   {
-   "id": "gh:anomalyco/blood",
-   "src": "github",
-   "name": "anomalyco/blood",
-   "url": "https://github.com/anomalyco/blood",
-   "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-   "lang": "en",
-   "stars": 2407,
-   "gain": 154,
-   "per_day": 401,
-   "created": "2026-12-12",
-   "tags": [
-    "algebraic-effects",
-    "blood",
-    "cli",
-    "compiler"
-   ],
-   "homepage": "https://blood-lang.org",
-   "ai": false,
-   "cats": [
-    "code",
-    "infra"
-   ]
-  },
-  {
    "id": "gh:wesbos/freshbos",
    "src": "github",
    "name": "wesbos/freshbos",
    "url": "https://github.com/wesbos/freshbos",
    "desc": "Self-hosted invoicing and accounting software for Freshbooks refugees",
    "lang": "en",
-   "stars": 305,
+   "stars": 307,
    "gain": null,
-   "per_day": 152,
+   "per_day": 154,
    "created": "2026-12-16",
    "tags": [
     "TypeScript"
@@ -1182,8 +1208,8 @@
    "url": "https://github.com/felixpy/tailfin",
    "desc": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
    "lang": "en",
-   "stars": 395,
-   "gain": 136,
+   "stars": 397,
+   "gain": 138,
    "per_day": 79,
    "created": "2026-12-13",
    "tags": [
@@ -1296,8 +1322,8 @@
    "url": "https://github.com/EL4CTEO/fast-anything",
    "desc": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plu…",
    "lang": "en",
-   "stars": 7809,
-   "gain": 131,
+   "stars": 7810,
+   "gain": 132,
    "per_day": 289,
    "created": "2026-11-21",
    "tags": [
@@ -1365,8 +1391,8 @@
    "url": "https://github.com/Nwflower/Reims-Go",
    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
    "lang": "en",
-   "stars": 4663,
-   "gain": 121,
+   "stars": 4664,
+   "gain": 122,
    "per_day": 233,
    "created": "2026-11-28",
    "tags": [
@@ -1390,30 +1416,10 @@
    "url": "https://github.com/wespreadjam/openaeo",
    "desc": "",
    "lang": "en",
-   "stars": 1547,
-   "gain": 120,
+   "stars": 1548,
+   "gain": 121,
    "per_day": 81,
    "created": "2026-11-29",
-   "tags": [
-    "Python"
-   ],
-   "homepage": null,
-   "ai": false,
-   "cats": [
-    "other"
-   ]
-  },
-  {
-   "id": "gh:vanwayplus/open_solved_jepa",
-   "src": "github",
-   "name": "vanwayplus/open_solved_jepa",
-   "url": "https://github.com/vanwayplus/open_solved_jepa",
-   "desc": "Open 'Solved JEPA'",
-   "lang": "en",
-   "stars": 774,
-   "gain": 119,
-   "per_day": 194,
-   "created": "2026-12-14",
    "tags": [
     "Python"
    ],
@@ -1474,9 +1480,9 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "desc": "",
    "lang": "en",
-   "likes": 988,
+   "likes": 990,
    "downloads": 0,
-   "trend": 926,
+   "trend": 928,
    "task": null,
    "created": "2026-12-16",
    "tags": [
@@ -1494,9 +1500,9 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
    "desc": "",
    "lang": "en",
-   "likes": 1103,
+   "likes": 1104,
    "downloads": 9008,
-   "trend": 815,
+   "trend": 816,
    "task": "text-to-audio",
    "created": "2026-12-11",
    "tags": [
@@ -1665,7 +1671,7 @@
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "desc": "",
    "lang": "en",
-   "likes": 16158,
+   "likes": 16159,
    "downloads": 3390345,
    "trend": 343,
    "task": "image-to-video",
@@ -2032,9 +2038,9 @@
    "url": "https://huggingface.co/apple/FLiTo",
    "desc": "",
    "lang": "en",
-   "likes": 211,
+   "likes": 212,
    "downloads": 0,
-   "trend": 183,
+   "trend": 184,
    "task": "image-to-3d",
    "created": "2026-12-14",
    "tags": [
@@ -2308,7 +2314,7 @@
    "emoji": "🏆",
    "desc": "",
    "lang": "en",
-   "likes": 76,
+   "likes": 77,
    "trend": 41,
    "created": "2026-10-12",
    "tags": [

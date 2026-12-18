@@ -75,7 +75,7 @@
     "Baiang Li"
    ],
    "nau": 17,
-   "up": 22,
+   "up": 23,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/OpenEnvision/WorldAtlas",
@@ -225,6 +225,33 @@
    ]
   },
   {
+   "id": "2612.29037",
+   "day": "2026-12-18",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "sum": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
+   "aisum": false,
+   "abs": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) model…",
+   "au": [
+    "Yuanhao Guo",
+    "Junhao Tan",
+    "Hejun Zhang",
+    "Boxuan Dong"
+   ],
+   "nau": 8,
+   "up": 6,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/iPPLab/DirectAct",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "vision",
+    "3d",
+    "knowledge"
+   ]
+  },
+  {
    "id": "2612.28028",
    "day": "2026-12-18",
    "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
@@ -276,33 +303,6 @@
     "agent",
     "code",
     "infra"
-   ]
-  },
-  {
-   "id": "2612.29037",
-   "day": "2026-12-18",
-   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-   "sum": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
-   "aisum": false,
-   "abs": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) model…",
-   "au": [
-    "Yuanhao Guo",
-    "Junhao Tan",
-    "Hejun Zhang",
-    "Boxuan Dong"
-   ],
-   "nau": 8,
-   "up": 5,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/iPPLab/DirectAct",
-   "ghs": null,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "vision",
-    "3d",
-    "knowledge"
    ]
   },
   {
@@ -655,5 +655,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T15:33+09:00"
+ "updated": "2026-12-18T15:36+09:00"
 }
