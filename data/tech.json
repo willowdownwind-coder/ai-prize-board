@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:55+09:00",
+ "updated": "2026-12-18T16:57+09:00",
  "date": "2026-12-18",
  "github": [
   {
@@ -9,9 +9,9 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "en",
-   "stars": 27511,
-   "gain": 9771,
-   "per_day": 9170,
+   "stars": 27518,
+   "gain": 9778,
+   "per_day": 9173,
    "created": "2026-12-15",
    "tags": [
     "Python",
@@ -35,8 +35,8 @@
    "url": "https://github.com/saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "lang": "en",
-   "stars": 5124,
-   "gain": 2463,
+   "stars": 5125,
+   "gain": 2464,
    "per_day": 1281,
    "created": "2026-12-14",
    "tags": [
@@ -61,8 +61,8 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "lang": "en",
-   "stars": 31649,
-   "gain": 1793,
+   "stars": 31651,
+   "gain": 1795,
    "per_day": 1978,
    "created": "2026-12-02",
    "tags": [
@@ -87,8 +87,8 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "lang": "en",
-   "stars": 10620,
-   "gain": 1772,
+   "stars": 10623,
+   "gain": 1775,
    "per_day": 664,
    "created": "2026-12-02",
    "tags": [
@@ -111,8 +111,8 @@
    "url": "https://github.com/lymvista/DeskDive",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "lang": "en",
-   "stars": 2505,
-   "gain": 1483,
+   "stars": 2506,
+   "gain": 1484,
    "per_day": 835,
    "created": "2026-12-15",
    "tags": [
@@ -205,8 +205,8 @@
    "url": "https://github.com/PopostAI/popost",
    "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents includin…",
    "lang": "en",
-   "stars": 3899,
-   "gain": 1186,
+   "stars": 3900,
+   "gain": 1187,
    "per_day": 134,
    "created": "2026-11-19",
    "tags": [
@@ -231,9 +231,9 @@
    "url": "https://github.com/skuza-oss/vodka",
    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
    "lang": "en",
-   "stars": 13513,
-   "gain": 1136,
-   "per_day": 1126,
+   "stars": 13519,
+   "gain": 1142,
+   "per_day": 1127,
    "created": "2026-12-06",
    "tags": [
     "HLSL"
@@ -275,9 +275,9 @@
    "url": "https://github.com/SirilLM/siri-llm",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "lang": "en",
-   "stars": 1806,
+   "stars": 1808,
    "gain": null,
-   "per_day": 903,
+   "per_day": 904,
    "created": "2026-12-16",
    "tags": [
     "JavaScript"
@@ -394,9 +394,9 @@
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "lang": "en",
-   "stars": 444,
+   "stars": 448,
    "gain": null,
-   "per_day": 444,
+   "per_day": 448,
    "created": "2026-12-17",
    "tags": [
     "PowerShell"
@@ -485,9 +485,9 @@
    "url": "https://github.com/xzx34/PaperDraw",
    "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
    "lang": "en",
-   "stars": 726,
+   "stars": 727,
    "gain": null,
-   "per_day": 363,
+   "per_day": 364,
    "created": "2026-12-16",
    "tags": [
     "Python"
@@ -558,7 +558,7 @@
    "url": "https://github.com/nexu-io/opentv",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 l…",
    "lang": "en",
-   "stars": 1236,
+   "stars": 1237,
    "gain": null,
    "per_day": 309,
    "created": "2026-12-14",
@@ -604,9 +604,9 @@
    "url": "https://github.com/web-casa/divemakeup",
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &…",
    "lang": "en",
-   "stars": 259,
+   "stars": 260,
    "gain": null,
-   "per_day": 259,
+   "per_day": 260,
    "created": "2026-12-17",
    "tags": [
     "Go",
@@ -682,7 +682,7 @@
    "url": "https://github.com/huizhi-ai/AI-IAM",
    "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
    "lang": "en",
-   "stars": 504,
+   "stars": 505,
    "gain": null,
    "per_day": 252,
    "created": "2026-12-16",
@@ -887,6 +887,32 @@
    ]
   },
   {
+   "id": "gh:flowith-ai/awesome-gpt-6.3-astra",
+   "src": "github",
+   "name": "flowith-ai/awesome-gpt-6.3-astra",
+   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "lang": "en",
+   "stars": 682,
+   "gain": 175,
+   "per_day": 114,
+   "created": "2026-12-12",
+   "tags": [
+    "JavaScript",
+    "agent-skills",
+    "ai-video",
+    "awesome",
+    "awesome-list"
+   ],
+   "homepage": "https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=repo-homepage",
+   "ai": true,
+   "cats": [
+    "chat",
+    "agent",
+    "video"
+   ]
+  },
+  {
    "id": "gh:crispens/fanqiecli",
    "src": "github",
    "name": "crispens/fanqiecli",
@@ -913,41 +939,15 @@
    ]
   },
   {
-   "id": "gh:flowith-ai/awesome-gpt-6.3-astra",
-   "src": "github",
-   "name": "flowith-ai/awesome-gpt-6.3-astra",
-   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
-   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-   "lang": "en",
-   "stars": 681,
-   "gain": 174,
-   "per_day": 114,
-   "created": "2026-12-12",
-   "tags": [
-    "JavaScript",
-    "agent-skills",
-    "ai-video",
-    "awesome",
-    "awesome-list"
-   ],
-   "homepage": "https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=repo-homepage",
-   "ai": true,
-   "cats": [
-    "chat",
-    "agent",
-    "video"
-   ]
-  },
-  {
    "id": "gh:xuliang2024/lowb",
    "src": "github",
    "name": "xuliang2024/lowb",
    "url": "https://github.com/xuliang2024/lowb",
    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price…",
    "lang": "en",
-   "stars": 349,
+   "stars": 350,
    "gain": null,
-   "per_day": 174,
+   "per_day": 175,
    "created": "2026-12-16",
    "tags": [
     "TypeScript",
@@ -1042,8 +1042,8 @@
    "url": "https://github.com/huami1314/Facet",
    "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
    "lang": "en",
-   "stars": 1290,
-   "gain": 161,
+   "stars": 1291,
+   "gain": 162,
    "per_day": 215,
    "created": "2026-12-12",
    "tags": [
@@ -1315,6 +1315,32 @@
    ]
   },
   {
+   "id": "gh:DanielOu1208/stardive",
+   "src": "github",
+   "name": "DanielOu1208/stardive",
+   "url": "https://github.com/DanielOu1208/stardive",
+   "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+   "lang": "en",
+   "stars": 275,
+   "gain": null,
+   "per_day": 138,
+   "created": "2026-12-16",
+   "tags": [
+    "Swift",
+    "ai-agent",
+    "ios",
+    "iphone",
+    "swift"
+   ],
+   "homepage": null,
+   "ai": true,
+   "cats": [
+    "agent",
+    "audio",
+    "productivity"
+   ]
+  },
+  {
    "id": "gh:petergpt/cpp-3d-styles",
    "src": "github",
    "name": "petergpt/cpp-3d-styles",
@@ -1333,32 +1359,6 @@
    "cats": [
     "video",
     "3d"
-   ]
-  },
-  {
-   "id": "gh:DanielOu1208/stardive",
-   "src": "github",
-   "name": "DanielOu1208/stardive",
-   "url": "https://github.com/DanielOu1208/stardive",
-   "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
-   "lang": "en",
-   "stars": 274,
-   "gain": null,
-   "per_day": 137,
-   "created": "2026-12-16",
-   "tags": [
-    "Swift",
-    "ai-agent",
-    "ios",
-    "iphone",
-    "swift"
-   ],
-   "homepage": null,
-   "ai": true,
-   "cats": [
-    "agent",
-    "audio",
-    "productivity"
    ]
   },
   {
@@ -1475,9 +1475,9 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "desc": "",
    "lang": "en",
-   "likes": 1038,
+   "likes": 1040,
    "downloads": 0,
-   "trend": 975,
+   "trend": 976,
    "task": null,
    "created": "2026-12-16",
    "tags": [
@@ -1539,9 +1539,9 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 4245,
+   "likes": 4246,
    "downloads": 13846172,
-   "trend": 668.5,
+   "trend": 669.1999999999999,
    "task": "image-text-to-text",
    "created": "2026-12-04",
    "tags": [
@@ -1969,9 +1969,9 @@
    "url": "https://huggingface.co/apple/FLiTo",
    "desc": "",
    "lang": "en",
-   "likes": 229,
+   "likes": 231,
    "downloads": 0,
-   "trend": 199,
+   "trend": 201,
    "task": "image-to-3d",
    "created": "2026-12-14",
    "tags": [
@@ -2103,8 +2103,8 @@
    "emoji": "🎭",
    "desc": "Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)",
    "lang": "en",
-   "likes": 1412,
-   "trend": 92,
+   "likes": 1413,
+   "trend": 93,
    "created": "2026-09-27",
    "tags": [
     "gradio"
@@ -2814,7 +2814,7 @@
    "lang": "en",
    "url": "https://whiteboard.build/",
    "discuss": "https://news.ycombinator.com/item?id=50941287",
-   "points": 48,
+   "points": 49,
    "comments": 19,
    "created": "2026-12-17",
    "tags": [],
