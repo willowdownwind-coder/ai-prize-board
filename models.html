@@ -125,7 +125,7 @@ li.k .m{text-align:right}
 .num{font:inherit;font-size:16px;min-height:44px;width:8.5em;padding:0 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .calc{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:15px}
 .calc label{display:flex;gap:6px;align-items:center}
-#prov,#board{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+#range,#prov3,#q3,#prov,#board{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
 .tw{overflow-x:auto;margin-top:12px;border-top:1px solid var(--line)}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{padding:10px 10px;border-bottom:1px solid var(--plane);text-align:right;vertical-align:top;white-space:nowrap}
@@ -145,6 +145,20 @@ td.rk2.top span{background:var(--hi);color:var(--hiInk);padding:0 .15em}
 .top3{list-style:none;margin:8px 0 0;padding:0}
 .top3 li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--plane);padding:6px 0;font-size:16px}
 .top3 b{font-size:22px}
+.th3{font-size:20px;margin:26px 0 4px}
+#q3{flex:1 1 220px;max-width:380px}
+.mon{font-size:15px;color:var(--mute);margin:22px 0 0;padding-bottom:4px;border-bottom:1px solid var(--line);font-weight:700}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr) minmax(0,12em);gap:4px 18px;padding:12px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){.tl li{grid-template-columns:minmax(0,5.5em) minmax(0,1fr)}.tl li .pr{grid-column:2}}
+.tl .dt{font-weight:700;font-size:15px}
+.tl .nm{font-size:16px;font-weight:700}
+.tl .nm a{color:inherit}
+.tl .s{display:block;font-size:13px;color:var(--mute)}
+.tl .pr{font-size:14px;text-align:right}
+@media(max-width:760px){.tl .pr{text-align:left}}
+.dn{background:var(--hi);color:var(--hiInk);font-weight:700;padding:0 4px;font-size:12px;white-space:nowrap}
+.upb{border:1px solid var(--line);font-weight:700;padding:0 4px;font-size:12px;white-space:nowrap}
 </style>
 
 <!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
@@ -171,7 +185,7 @@ td.rk2.top span{background:var(--hi);color:var(--hiInk);padding:0 .15em}
 </div></section>
 
 <main class="band" style="padding-top:0"><div class="in">
-  <div class="tabs" role="tablist"><button role="tab" id="tabAll" data-t="all"></button><button role="tab" id="tabArena" data-t="arena"></button></div>
+  <div class="tabs" role="tablist"><button role="tab" id="tabAll" data-t="all"></button><button role="tab" id="tabArena" data-t="arena"></button><button role="tab" id="tabTime" data-t="time"></button></div>
 
   <section id="pAll">
     <div class="controls">
@@ -203,6 +217,21 @@ td.rk2.top span{background:var(--hi);color:var(--hiInk);padding:0 .15em}
     <div class="pager" id="pager2" hidden><button id="moreBtn2"></button></div>
     <p class="note" id="noteArena"></p>
   </section>
+  <section id="pTime" hidden>
+    <div class="controls"><div class="row">
+      <select id="range" aria-label="Period"></select>
+      <select id="prov3" aria-label="Provider"></select>
+      <label class="tog"><input type="checkbox" id="scored3"><span id="scored3L"></span></label>
+      <input id="q3" type="search" autocomplete="off">
+    </div></div>
+    <h2 class="th3" id="chgH"></h2>
+    <div id="chg"></div>
+    <h2 class="th3" id="tlH"></h2>
+    <p class="count" id="count3"></p>
+    <div id="tl"></div>
+    <div class="pager" id="pager3" hidden><button id="moreBtn3"></button></div>
+    <p class="note" id="noteTime"></p>
+  </section>
   <p class="warn" id="warn"></p>
 </div></main>
 
@@ -217,7 +246,11 @@ const T={
  zh:{brand:'AI 模型排行',tag:'能力、价格、成本和速度一页看全',title:'AI 模型排行｜大模型能力排名·API 价格·任务成本·速度（每日更新）',nav:['黑科技日榜','开源项目发现','模型排行','AI比赛'],
   h1:'哪个模型更聪明、更便宜、更快',lede:'把 Artificial Analysis 的智能指数、LMArena 的用户盲测排名和各模型的 API 价格放在一张表里，每天自动更新。可以按能力、价格、成本或速度排序，也能输入自己的用量算出每次任务大概花多少钱。',
   stM:'个模型',stS:'个有智能指数',stA:'LMArena 文本榜发布',upd:'更新',topK:'智能指数前三（Artificial Analysis）',
-  tabAll:'综合排行',tabArena:'LMArena 竞技场',
+  tabAll:'综合排行',tabArena:'LMArena 竞技场',tabTime:'发布时间线',
+  range:{30:'最近 30 天',90:'最近 90 天',365:'最近一年',0:'全部'},scored3L:'只看有智能指数的',q3:'搜索模型或厂商',chgH:'最近的价格变动',tlH:'按日期看新模型',
+  count3:n=>`${n} 个模型`,noChg:d=>`价格变动从 ${d} 起每天记录，到目前还没有模型改过价格。`,down:'降价',up:'涨价',was:'原价',from:'起',
+  mon:(y,m)=>`${y} 年 ${m} 月`,price:'输入 / 输出',
+  noteTime:'日期是 OpenRouter 收录这个模型的日子；有 Artificial Analysis 数据时用它给的发布日期。两者都不一定是厂商官方发布日，可能早一两天或晚几天。价格是每百万 tokens 的美元价（OpenRouter 标价），价格变动从开始记录那天起才有。',
   sort:{ii:'按智能指数',ar:'按 LMArena 文本分',cheap:'按任务成本（便宜在前）',pout:'按输出价格（便宜在前）',value:'按性价比（智能指数÷任务成本）',tps:'按输出速度',ttft:'按首字延迟（快在前）',cost:'按 AA 整套测试成本（便宜在前）',date:'按发布时间（新在前）'},
   provAll:'全部厂商',scoredL:'只看有智能指数的',openL:'只看开放权重',q:'搜索模型或厂商',
   calcL:'示例任务：',inL:'输入',outL:'输出 tokens',
@@ -235,7 +268,11 @@ const T={
  ja:{brand:'AIモデルランキング',tag:'性能・価格・コスト・速度をひと目で',title:'AIモデルランキング｜LLMの性能順位・API価格・タスクコスト・速度（毎日更新）',nav:['テック日報','オープンソース発見','モデルランキング','AIコンテスト'],
   h1:'どのモデルが賢くて、安くて、速いか',lede:'Artificial Analysis の知能指数、LMArena のブラインド投票ランキング、各モデルの API 価格を一つの表にまとめ、毎日自動で更新しています。性能・価格・コスト・速度で並べ替えられ、自分の使用量を入れれば 1 回のタスクのおおよその料金も計算できます。',
   stM:'モデル',stS:'に知能指数あり',stA:'LMArena テキスト公開日',upd:'更新',topK:'知能指数トップ3（Artificial Analysis）',
-  tabAll:'総合ランキング',tabArena:'LMArena アリーナ',
+  tabAll:'総合ランキング',tabArena:'LMArena アリーナ',tabTime:'リリース年表',
+  range:{30:'直近30日',90:'直近90日',365:'直近1年',0:'すべて'},scored3L:'知能指数ありのみ',q3:'モデル・提供元を検索',chgH:'最近の価格変更',tlH:'日付順の新モデル',
+  count3:n=>`${n} モデル`,noChg:d=>`価格の変化は ${d} から毎日記録しています。今のところ価格を変えたモデルはありません。`,down:'値下げ',up:'値上げ',was:'旧価格',from:'から',
+  mon:(y,m)=>`${y}年${m}月`,price:'入力 / 出力',
+  noteTime:'日付は OpenRouter がそのモデルを登録した日です。Artificial Analysis のデータがあるときは、そこにある公開日を使っています。どちらもメーカーの公式発表日とは限らず、1〜数日ずれることがあります。価格は100万トークンあたりの米ドル（OpenRouter の表示価格）で、価格の変化は記録を始めた日以降のものだけです。',
   sort:{ii:'知能指数順',ar:'LMArena テキストスコア順',cheap:'タスクコストが安い順',pout:'出力価格が安い順',value:'コスパ順（知能指数÷タスクコスト）',tps:'出力速度順',ttft:'最初の応答が速い順',cost:'AA テスト一式コストが安い順',date:'公開が新しい順'},
   provAll:'すべての提供元',scoredL:'知能指数ありのみ',openL:'オープンウェイトのみ',q:'モデル・提供元を検索',
   calcL:'例のタスク：',inL:'入力',outL:'出力トークン',
@@ -253,7 +290,11 @@ const T={
  en:{brand:'AI Model Board',tag:'Intelligence, price, cost and speed in one place',title:'AI Model Board — LLM intelligence ranking, API prices, task cost and speed (daily)',nav:['Tech Daily','Open-Source Finder','Model Board','AI Contests'],
   h1:'Which model is smartest, cheapest and fastest',lede:'The Artificial Analysis Intelligence Index, LMArena\'s blind-vote rankings and each model\'s API prices in one table, updated every day. Sort by intelligence, price, cost or speed, and enter your own token counts to see roughly what one task costs.',
   stM:'models',stS:'with an Intelligence Index',stA:'LMArena text board published',upd:'Updated',topK:'Top 3 by Intelligence Index (Artificial Analysis)',
-  tabAll:'Overall',tabArena:'LMArena',
+  tabAll:'Overall',tabArena:'LMArena',tabTime:'Release timeline',
+  range:{30:'Last 30 days',90:'Last 90 days',365:'Last year',0:'All'},scored3L:'Only with an Intelligence Index',q3:'Search model or provider',chgH:'Recent price changes',tlH:'New models by date',
+  count3:n=>`${n} models`,noChg:d=>`Price changes are recorded every day since ${d}; no model has changed its price yet.`,down:'price cut',up:'price rise',was:'was',from:'from',
+  mon:(y,m)=>new Date(Date.UTC(y,m-1,1)).toLocaleDateString('en-US',{year:'numeric',month:'long',timeZone:'UTC'}),price:'input / output',
+  noteTime:'The date is the day OpenRouter listed the model, or the release date Artificial Analysis gives when its data is there. Neither is always the provider\'s official launch day; it can be off by a day or a few. Prices are US dollars per million tokens (OpenRouter list prices), and price changes only go back to the day recording started.',
   sort:{ii:'Intelligence Index',ar:'LMArena text score',cheap:'Task cost (cheapest first)',pout:'Output price (cheapest first)',value:'Value (index ÷ task cost)',tps:'Output speed',ttft:'Time to first token (fastest first)',cost:'AA test-suite cost (cheapest first)',date:'Newest first'},
   provAll:'All providers',scoredL:'Only with an Intelligence Index',openL:'Open weights only',q:'Search model or provider',
   calcL:'Sample task:',inL:'input',outL:'output tokens',
@@ -276,7 +317,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const qp=new URLSearchParams(location.search);
-const st={lang:'zh',tab:qp.get('tab')==='arena'?'arena':'all',sort:SORTS.includes(qp.get('sort'))?qp.get('sort'):'ii',prov:'',scored:qp.get('all')!=='1',open:false,q:'',
+const st={lang:'zh',tab:['arena','time'].includes(qp.get('tab'))?qp.get('tab'):'all',range:[30,90,365,0].includes(+qp.get('range'))&&qp.get('range')!==null?+qp.get('range'):90,prov3:'',scored3:false,q3:'',shown3:PAGE,sort:SORTS.includes(qp.get('sort'))?qp.get('sort'):'ii',prov:'',scored:qp.get('all')!=='1',open:false,q:'',
  tin:+(store.get('apb-mod-in')||10000),tout:+(store.get('apb-mod-out')||2000),shown:PAGE,board:BOARDS.includes(qp.get('board'))?qp.get('board'):'text',q2:'',shown2:PAGE};
 let D=null,FAILED=false,HASAA=false;
 const LOC={zh:'zh-CN',ja:'ja-JP',en:'en-US'};
@@ -291,7 +332,7 @@ function pickLang(){
  return'en';
 }
 function syncUrl(){
- const p=new URLSearchParams();if(st.tab!=='all')p.set('tab',st.tab);if(st.sort!=='ii')p.set('sort',st.sort);if(!st.scored)p.set('all','1');if(st.tab==='arena'&&st.board!=='text')p.set('board',st.board);
+ const p=new URLSearchParams();if(st.tab!=='all')p.set('tab',st.tab);if(st.sort!=='ii')p.set('sort',st.sort);if(!st.scored)p.set('all','1');if(st.tab==='arena'&&st.board!=='text')p.set('board',st.board);if(st.tab==='time'&&st.range!==90)p.set('range',st.range);
  history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang);
 }
 // sort keys: [value, higher-is-better]
@@ -351,6 +392,44 @@ function renderArena(L){
  $('pager2').hidden=r.length<=st.shown2;
  $('noteArena').textContent=t.noteArena;
 }
+const pct=(a,b)=>b>0?Math.round((a-b)/b*100):null;
+function chgBadge(m,t){
+ const h=m.ph;if(!h||h.length<2)return'';
+ const a=h[h.length-1],b=h[h.length-2],up=a[1]>b[1]||a[2]>b[2],dn=a[1]<b[1]||a[2]<b[2];
+ const p=pct(a[2],b[2])??pct(a[1],b[1]);
+ return`<span class="${dn&&!up?'dn':'upb'}">${esc(dn&&!up?t.down:t.up)}${p?` ${p>0?'+':''}${p}%`:''}</span> <span class="s">${esc(a[0])} · ${esc(t.was)} ${usd(b[1])} / ${usd(b[2])}</span>`;
+}
+function renderTime(L){
+ const t=T[L],q=st.q3.trim().toLowerCase(),now=Date.now();
+ $('range').innerHTML=[30,90,365,0].map(k=>`<option value="${k}"${st.range===k?' selected':''}>${esc(t.range[k])}</option>`).join('');
+ const inRange=m=>m.date&&(!st.range||now-Date.parse(m.date)<=st.range*864e5);
+ const base=D.rows.filter(m=>inRange(m)&&(!st.scored3||m.ii!=null));
+ const provs={};for(const m of base)provs[m.org]=(provs[m.org]||0)+1;
+ $('prov3').innerHTML=`<option value="">${esc(t.provAll)}</option>`+Object.keys(provs).sort((a,b)=>provs[b]-provs[a]||a.localeCompare(b)).map(p=>`<option value="${esc(p)}"${st.prov3===p?' selected':''}>${esc(p)} (${provs[p]})</option>`).join('');
+ const ok=m=>(!st.prov3||m.org===st.prov3)&&(!q||`${m.name} ${m.org} ${m.or||''}`.toLowerCase().includes(q));
+ const link=m=>m.or?`https://openrouter.ai/${encodeURI(m.or)}`:m.aa?`https://artificialanalysis.ai/models/${encodeURIComponent(m.aa)}`:'';
+ const nm=m=>{const h=link(m);return h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name)};
+ // price changes, newest first
+ const ch=D.rows.filter(m=>m.ph&&m.ph.length>1&&ok(m)).sort((a,b)=>b.ph[b.ph.length-1][0].localeCompare(a.ph[a.ph.length-1][0]));
+ $('chgH').textContent=t.chgH;$('tlH').textContent=t.tlH;
+ $('chg').innerHTML=ch.length?`<ul class="tl">${ch.slice(0,20).map(m=>{const a=m.ph[m.ph.length-1];return`<li><div class="dt">${esc(a[0])}</div><div><span class="nm">${nm(m)}</span><span class="s">${esc(m.org)}</span></div><div class="pr">${usd(a[1])} / ${usd(a[2])}<span class="s">${chgBadge(m,t)}</span></div></li>`}).join('')}</ul>`
+  :`<p class="note">${esc(t.noChg(D.histSince||'—'))}</p>`;
+ const r=base.filter(ok).sort((a,b)=>b.date.localeCompare(a.date)||(b.ii??-1)-(a.ii??-1));
+ $('count3').textContent=t.count3(r.length);
+ let out='',mon='';
+ for(const m of r.slice(0,st.shown3)){
+  const mk=m.date.slice(0,7);
+  if(mk!==mon){if(mon)out+='</ul>';mon=mk;out+=`<h3 class="mon">${esc(t.mon(+mk.slice(0,4),+mk.slice(5,7)))}</h3><ul class="tl">`}
+  const sub=[esc(m.org)];if(m.ii!=null)sub.push(`${esc(t.col.ii)} ${fmt(m.ii,L,1)}`);if(m.ar!=null)sub.push(`LMArena ${fmt(m.ar,L)}`);
+  if(m.ctx)sub.push(`${esc(t.ctx)} ${fmt(m.ctx>=1e6?m.ctx/1e6:m.ctx/1e3,L,1)}${m.ctx>=1e6?'M':'K'}`);
+  out+=`<li><div class="dt">${esc(m.date.slice(5))}</div><div><span class="nm">${nm(m)}</span>${m.open?`<span class="tg">${esc(t.open)}</span>`:''}<span class="s">${sub.join(' · ')}</span></div>
+   <div class="pr">${m.pin!=null?`${usd(m.pin)} / ${usd(m.pout)}<span class="s">${esc(t.price)} · ${esc(t.unit.pm)}</span>`:NA}${m.ph&&m.ph.length>1?`<span class="s">${chgBadge(m,t)}</span>`:''}</div></li>`;
+ }
+ if(mon)out+='</ul>';
+ $('tl').innerHTML=out||`<p class="empty">${esc(t.none)}</p>`;
+ $('pager3').hidden=r.length<=st.shown3;
+ $('noteTime').textContent=t.noteTime;
+}
 function render(){
  const L=st.lang,t=T[L];
  document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
@@ -358,8 +437,10 @@ function render(){
  NAVID.forEach((id,i)=>{$(id).textContent=t.nav[i];$(id).href=NAVH[i]+'#'+L});
  $('h1').textContent=t.h1;$('lede').textContent=t.lede;
  $('tabAll').textContent=t.tabAll;$('tabArena').textContent=t.tabArena;
- $('tabAll').setAttribute('aria-selected',st.tab==='all');$('tabArena').setAttribute('aria-selected',st.tab==='arena');
- $('pAll').hidden=st.tab!=='all';$('pArena').hidden=st.tab!=='arena';
+ $('tabTime').textContent=t.tabTime;
+ $('tabAll').setAttribute('aria-selected',st.tab==='all');$('tabArena').setAttribute('aria-selected',st.tab==='arena');$('tabTime').setAttribute('aria-selected',st.tab==='time');
+ $('pAll').hidden=st.tab!=='all';$('pArena').hidden=st.tab!=='arena';$('pTime').hidden=st.tab!=='time';
+ $('q3').placeholder=t.q3;$('q3').setAttribute('aria-label',t.q3);$('scored3L').textContent=t.scored3L;$('scored3').checked=st.scored3;$('moreBtn3').textContent=t.more;
  $('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('q2').placeholder=t.q2;$('q2').setAttribute('aria-label',t.q2);
  $('scoredL').textContent=t.scoredL;$('openL').textContent=t.openL;$('scored').checked=st.scored;$('openOnly').checked=st.open;
  $('calcL').textContent=t.calcL;$('inL').textContent=t.inL;$('outL').textContent=t.outL;$('tin').value=st.tin;$('tout').value=st.tout;
@@ -382,10 +463,10 @@ function render(){
   +(upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:'');
  const top=D.rows.filter(m=>m.ii!=null).sort((a,b)=>b.ii-a.ii).slice(0,3);
  $('topBox').innerHTML=`<p class="k2">${esc(t.topK)}</p><ol class="top3">${top.map(m=>`<li><span>${esc(m.name)}<span class="s2" style="display:block;font-size:13px;color:var(--mute)">${esc(m.org)}${m.pout!=null?` · ${usd(m.pin)} / ${usd(m.pout)}`:''}</span></span><b>${fmt(m.ii,L,1)}</b></li>`).join('')}</ol>`;
- if(st.tab==='all')renderAll(L);else renderArena(L);
+ if(st.tab==='all')renderAll(L);else if(st.tab==='time')renderTime(L);else renderArena(L);
 }
 function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
-const reset=()=>{st.shown=PAGE;st.shown2=PAGE;syncUrl();render()};
+const reset=()=>{st.shown=PAGE;st.shown2=PAGE;st.shown3=PAGE;syncUrl();render()};
 document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
 document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b){st.tab=b.dataset.t;reset()}});
 $('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
@@ -399,10 +480,16 @@ for(const [id,k] of [['tin','tin'],['tout','tout']])$(id).addEventListener('chan
 $('boards').addEventListener('click',e=>{const b=e.target.closest('button[data-b]');if(b){st.board=b.dataset.b;reset()}});
 $('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
 $('moreBtn2').addEventListener('click',()=>{st.shown2+=PAGE;render()});
+$('moreBtn3').addEventListener('click',()=>{st.shown3+=PAGE;render()});
+$('range').addEventListener('change',e=>{st.range=+e.target.value;reset()});
+$('prov3').addEventListener('change',e=>{st.prov3=e.target.value;reset()});
+$('scored3').addEventListener('change',e=>{st.scored3=e.target.checked;reset()});
+$('q3').addEventListener('input',e=>{st.q3=e.target.value;st.shown3=PAGE;render()});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
 st.lang=pickLang();render();
 fetch('data/models.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;D.rows=D.rows||[];HASAA=D.rows.some(m=>m.tps!=null||m.cost!=null||m.ttft!=null);if(!HASAA&&AAS.includes(st.sort))st.sort='ii';render()}).catch(()=>{FAILED=true;render()});
 }
 </script>
+<script src="site.js" defer></script>
 </body>
 </html>

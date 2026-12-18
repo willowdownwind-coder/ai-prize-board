@@ -278,5 +278,6 @@ st.lang=pickLang();render();
 fetch('data/tech/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{DAYS=Array.isArray(d)?d:[];return load()});
 }
 </script>
+<script src="site.js" defer></script>
 </body>
 </html>

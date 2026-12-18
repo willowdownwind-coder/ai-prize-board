@@ -8,6 +8,8 @@
                                 contest into zh, ja and en; stored in data/i18n.json
   python3 enrich.py oss         translate open-source project descriptions (data/oss.json) that have
                                 no translation yet into zh, ja and en; stored in data/oss_i18n.json
+  python3 enrich.py papers      translate the titles and one-line summaries of the daily papers
+                                (data/papers/) into zh and ja; stored in data/papers_i18n.json
 
 Both steps cache their results in the repo, so each release is judged once and each contest is
 translated once (again only if its text changes). Without ANTHROPIC_API_KEY both steps do nothing.
@@ -330,9 +332,56 @@ def run_oss():
         oss.save(doc)
 
 
+PAP_BATCH = 30
+PAP_MAX = 300          # papers sent per run at most (newest first)
+PAP_SYSTEM = """You translate the titles and one-line summaries of new AI research papers for a trilingual daily list.
+For each item give a natural Simplified Chinese (zh) and Japanese (ja) title and summary.
+Keep model names, method names, dataset names and other technical terms as they are when there is no settled translation.
+Keep the meaning exactly; do not add claims or results that are not in the English. Title max 80 characters, summary max 120."""
+PAP_SCHEMA = {
+    "type": "object",
+    "properties": {"items": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"id": {"type": "string"},
+                       "zh": {"type": "object", "properties": {"t": {"type": "string"}, "s": {"type": "string"}}, "required": ["t", "s"], "additionalProperties": False},
+                       "ja": {"type": "object", "properties": {"t": {"type": "string"}, "s": {"type": "string"}}, "required": ["t", "s"], "additionalProperties": False}},
+        "required": ["id", "zh", "ja"], "additionalProperties": False}}},
+    "required": ["items"], "additionalProperties": False,
+}
+
+
+def run_papers():
+    import papers
+    tr = papers.load_i18n()
+    todo, seen = [], set()
+    for d in papers.days_on_disk():
+        for x in load(os.path.join(papers.DIR, d + ".json"), {}).get("papers", []):
+            if x["id"] in seen:
+                continue
+            seen.add(x["id"])
+            if tr.get(x["id"], {}).get("h") != papers.text_hash(x):
+                todo.append(x)
+    todo = todo[:PAP_MAX]
+    print(f"papers: {len(seen)} papers, {len(todo)} to translate this run", file=sys.stderr)
+    cl = claude_or_none() if todo else None
+    if cl:
+        for i in range(0, len(todo), PAP_BATCH):
+            batch = todo[i:i + PAP_BATCH]
+            res = cl.ask(PAP_SYSTEM, json.dumps({"items": [{"id": x["id"], "title": x["title"], "summary": x["sum"]} for x in batch]}, ensure_ascii=False), PAP_SCHEMA)
+            got = {x["id"]: x for x in (res or {}).get("items", [])}
+            for x in batch:
+                y = got.get(x["id"])
+                if y and all(y[l]["t"].strip() for l in ("zh", "ja")):
+                    tr[x["id"]] = {"h": papers.text_hash(x), **{l: {k: v.strip() for k, v in y[l].items()} for l in ("zh", "ja")}}
+            print(f"  translated {min(i + PAP_BATCH, len(todo))}/{len(todo)}", file=sys.stderr)
+        cl.report()
+    save(papers.I18N, {k: v for k, v in tr.items() if k in seen})
+    papers.refresh_tr()
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["pr", "translate", "oss"])
+    ap.add_argument("step", choices=["pr", "translate", "oss", "papers"])
     ap.add_argument("--cache", default=os.path.join(HERE, ".cache"))
     ap.add_argument("--today", default=dt.datetime.now(JST).date().isoformat())
     a = ap.parse_args()
@@ -340,6 +389,8 @@ def main():
         run_pr(Fetcher(a.cache), a.today)
     elif a.step == "oss":
         run_oss()
+    elif a.step == "papers":
+        run_papers()
     else:
         run_translate()
 

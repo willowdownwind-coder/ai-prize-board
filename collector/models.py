@@ -213,6 +213,52 @@ def merge(or_rows, aa_rows, boards):
     return rows
 
 
+HIST = os.path.join(HERE, "..", "data", "model_history.json")
+
+
+def hist_key(r):
+    return r.get("or") or ("aa:" + str(r.get("aa") or r.get("name")))
+
+
+def price_of(r):
+    """the OpenRouter list price when there is one, so a new source does not look like a price change"""
+    if "orPin" in r:
+        return r.get("orPin"), r.get("orPout"), "or"
+    return r.get("pin"), r.get("pout"), ("or" if r.get("src") == "or" else "aa")
+
+
+def update_history(rows, today):
+    """Keep every model's price over time (one entry per change) and the day we first saw it.
+    Returns {key: [[date, in, out], ...]} for the models whose price changed at least once."""
+    try:
+        with open(HIST, encoding="utf-8") as f:
+            h = json.load(f)
+    except Exception:
+        h = {}
+    h.setdefault("since", today)
+    m = h.setdefault("m", {})
+    for r in rows:
+        k = hist_key(r)
+        pin, pout, ps = price_of(r)
+        e = m.setdefault(k, {"first": today, "p": []})
+        e["name"], e["org"] = r.get("name"), r.get("org")
+        if pin is None or pout is None:
+            continue
+        last = e["p"][-1] if e["p"] else None
+        if not last or last[3] != ps or abs(last[1] - pin) > 1e-9 or abs(last[2] - pout) > 1e-9:
+            e["p"].append([today, pin, pout, ps])
+    with open(HIST, "w", encoding="utf-8") as f:
+        json.dump(h, f, ensure_ascii=False, separators=(",", ":"))
+    changed = {}
+    for k, e in m.items():
+        p = e["p"]
+        # only changes within the same price source count
+        same = [x for x in p if x[3] == (p[-1][3] if p else None)]
+        if len(same) > 1:
+            changed[k] = [x[:3] for x in same]
+    return h["since"], changed, {k: e["first"] for k, e in m.items() if e["first"] != h["since"]}
+
+
 def main():
     now = dt.datetime.now(JST)
     old = {}
@@ -254,10 +300,19 @@ def main():
         else:
             print(f"Arena {bk} failed: kept previous data", file=sys.stderr)
 
+    rows = merge(or_rows, aa_rows, boards)
+    since, changed, first = update_history(rows, now.date().isoformat())
+    for r in rows:
+        k = hist_key(r)
+        if k in changed:
+            r["ph"] = changed[k]        # price history: [[date, in, out], ...], oldest first
+        if k in first:
+            r["seen"] = first[k]        # first day this board saw the model (after the start of the history)
     data = {
         "updated": now.isoformat(timespec="minutes"),
         "src": src,
-        "rows": merge(or_rows, aa_rows, boards),
+        "histSince": since,
+        "rows": rows,
         "arena": boards,
     }
     with open(OUT, "w", encoding="utf-8") as f:

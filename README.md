@@ -8,6 +8,9 @@ A trilingual daily list of new and rising open-source tools and AI projects, wit
 - `index.html` — the tech daily list: rising new GitHub repositories, trending Hugging Face apps and models, and Show HN launches; past days can be picked from a date menu.
 - `oss.html` — the open-source finder: a catalog of useful GitHub projects that keeps growing, by industry and by use.
 - `models.html` — the model board: AI models by Artificial Analysis Intelligence Index and LMArena score, with API prices, a sample-task cost calculator, and (with an Artificial Analysis key) output speed, first-token time and the cost of running the index.
+- `papers.html` — daily AI papers: the papers picked on Hugging Face Daily Papers, ranked by upvotes, with summaries, paper and code links, and an archive by date.
+- `models.html?tab=time` — the model release timeline: models by the date they were listed, with price changes once they happen.
+- `search.html` — search across every page, and the RSS feeds.
 - `contests.html` — open AI contests sorted by deadline.
 - `posts.html` — ready-to-copy drafts for Xiaohongshu and X, built from the day's data (not linked from the site).
 
@@ -106,3 +109,21 @@ Standard library only, runs daily in the workflow. Sources, each figure kept as 
 
 A source that fails keeps its previous figures (`data/models_raw.json`). LMArena scores are matched to models by a loose name key, so some models show none.
 
+
+## Daily AI papers (`collector/papers.py` -> `data/papers.json`, `data/papers/`)
+
+- Source: the public Hugging Face API `https://huggingface.co/api/daily_papers?date=YYYY-MM-DD` (no key). Every run fetches the last three days again (upvotes change and papers are added late); the first run fetches two weeks. The archive keeps 90 days.
+- Each paper links to its Hugging Face page, arXiv and, when the authors gave them, its code repository and project page. The one-line summary is Hugging Face's own AI summary, or else the abstract's first sentence. Titles and abstracts come from arXiv (metadata CC0).
+- `enrich.py papers` translates titles and summaries into Chinese and Japanese when `ANTHROPIC_API_KEY` is set (cache: `data/papers_i18n.json`); without it the page shows English.
+
+## Model release timeline
+
+`collector/models.py` also keeps `data/model_history.json`: the day each model was first seen and every change of its OpenRouter list price (from 2026-12-18 on). Models whose price changed carry `ph` (`[[date, input, output], ...]`) in `data/models.json`. The timeline's dates are OpenRouter's listing dates, or the release date Artificial Analysis gives when that data is there; neither is always the provider's launch day.
+
+## Search and RSS (`collector/site_index.py`)
+
+Runs last in the daily job and writes:
+- `data/search.json` — a compact index of today's tech list, the open-source catalog, the model board, the contests and the last two weeks of papers, with Chinese and Japanese text where there is a translation. `search.html` loads it when someone starts typing.
+- `feeds/{tech,papers,models}-{zh,ja,en}.xml` — RSS 2.0: one item per day for the tech list, one per paper (last three days), one per new model or price change (last 60 days). The site address in the feeds comes from `SITE_URL` (default: the GitHub Pages address).
+
+`site.js` adds the papers and search links to every page's menu and the RSS links to every page's head.

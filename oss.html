@@ -335,5 +335,6 @@ fetch('data/oss.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.jso
  FIRST=D.projects.reduce((m,p)=>!m||(p.added&&p.added<m)?p.added:m,'');render()}).catch(()=>{FAILED=true;render()});
 }
 </script>
+<script src="site.js" defer></script>
 </body>
 </html>

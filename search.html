@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜索·订阅</title>
+<meta name="description" content="一次搜遍 AI黑科技日榜、开源项目发现、模型排行、每日 AI 论文和 AI 比赛；用 RSS 订阅每天的更新。中文、日本語、English。">
+<meta name="claude:search" content="Site-wide search across AI Tech Daily (AI黑科技日榜): the tech daily list, the open-source finder, the AI model board, daily AI papers and AI contests, plus RSS feeds for the daily updates in Chinese, Japanese and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#d8d8d4,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600;--hiInk:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header.band{padding-block:16px;border-bottom:1px solid var(--line)}
+header .in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.langs{display:flex;gap:4px}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.langs button{font-size:15px;min-height:44px;min-width:52px;padding:0 12px;border:1px solid var(--line);background:transparent}
+.langs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.hero{background:var(--plane)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+.lede{margin:0 0 18px;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats b{display:block;font-size:30px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
+.hl{background:var(--hi);color:var(--hiInk);padding:0 .2em}
+.controls{display:grid;gap:10px;padding-block:18px;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;border-radius:22px}
+#q,#sort{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#q{flex:1 1 220px;max-width:380px}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--ink)}
+.count{font-size:14px;color:var(--mute);margin:16px 0 0}
+ol{list-style:none;margin:0;padding:0}
+li.c{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) minmax(0,14em);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.c{grid-template-columns:minmax(0,1fr)}}
+.d .n{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.d .n.hot{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.d .u{font-size:14px;color:var(--mute)}
+.d .dt{font-size:14px;margin-top:4px}
+.bar{height:6px;background:var(--plane);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.t h2{font-size:19px;line-height:1.3;margin:0 0 2px}
+.t h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.t .org{font-size:14px;color:var(--mute);margin:0 0 6px}
+.t p{margin:3px 0;font-size:15px}
+.t .lbl{color:var(--mute)}
+.t .mt{border:0;background:none;padding:4px 0;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.t .more{font-size:14px;color:var(--mute)}
+.t .more a{color:inherit}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px}
+.p .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.p small{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.4}
+.empty,.load{padding:40px 0;color:var(--mute)}
+.pager{display:flex;justify-content:center;padding:24px 0}
+.pager button{min-height:44px;padding:0 22px;border:1px solid var(--line);background:transparent;font-size:15px}
+.warn{font-size:14px;color:var(--mute);margin:16px 0 0}
+footer{border-top:1px solid var(--line)}
+footer h3{font-size:17px;margin:0 0 10px}
+footer ul{margin:0;padding-left:1.2em}
+footer li{margin:4px 0}
+footer a{color:inherit}
+
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+.nav a[aria-current=page]{border-bottom-color:var(--hi);font-weight:700}
+.hd-r{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9em);gap:6px 20px;padding:18px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.k{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}li.k .m{grid-column:2}}
+.rk{font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.rk.top{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.k h2{font-size:18px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.k h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.k p{margin:3px 0;font-size:15px}
+.k .sub{font-size:14px;color:var(--mute)}
+.k .sub a{color:inherit}
+.m .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.m small{display:block;font-size:14px;color:var(--mute);margin-top:2px;line-height:1.4}
+#day{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#cats button small,#tabs button small{opacity:.7}
+</style>
+<style>
+#q{max-width:640px;font-size:18px;min-height:52px}
+.kd{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px;color:inherit;text-decoration:none;white-space:nowrap}
+.feeds{list-style:none;margin:0;padding:0}
+.feeds li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:14px 0;border-bottom:1px solid var(--plane);align-items:center}
+.feeds b{font-size:17px}
+.feeds .u{display:block;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.feeds button,.feeds a.btn{min-height:44px;padding:0 16px;border:1px solid var(--line);background:transparent;font-size:15px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+h2.sec{font-size:24px;margin:0 0 6px}
+mark{background:var(--hi);color:var(--hiInk);padding:0 .1em}
+</style>
+<!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
+<script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="brand" id="brand">搜索·订阅<small id="tag"></small></div>
+  <div class="hd-r">
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html"></a><a id="navMod" href="models.html"></a><a id="navCon" href="contests.html"></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
+    </div>
+  </div>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <h1 id="h1"></h1>
+  <p class="lede" id="lede"></p>
+  <div class="row"><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="in">
+  <div class="controls"><div class="chips" id="kinds" role="group"></div></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ol id="list"></ol>
+  <div class="pager" id="pager" hidden><button id="moreBtn"></button></div>
+</div></main>
+
+<section class="band" id="rss" style="border-top:1px solid var(--line)"><div class="in">
+  <h2 class="sec" id="rssH"></h2>
+  <p class="lede" id="rssL" style="font-size:15px"></p>
+  <ul class="feeds" id="feeds"></ul>
+</div></section>
+
+<script>
+{
+const T={
+ zh:{brand:'搜索·订阅',tag:'一次搜遍全站，订阅每天的更新',title:'搜索·订阅｜AI黑科技日榜全站搜索与 RSS',nav:['黑科技日榜','开源项目发现','模型排行','AI比赛'],
+  h1:'搜全站',lede:'一次搜遍今天的黑科技日榜、开源项目、模型排行、最近两周的论文和 AI 比赛。可以用中文、日文或英文搜，多个词用空格隔开。',q:'输入名称、用途或关键词',
+  kinds:{all:'全部',tech:'今日日榜',oss:'开源项目',model:'模型',paper:'论文',contest:'AI比赛'},
+  count:(n,q)=>`“${q}”找到 ${n} 条`,hint:'输入关键词开始搜索',none:q=>`没有找到“${q}”，换个说法或用英文试试。`,more:'显示更多',load:'正在读取搜索数据…',fail:'搜索数据读取失败，请稍后刷新。',
+  rssH:'RSS 订阅',rssL:'把下面的地址加到 Feedly、Inoreader 等 RSS 阅读器里，每天的更新会自动送到。',copy:'复制地址',copied:'已复制',open:'打开',
+  feeds:{tech:['黑科技日榜','每天一条，列出当天 GitHub、Hugging Face 和 Show HN 的前几名'],papers:['每日 AI 论文','每篇论文一条，带一句话摘要和代码链接'],models:['模型上新与调价','新收录的模型和 API 价格变动']},upd:'更新'},
+ ja:{brand:'検索・購読',tag:'サイト全体を検索、毎日の更新を購読',title:'検索・購読｜AIテック日報 サイト内検索と RSS',nav:['テック日報','オープンソース発見','モデルランキング','AIコンテスト'],
+  h1:'サイト全体を検索',lede:'今日のテック日報、オープンソース、モデルランキング、直近2週間の論文、AIコンテストをまとめて検索できます。日本語・中国語・英語で検索でき、複数の語はスペースで区切ります。',q:'名前・用途・キーワードを入力',
+  kinds:{all:'すべて',tech:'今日の日報',oss:'オープンソース',model:'モデル',paper:'論文',contest:'AIコンテスト'},
+  count:(n,q)=>`「${q}」の検索結果 ${n}件`,hint:'キーワードを入力すると検索します',none:q=>`「${q}」は見つかりませんでした。別の言い方や英語でお試しください。`,more:'もっと見る',load:'検索データを読み込み中…',fail:'検索データの読み込みに失敗しました。時間をおいて再読み込みしてください。',
+  rssH:'RSS で購読',rssL:'下のアドレスを Feedly や Inoreader などの RSS リーダーに追加すると、毎日の更新が自動で届きます。',copy:'アドレスをコピー',copied:'コピーしました',open:'開く',
+  feeds:{tech:['テック日報','1日1件。その日の GitHub・Hugging Face・Show HN の上位'],papers:['今日のAI論文','論文ごとに1件。1行要約とコードへのリンク付き'],models:['モデルの新着と価格変更','新しく登録されたモデルと API 価格の変更']},upd:'更新'},
+ en:{brand:'Search & RSS',tag:'Search the whole site, subscribe to the daily updates',title:'Search & RSS — AI Tech Daily site search and feeds',nav:['Tech Daily','Open-Source Finder','Model Board','AI Contests'],
+  h1:'Search the site',lede:'Search today\'s tech daily list, the open-source finder, the model board, the last two weeks of papers and the AI contests at once, in English, Chinese or Japanese. Separate several words with spaces.',q:'Name, use or keyword',
+  kinds:{all:'All',tech:'Today\'s list',oss:'Open source',model:'Models',paper:'Papers',contest:'AI contests'},
+  count:(n,q)=>`${n} results for “${q}”`,hint:'Type a keyword to search',none:q=>`Nothing found for “${q}”. Try other words.`,more:'Show more',load:'Loading the search data…',fail:'Could not load the search data. Please refresh later.',
+  rssH:'RSS feeds',rssL:'Add an address below to an RSS reader such as Feedly or Inoreader to get the daily updates automatically.',copy:'Copy address',copied:'Copied',open:'Open',
+  feeds:{tech:['AI Tech Daily','One item a day with the top GitHub, Hugging Face and Show HN entries'],papers:['Daily AI Papers','One item per paper, with a one-line summary and code link'],models:['New models and price changes','Newly listed models and API price changes']},upd:'Updated'}
+};
+const KINDS=['all','tech','oss','model','paper','contest'],PAGE=40;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const qp=new URLSearchParams(location.search);
+const st={lang:'zh',q:qp.get('q')||'',kind:KINDS.includes(qp.get('k'))?qp.get('k'):'all',shown:PAGE};
+let IDX=null,FAILED=false,loading=null;
+function pickLang(){
+ const h=location.hash.slice(1);if(T[h])return h;
+ const s=store.get('apb-lang');if(T[s])return s;
+ for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
+ return'en';
+}
+function ensure(){
+ if(IDX||loading)return loading;
+ loading=fetch('data/search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{IDX=(d.items||[]).map(e=>Object.assign(e,{_h:[e.n,e.s,e.d,e.z,e.j].join(' ').toLowerCase(),_n:(e.n||'').toLowerCase()}));render()}).catch(()=>{FAILED=true;render()});
+ return loading;
+}
+const terms=()=>st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+function results(skipKind){
+ const ts=terms();if(!ts.length||!IDX)return[];
+ const out=[];
+ for(const e of IDX){
+  if(!skipKind&&st.kind!=='all'&&e.k!==st.kind)continue;
+  if(!ts.every(t=>e._h.includes(t)))continue;
+  let s=0;for(const t of ts){if(e._n===t)s+=20;else if(e._n.startsWith(t))s+=8;else if(e._n.includes(t))s+=5;else s+=1}
+  out.push([s,e]);
+ }
+ return out.sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+}
+function hl(s){
+ const ts=terms().filter(t=>t.length>0);if(!ts.length)return esc(s);
+ const re=new RegExp('('+ts.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+ return String(s??'').split(re).map((part,i)=>i%2?`<mark>${esc(part)}</mark>`:esc(part)).join('');
+}
+const PAGEOF={tech:'./',oss:'oss.html',model:'models.html',paper:'papers.html',contest:'contests.html'};
+function row(e,L){
+ const t=T[L],desc=(L==='zh'&&e.z)||(L==='ja'&&e.j)||e.d||'';
+ const page=(e.k==='tech'?'./'+(e.p||''):e.p||PAGEOF[e.k])+'#'+L;
+ const nm=e.u?`<a href="${esc(safeUrl(e.u))}" target="_blank" rel="noopener">${hl(e.n)}</a>`:`<a href="${esc(page)}">${hl(e.n)}</a>`;
+ return`<li class="k" style="grid-template-columns:minmax(0,1fr)"><div><p class="sub" style="margin:0 0 4px"><a class="kd" href="${esc(page)}">${esc(t.kinds[e.k]||e.k)}</a>${e.s?' '+esc(e.s):''}</p>
+  <h2>${nm}</h2>${desc?`<p>${hl(desc)}</p>`:''}</div></li>`;
+}
+function render(){
+ const L=st.lang,t=T[L];
+ document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
+ $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
+ [['navTech','./'],['navOss','oss.html'],['navMod','models.html'],['navCon','contests.html']].forEach(([id,h],i)=>{$(id).textContent=t.nav[i];$(id).href=h+'#'+L});
+ $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);if($('q').value!==st.q)$('q').value=st.q;
+ $('moreBtn').textContent=t.more;$('rssH').textContent=t.rssH;$('rssL').textContent=t.rssL;
+ for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
+ const base=new URL('feeds/',location.href).href;
+ $('feeds').innerHTML=['tech','papers','models'].map(k=>{const u=`${base}${k}-${L}.xml`;return`<li><div><b>${esc(t.feeds[k][0])}</b><span class="u">${esc(t.feeds[k][1])}</span><span class="u">${esc(u)}</span></div>
+  <div class="chips"><button data-copy="${esc(u)}">${esc(t.copy)}</button><a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(t.open)}</a></div></li>`}).join('');
+ const ts=terms(),all=results(true),cnt={};for(const e of all)cnt[e.k]=(cnt[e.k]||0)+1;
+ $('kinds').innerHTML=KINDS.map(k=>`<button data-k="${k}" aria-pressed="${st.kind===k}">${esc(t.kinds[k])}${ts.length&&IDX?` <small>${k==='all'?all.length:cnt[k]||0}</small>`:''}</button>`).join('');
+ if(!ts.length){$('count').textContent=t.hint;$('list').innerHTML='';$('pager').hidden=true;return}
+ if(FAILED){$('count').textContent=t.fail;$('list').innerHTML='';return}
+ if(!IDX){$('count').textContent=t.load;ensure();return}
+ const r=results();
+ $('count').textContent=r.length?t.count(r.length,st.q.trim()):t.none(st.q.trim());
+ $('list').innerHTML=r.slice(0,st.shown).map(e=>row(e,L)).join('');
+ $('pager').hidden=r.length<=st.shown;
+}
+function syncUrl(){const p=new URLSearchParams();if(st.q.trim())p.set('q',st.q.trim());if(st.kind!=='all')p.set('k',st.kind);history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang)}
+function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
+let timer=0;
+document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+$('q').addEventListener('input',e=>{st.q=e.target.value;st.shown=PAGE;clearTimeout(timer);timer=setTimeout(()=>{syncUrl();render()},150)});
+$('q').addEventListener('focus',ensure,{once:true});
+$('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.kind=b.dataset.k;st.shown=PAGE;syncUrl();render()}});
+$('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+$('feeds').addEventListener('click',e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const done=()=>{b.textContent=T[st.lang].copied;setTimeout(()=>{b.textContent=T[st.lang].copy},1500)};
+ if(navigator.clipboard)navigator.clipboard.writeText(b.dataset.copy).then(done,()=>{});else{const ta=document.createElement('textarea');ta.value=b.dataset.copy;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done()}});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
+st.lang=pickLang();render();if(st.q)ensure();
+}
+</script>
+<script src="site.js" defer></script>
+</body>
+</html>
