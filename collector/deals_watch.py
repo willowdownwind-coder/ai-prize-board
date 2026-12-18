@@ -14,7 +14,9 @@ here changes it. This script only watches those pages and tells the owner when o
 
 New pages, and pages whose keywords were edited, are saved silently as a new baseline.
 Standard library only. Env: GITHUB_TOKEN, GITHUB_REPOSITORY, GITHUB_REPOSITORY_OWNER (set by Actions).
-Run with --dry-run to print the report instead of opening an issue.
+Run with --dry-run to print the report instead of opening an issue (nothing saved), or with
+--baseline to print it and save the new baseline without opening an issue (used when the
+entries themselves were just edited and pushed).
 """
 import datetime as dt, difflib, hashlib, html, json, os, re, sys, urllib.request
 
@@ -65,6 +67,14 @@ def text_of(page):
     return out
 
 
+VOLATILE = re.compile(r"\b(?=[0-9a-fA-F-]*\d)(?=[0-9a-fA-F-]*[a-fA-F])[0-9a-fA-F-]{16,}\b")
+
+
+def norm(line):
+    """Hide ids that change on every request (trace ids, hashes), so they don't count as a change."""
+    return VOLATILE.sub("…", line)
+
+
 def pick(lines, kws):
     """Lines that mention a keyword, with one line of context either side."""
     low = [k.lower() for k in kws if k]
@@ -73,7 +83,7 @@ def pick(lines, kws):
         l = ln.lower()
         if any(k in l for k in low):
             keep.update((i - 1, i, i + 1))
-    return [lines[i] for i in sorted(keep) if 0 <= i < len(lines)][:MAX_LINES]
+    return [norm(lines[i]) for i in sorted(keep) if 0 <= i < len(lines)][:MAX_LINES]
 
 
 def sig(kws):
@@ -159,6 +169,7 @@ def notify(text, today):
 
 def main():
     dry = "--dry-run" in sys.argv
+    quiet = "--baseline" in sys.argv
     deals = (load(DEALS, {}) or {}).get("deals") or []
     state = load(STATE, {}) or {}
     pages = state.get("pages") or {}
@@ -175,8 +186,8 @@ def main():
             lines, why = [], f"读取失败：{type(ex).__name__}"
         if lines:
             cur.update(status="ok", lines=lines, ok=today, fails=0)
-            if prev.get("status") == "ok" and prev.get("sig") == s and prev.get("lines") != lines:
-                old, new = prev["lines"], lines
+            if prev.get("status") == "ok" and prev.get("sig") == s and [norm(l) for l in prev.get("lines") or []] != lines:
+                old, new = [norm(l) for l in prev["lines"]], lines
                 removed = [l for l in old if l not in new]
                 added = [l for l in new if l not in old]
                 if removed or added:
@@ -194,7 +205,7 @@ def main():
         print(f"{cur['status']:6} {len(lines):3} lines  {u}" + (f"  ({why})" if why else ""), file=sys.stderr)
     if changed or broken:
         text = report(changed, broken, unreadable, today)
-        if dry or not os.environ.get("GITHUB_TOKEN"):
+        if dry or quiet or not os.environ.get("GITHUB_TOKEN"):
             print(text)
         else:
             try:

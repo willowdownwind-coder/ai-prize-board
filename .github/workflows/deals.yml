@@ -31,7 +31,9 @@ jobs:
       - name: Check official pages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 collector/deals_watch.py
+        # a push means the entries were just edited and checked by hand: save a new baseline quietly
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then python3 collector/deals_watch.py --baseline; else python3 collector/deals_watch.py; fi
       - name: Save this week's baseline
         run: |
           git config user.name "contest-bot"
