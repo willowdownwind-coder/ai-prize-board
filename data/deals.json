@@ -46,7 +46,9 @@
     ":free",
     "free model variant",
     "Credits purchased",
-    "Requests per day"
+    "Requests per day",
+    "| Less than 10",
+    "| At least 10"
    ],
    "t": {
     "zh": {
