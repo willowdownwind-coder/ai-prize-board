@@ -161,7 +161,7 @@
    "fails": 0
   },
   "https://openrouter.ai/docs/api/reference/limits.md": {
-   "sig": "1e26f7a55e9f",
+   "sig": "db93cd96ddc9",
    "checked": "2026-12-18",
    "status": "ok",
    "lines": [
@@ -169,6 +169,8 @@
     "1. **Free usage limits**: If you're using a free model variant (with an ID ending in `:free`), the following limits apply:",
     "| Credits purchased (all time) | Requests per minute | Requests per day |",
     "| - | - | - |",
+    "| Less than 10 | 20 | 50 |",
+    "| At least 10 | 20 | 1000 |",
     "The `free_model_daily_requests` field in the `GET /api/v1/key` response above reports the daily counter and ceiling that gate your free-model requests when these limits apply to your account. Accounts and endpoints exempt from free-model limits, and BYOK requests, are not gated by it, so `remaining` reflects the tier policy rather than an enforced ceiling for them. The per-minute limit is not repo",
     "2. **Key-management limits**: Creating, updating, and deleting API keys with a [management key](https://openrouter.ai/docs/guides/overview/auth/management-api-keys) count toward a daily limit for your account or organization. The limit is 10,000 requests per day by default, and it resets at 00:00 UTC.",
     "* `POST /api/v1/keys`, `PATCH /api/v1/keys/{hash}` (including disabling a key), and `DELETE /api/v1/keys/{hash}` all count toward the same limit. A request counts even if it then fails, for example with a 404 for an unknown key.",
@@ -511,7 +513,7 @@
    "checked": "2026-12-18",
    "status": "error",
    "why": "读取失败：HTTPError",
-   "fails": 1,
+   "fails": 2,
    "ok": null
   },
   "https://inference-docs.cerebras.ai/support/rate-limits": {
@@ -613,7 +615,10 @@
   "https://docs.volcengine.com/docs/ark/free-tokens-only-mode": {
    "sig": "284d7e8d2602",
    "checked": "2026-12-18",
-   "status": "ok",
+   "status": "error",
+   "why": "读取失败：TimeoutError",
+   "fails": 1,
+   "ok": "2026-12-18",
    "lines": [
     "安心体验模式细则说明 - 火山方舟 - 火山引擎",
     "文档中心",
@@ -672,9 +677,7 @@
     "Q：为什么我之前可以看到安心体验模式，但现在看不到对应入口了？ ​",
     "A：安心体验模式是针对未开通过模型服务的新用户更方便体验免费额度设计的，在开通任一模型服务、且开通模型服务时未选择开启安心体验模式后，将不满足账户开启安心体验模式的条件 ​",
     "​"
-   ],
-   "ok": "2026-12-18",
-   "fails": 0
+   ]
   },
   "https://docs.cloud.google.com/free": {
    "sig": "95e6d808b0ab",
@@ -885,7 +888,7 @@
    "status": "ok",
    "lines": [
     "Azure for Students | Microsoft Azure",
-    "This is the Trace Id: 3fe3fb3633847ba02ac031f2d4b62ccb",
+    "This is the Trace Id: ea0bb8850b05faa30a32f8144de39a45",
     "Sign in",
     "Build in the cloud&nbsp;with Azure for Students for&nbsp;free \">",
     "Build in the cloud with Azure for Students for free",
@@ -925,7 +928,7 @@
    "checked": "2026-12-18",
    "status": "error",
    "why": "读取失败：HTTPError",
-   "fails": 1,
+   "fails": 2,
    "ok": null
   },
   "https://cloud.google.com/startup/ai": {
