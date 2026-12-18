@@ -6,13 +6,13 @@
 <description>AI papers picked on Hugging Face Daily Papers, with one-line summaries and code links</description>
 <language>en</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/papers-en.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 06:33:41 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:34:41 +0000</lastBuildDate>
 <item>
 <title>COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</title>
 <link>https://huggingface.co/papers/2612.27404</link>
 <guid isPermaLink="false">paper-2612.27404</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with s…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27404&quot;&gt;arXiv 2612.27404&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27404&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/worv-ai/COOK-E&quot;&gt;Code&lt;/a&gt; · ▲ 36&lt;/p&gt;</description>
+<description>&lt;p&gt;Are current embodied policies ready to collaborate with real humans?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27404&quot;&gt;arXiv 2612.27404&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27404&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/worv-ai/COOK-E&quot;&gt;Code&lt;/a&gt; · ▲ 36&lt;/p&gt;</description>
 </item>
 <item>
 <title>PEAR-Go: Learning to Use Robots Efficiently</title>
@@ -68,7 +68,7 @@
 <link>https://huggingface.co/papers/2612.27713</link>
 <guid isPermaLink="false">paper-2612.27713</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine&amp;#x27;s weights are older (weight lag) and its num…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27713&quot;&gt;arXiv 2612.27713&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27713&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 6&lt;/p&gt;</description>
+<description>&lt;p&gt;Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, bec…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27713&quot;&gt;arXiv 2612.27713&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27713&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 6&lt;/p&gt;</description>
 </item>
 <item>
 <title>DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</title>
@@ -432,7 +432,7 @@
 <link>https://huggingface.co/papers/2612.09835</link>
 <guid isPermaLink="false">paper-2612.09835</guid>
 <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.09835&quot;&gt;arXiv 2612.09835&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.09835&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/k-Jayus/CLB&quot;&gt;Code&lt;/a&gt; · ▲ 2&lt;/p&gt;</description>
+<description>&lt;p&gt;Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer pr…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.09835&quot;&gt;arXiv 2612.09835&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.09835&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/k-Jayus/CLB&quot;&gt;Code&lt;/a&gt; · ▲ 2&lt;/p&gt;</description>
 </item>
 <item>
 <title>Cardea: Learning How Much Robot Policies Should Rely on Imagination</title>
@@ -460,7 +460,7 @@
 <link>https://huggingface.co/papers/2612.26110</link>
 <guid isPermaLink="false">paper-2612.26110</guid>
 <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence in existing methods.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.26110&quot;&gt;arXiv 2612.26110&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.26110&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/yandanshu/AA-LIO&quot;&gt;Code&lt;/a&gt; · ▲ 1&lt;/p&gt;</description>
+<description>&lt;p&gt;In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.26110&quot;&gt;arXiv 2612.26110&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.26110&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/yandanshu/AA-LIO&quot;&gt;Code&lt;/a&gt; · ▲ 1&lt;/p&gt;</description>
 </item>
 <item>
 <title>OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry</title>
@@ -558,7 +558,7 @@
 <link>https://huggingface.co/papers/2612.24835</link>
 <guid isPermaLink="false">paper-2612.24835</guid>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.24835&quot;&gt;arXiv 2612.24835&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.24835&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
+<description>&lt;p&gt;Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same ti…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.24835&quot;&gt;arXiv 2612.24835&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.24835&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
 </item>
 <item>
 <title>Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling</title>

@@ -48,6 +48,10 @@ def fetch_day(day):
     return out
 
 
+def first_sentence(text):
+    return clip(re.split(r"(?<=[.?!])\s+(?=[A-Z])", text or "", maxsplit=1)[0], 240)
+
+
 def norm(it, day):
     if not isinstance(it, dict):
         return None
@@ -72,7 +76,7 @@ def norm(it, day):
         "id": pid,
         "day": day,
         "title": title,
-        "sum": ai_sum or clip(re.split(r"(?<=\.)\s", abstract or "", 1)[0], 300),
+        "sum": ai_sum or first_sentence(abstract),
         "aisum": bool(ai_sum),
         "abs": abstract,
         "au": authors[:4],
