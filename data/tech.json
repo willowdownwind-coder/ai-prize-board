@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:07+09:00",
+ "updated": "2026-12-18T10:09+09:00",
  "date": "2026-12-18",
  "github": [
   {
@@ -9,9 +9,9 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "en",
-   "stars": 25958,
-   "gain": 8218,
-   "per_day": 8653,
+   "stars": 25963,
+   "gain": 8223,
+   "per_day": 8654,
    "created": "2026-12-15",
    "tags": [
     "Python",
@@ -35,8 +35,8 @@
    "url": "https://github.com/saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "lang": "en",
-   "stars": 4828,
-   "gain": 2167,
+   "stars": 4829,
+   "gain": 2168,
    "per_day": 1207,
    "created": "2026-12-14",
    "tags": [
@@ -87,8 +87,8 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "lang": "en",
-   "stars": 10136,
-   "gain": 1288,
+   "stars": 10141,
+   "gain": 1293,
    "per_day": 634,
    "created": "2026-12-02",
    "tags": [
@@ -111,8 +111,8 @@
    "url": "https://github.com/lymvista/DeskDive",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "lang": "en",
-   "stars": 2285,
-   "gain": 1263,
+   "stars": 2287,
+   "gain": 1265,
    "per_day": 762,
    "created": "2026-12-15",
    "tags": [
@@ -159,8 +159,8 @@
    "url": "https://github.com/rokartur/rscode",
    "desc": "Visual Studio Code, rebuilt in Rust",
    "lang": "en",
-   "stars": 12712,
-   "gain": 984,
+   "stars": 12715,
+   "gain": 987,
    "per_day": 553,
    "created": "2026-11-25",
    "tags": [
@@ -275,9 +275,9 @@
    "url": "https://github.com/SirilLM/siri-llm",
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "lang": "en",
-   "stars": 1545,
+   "stars": 1548,
    "gain": null,
-   "per_day": 772,
+   "per_day": 774,
    "created": "2026-12-16",
    "tags": [
     "JavaScript"
@@ -321,8 +321,8 @@
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "lang": "en",
-   "stars": 10487,
-   "gain": 392,
+   "stars": 10488,
+   "gain": 393,
    "per_day": 477,
    "created": "2026-11-26",
    "tags": [
@@ -465,8 +465,8 @@
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "lang": "en",
-   "stars": 7438,
-   "gain": 287,
+   "stars": 7439,
+   "gain": 288,
    "per_day": 930,
    "created": "2026-12-10",
    "tags": [
@@ -511,7 +511,7 @@
    "url": "https://github.com/yushu-ing/MacOverseas",
    "desc": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）",
    "lang": "en",
-   "stars": 536,
+   "stars": 537,
    "gain": null,
    "per_day": 268,
    "created": "2026-12-16",
@@ -535,7 +535,7 @@
    "url": "https://github.com/nexu-io/opentv",
    "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 l…",
    "lang": "en",
-   "stars": 1039,
+   "stars": 1040,
    "gain": null,
    "per_day": 260,
    "created": "2026-12-14",
@@ -585,8 +585,8 @@
    "url": "https://github.com/nvdriver/nvdriver",
    "desc": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
    "lang": "en",
-   "stars": 9345,
-   "gain": 223,
+   "stars": 9346,
+   "gain": 224,
    "per_day": 445,
    "created": "2026-11-27",
    "tags": [
@@ -674,31 +674,6 @@
     "video",
     "vision",
     "code"
-   ]
-  },
-  {
-   "id": "gh:Borix-FX-Download/.github",
-   "src": "github",
-   "name": "Borix-FX-Download/.github",
-   "url": "https://github.com/Borix-FX-Download/.github",
-   "desc": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
-   "lang": "en",
-   "stars": 196,
-   "gain": null,
-   "per_day": 196,
-   "created": "2026-12-17",
-   "tags": [
-    "boris-fx-plugin-sapphire",
-    "boris-fx-sapphire-safe",
-    "borisfx-plugin-free",
-    "borisfx-sapphire-download"
-   ],
-   "homepage": null,
-   "ai": false,
-   "cats": [
-    "code",
-    "video",
-    "audio"
    ]
   },
   {
@@ -1009,6 +984,32 @@
    ]
   },
   {
+   "id": "gh:ZSeven-W/craft-flow",
+   "src": "github",
+   "name": "ZSeven-W/craft-flow",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "desc": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria…",
+   "lang": "en",
+   "stars": 362,
+   "gain": 130,
+   "per_day": 90,
+   "created": "2026-12-14",
+   "tags": [
+    "JavaScript",
+    "ai-native",
+    "ai-video",
+    "antigravity",
+    "creative-studio"
+   ],
+   "homepage": "https://finiyang.com",
+   "ai": true,
+   "cats": [
+    "vision",
+    "video",
+    "agent"
+   ]
+  },
+  {
    "id": "gh:erkamyaman/sleepytoken",
    "src": "github",
    "name": "erkamyaman/sleepytoken",
@@ -1060,40 +1061,14 @@
    ]
   },
   {
-   "id": "gh:ZSeven-W/craft-flow",
-   "src": "github",
-   "name": "ZSeven-W/craft-flow",
-   "url": "https://github.com/ZSeven-W/craft-flow",
-   "desc": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria…",
-   "lang": "en",
-   "stars": 361,
-   "gain": 129,
-   "per_day": 90,
-   "created": "2026-12-14",
-   "tags": [
-    "JavaScript",
-    "ai-native",
-    "ai-video",
-    "antigravity",
-    "creative-studio"
-   ],
-   "homepage": "https://finiyang.com",
-   "ai": true,
-   "cats": [
-    "vision",
-    "video",
-    "agent"
-   ]
-  },
-  {
    "id": "gh:mxhm11cr/WSM",
    "src": "github",
    "name": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
    "desc": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm1…",
    "lang": "en",
-   "stars": 7714,
-   "gain": 122,
+   "stars": 7716,
+   "gain": 124,
    "per_day": 482,
    "created": "2026-12-02",
    "tags": [
@@ -1112,8 +1087,8 @@
    "url": "https://github.com/Rover1218/PixelPerch",
    "desc": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
    "lang": "en",
-   "stars": 1485,
-   "gain": 122,
+   "stars": 1486,
+   "gain": 123,
    "per_day": 135,
    "created": "2026-12-07",
    "tags": [
@@ -1323,7 +1298,7 @@
    "url": "https://github.com/xuliang2024/lowb",
    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price…",
    "lang": "en",
-   "stars": 203,
+   "stars": 204,
    "gain": null,
    "per_day": 102,
    "created": "2026-12-16",
@@ -1430,6 +1405,31 @@
     "chat",
     "agent"
    ]
+  },
+  {
+   "id": "gh:Nwflower/Reims-Go",
+   "src": "github",
+   "name": "Nwflower/Reims-Go",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "lang": "en",
+   "stars": 4637,
+   "gain": 95,
+   "per_day": 232,
+   "created": "2026-11-28",
+   "tags": [
+    "Go",
+    "golang",
+    "gpu-acceleration",
+    "macos",
+    "qemu"
+   ],
+   "homepage": "reims.dev",
+   "ai": false,
+   "cats": [
+    "productivity",
+    "infra"
+   ]
   }
  ],
  "hf_models": [
@@ -1482,7 +1482,7 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
    "desc": "",
    "lang": "en",
-   "likes": 1089,
+   "likes": 1090,
    "downloads": 9008,
    "trend": 803,
    "task": "text-to-audio",
@@ -1504,9 +1504,9 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "desc": "",
    "lang": "en",
-   "likes": 798,
+   "likes": 801,
    "downloads": 0,
-   "trend": 746,
+   "trend": 749,
    "task": null,
    "created": "2026-12-16",
    "tags": [
@@ -1652,7 +1652,7 @@
    "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
    "desc": "",
    "lang": "en",
-   "likes": 631,
+   "likes": 632,
    "downloads": 3645,
    "trend": 348,
    "task": "robotics",
@@ -1782,7 +1782,7 @@
    "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
    "desc": "",
    "lang": "en",
-   "likes": 661,
+   "likes": 662,
    "downloads": 7510,
    "trend": 280,
    "task": "text-generation",
@@ -1803,9 +1803,9 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "desc": "",
    "lang": "en",
-   "likes": 319,
+   "likes": 320,
    "downloads": 0,
-   "trend": 279,
+   "trend": 280,
    "task": null,
    "created": "2026-12-16",
    "tags": [
@@ -1845,7 +1845,7 @@
    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
    "desc": "",
    "lang": "en",
-   "likes": 1699,
+   "likes": 1700,
    "downloads": 18506,
    "trend": 255,
    "task": "text-generation",
@@ -1976,7 +1976,7 @@
    "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
    "desc": "",
    "lang": "en",
-   "likes": 284,
+   "likes": 285,
    "downloads": 1089,
    "trend": 199,
    "task": "image-text-to-text",
@@ -2694,7 +2694,7 @@
    "emoji": "🎬",
    "desc": "LTX 2.3 I2V · shared lora library · CivitAI · audio",
    "lang": "en",
-   "likes": 83,
+   "likes": 84,
    "trend": 26,
    "created": "2026-10-01",
    "tags": [
@@ -2822,7 +2822,7 @@
    "lang": "en",
    "url": "https://github.com/FedNazar/KittenRed",
    "discuss": "https://news.ycombinator.com/item?id=50944081",
-   "points": 35,
+   "points": 36,
    "comments": 7,
    "created": "2026-12-17",
    "tags": [],
