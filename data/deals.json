@@ -1,0 +1,1108 @@
+{
+ "updated": "2026-12-18",
+ "deals": [
+  {
+   "id": "gemini-free",
+   "p": "Google Gemini API",
+   "k": "free",
+   "card": "no",
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "checked": "2026-12-18",
+   "kw": [
+    "Free Tier",
+    "Free of charge",
+    "Free input & output tokens",
+    "Used to improve our products"
+   ],
+   "t": {
+    "zh": {
+     "o": "Gemini API 免费层",
+     "who": "有项目的开发者都能用（Google AI Studio 里申请 API key）",
+     "what": "部分模型（如 Gemini 3.5 Flash、3.1 Flash-Lite、2.5 Pro、2.5 Flash、Gemma 4）的输入和输出免费，可以用 Google AI Studio。",
+     "note": "免费层的内容会被用来改进 Google 的产品。每个模型的限速在 AI Studio 里看。"
+    },
+    "ja": {
+     "o": "Gemini API 無料枠",
+     "who": "プロジェクトを持つ開発者なら誰でも（Google AI Studio で API キーを取得）",
+     "what": "一部モデル（Gemini 3.5 Flash、3.1 Flash-Lite、2.5 Pro、2.5 Flash、Gemma 4 など）の入出力が無料。Google AI Studio も使える。",
+     "note": "無料枠の内容は Google の製品改善に使われる。モデルごとのレート制限は AI Studio で確認。"
+    },
+    "en": {
+     "o": "Gemini API free tier",
+     "who": "Any developer with a project (API key from Google AI Studio)",
+     "what": "Free input and output tokens on some models (e.g. Gemini 3.5 Flash, 3.1 Flash-Lite, 2.5 Pro, 2.5 Flash, Gemma 4), plus Google AI Studio.",
+     "note": "Free-tier content is used to improve Google's products. Per-model rate limits are shown in AI Studio."
+    }
+   }
+  },
+  {
+   "id": "openrouter-free",
+   "p": "OpenRouter",
+   "k": "free",
+   "card": "no",
+   "url": "https://openrouter.ai/docs/api/reference/limits",
+   "checked": "2026-12-18",
+   "kw": [
+    ":free",
+    "free model variant",
+    "Credits purchased",
+    "Requests per day"
+   ],
+   "t": {
+    "zh": {
+     "o": "免费模型（ID 以 :free 结尾）",
+     "who": "所有 OpenRouter 用户",
+     "what": "累计买过不到 10 credits：每分钟 20 次、每天 50 次；累计买过 10 credits 以上：每分钟 20 次、每天 1000 次。",
+     "note": "只限名字带 :free 的模型版本。每日上限取决于历史累计购买额。"
+    },
+    "ja": {
+     "o": "無料モデル（ID が :free で終わるもの）",
+     "who": "OpenRouter の全ユーザー",
+     "what": "累計購入が 10 クレジット未満：毎分 20 回・1日 50 回。10 クレジット以上：毎分 20 回・1日 1000 回。",
+     "note": ":free が付くモデルのみ。1日の上限はこれまでの累計購入額で決まる。"
+    },
+    "en": {
+     "o": "Free model variants (IDs ending in :free)",
+     "who": "Any OpenRouter user",
+     "what": "Under 10 credits bought (all time): 20 requests/minute, 50/day. 10 credits or more: 20 requests/minute, 1,000/day.",
+     "note": "Only for :free variants. The daily cap depends on credits bought all time."
+    }
+   },
+   "watch": "https://openrouter.ai/docs/api/reference/limits.md"
+  },
+  {
+   "id": "cf-workers-ai",
+   "p": "Cloudflare Workers AI",
+   "k": "free",
+   "card": "no",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "checked": "2026-12-18",
+   "kw": [
+    "free allocation",
+    "10,000 Neurons per day",
+    "00:00 UTC",
+    "Workers Free"
+   ],
+   "t": {
+    "zh": {
+     "o": "每天 10,000 Neurons 免费",
+     "who": "任何人（Workers 免费版和付费版都有）",
+     "what": "每天 10,000 Neurons 免费，UTC 0 点重置。付费版超出部分 0.011 美元 / 1,000 Neurons。",
+     "note": "免费版用完当天额度后请求会报错，要更多得换 Workers 付费版。"
+    },
+    "ja": {
+     "o": "1日 10,000 Neurons 無料",
+     "who": "誰でも（Workers の無料プランと有料プラン）",
+     "what": "1日 10,000 Neurons まで無料、UTC 0時にリセット。有料プランの超過分は 1,000 Neurons あたり 0.011 ドル。",
+     "note": "無料プランは上限を超えるとエラー。もっと使うには Workers 有料プランへ。"
+    },
+    "en": {
+     "o": "10,000 free Neurons a day",
+     "who": "Anyone (Workers Free and Workers Paid plans)",
+     "what": "10,000 Neurons a day at no charge, reset at 00:00 UTC. Above that on Workers Paid: $0.011 per 1,000 Neurons.",
+     "note": "On the Free plan, requests past the limit fail; more needs Workers Paid."
+    }
+   }
+  },
+  {
+   "id": "nvidia-nim",
+   "p": "NVIDIA NIM API (build.nvidia.com)",
+   "k": "free",
+   "card": "unknown",
+   "url": "https://docs.api.nvidia.com/nim/docs/product",
+   "checked": "2026-12-18",
+   "kw": [
+    "NVIDIA Developer Program",
+    "free access to NIM API endpoints",
+    "prototyping"
+   ],
+   "t": {
+    "zh": {
+     "o": "开发者计划会员免费用 NIM API",
+     "who": "免费的 NVIDIA Developer Program 会员",
+     "what": "可以免费调用 NVIDIA API 目录里的 NIM 接口做原型。官方页面没写额度或限速数字。",
+     "note": "只限原型、研究、开发和测试用途。"
+    },
+    "ja": {
+     "o": "開発者プログラム会員は NIM API が無料",
+     "who": "無料の NVIDIA Developer Program 会員",
+     "what": "NVIDIA API カタログの NIM エンドポイントを試作用に無料で使える。公式ページに量やレート制限の数字はない。",
+     "note": "試作・研究・開発・テスト用途に限る。"
+    },
+    "en": {
+     "o": "Free NIM API access for Developer Program members",
+     "who": "Members of the free NVIDIA Developer Program",
+     "what": "Free access to NIM API endpoints in the NVIDIA API catalog for prototyping. The page gives no amount or rate limits.",
+     "note": "For prototyping, research, development and testing only."
+    }
+   }
+  },
+  {
+   "id": "sambanova-free",
+   "p": "SambaNova Cloud",
+   "k": "free",
+   "card": "no",
+   "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+   "checked": "2026-12-18",
+   "kw": [
+    "Free Tier",
+    "no payment method linked",
+    "Tokens per day"
+   ],
+   "t": {
+    "zh": {
+     "o": "免费层（不绑支付方式）",
+     "who": "没有绑定支付方式的账号",
+     "what": "例如 gpt-oss-120b、gemma-4-31B-it：每分钟 20 次、每天 20 次、每天 20 万 tokens。",
+     "note": "绑定支付方式后就不再是免费层。"
+    },
+    "ja": {
+     "o": "無料枠（支払い方法を登録しない場合）",
+     "who": "支払い方法を登録していないアカウント",
+     "what": "例：gpt-oss-120b、gemma-4-31B-it は毎分 20 回・1日 20 回・1日 20 万トークン。",
+     "note": "支払い方法を登録すると無料枠から外れる。"
+    },
+    "en": {
+     "o": "Free tier (no payment method)",
+     "who": "Accounts with no payment method linked",
+     "what": "E.g. gpt-oss-120b and gemma-4-31B-it: 20 requests/minute, 20/day, 200,000 tokens/day.",
+     "note": "Linking a payment method moves the account off the free tier."
+    }
+   }
+  },
+  {
+   "id": "cohere-trial",
+   "p": "Cohere",
+   "k": "free",
+   "card": "unknown",
+   "url": "https://docs.cohere.com/docs/rate-limits",
+   "checked": "2026-12-18",
+   "kw": [
+    "Trial keys are free",
+    "1,000 API calls a month",
+    "Trial rate limit"
+   ],
+   "t": {
+    "zh": {
+     "o": "试用 API key",
+     "who": "Cohere 用户（试用 key）",
+     "what": "免费，每月最多 1,000 次调用。限速例如 Chat 每分钟 20 次、Rerank 每分钟 10 次。",
+     "note": "是试用，不是长期免费的生产额度。"
+    },
+    "ja": {
+     "o": "トライアル API キー",
+     "who": "Cohere ユーザー（トライアルキー）",
+     "what": "無料で月 1,000 回まで。レート制限は Chat 毎分 20 回、Rerank 毎分 10 回など。",
+     "note": "お試し用で、本番利用の無料枠ではない。"
+    },
+    "en": {
+     "o": "Trial API key",
+     "who": "Cohere users with a trial key",
+     "what": "Free, up to 1,000 API calls a month. Rate limits such as Chat 20/minute and Rerank 10/minute.",
+     "note": "A trial, not an ongoing free production allowance."
+    }
+   }
+  },
+  {
+   "id": "groq-free",
+   "p": "Groq",
+   "k": "free",
+   "card": "unknown",
+   "url": "https://console.groq.com/docs/billing-faqs",
+   "checked": "2026-12-18",
+   "kw": [
+    "Free tier",
+    "rate limits",
+    "Developer plan"
+   ],
+   "t": {
+    "zh": {
+     "o": "免费层",
+     "who": "GroqCloud 账号（升级前默认就是免费层）",
+     "what": "免费层不收费，有自己的限速。",
+     "note": "每个模型的具体限速在 GroqCloud 控制台里看；官方页面的数字前后不一致，这里不列。"
+    },
+    "ja": {
+     "o": "無料枠",
+     "who": "GroqCloud アカウント（アップグレード前は無料枠）",
+     "what": "料金はかからず、無料枠専用のレート制限がある。",
+     "note": "モデルごとの制限は GroqCloud のコンソールで確認。公式ページの数字が食い違うためここでは載せない。"
+    },
+    "en": {
+     "o": "Free tier",
+     "who": "GroqCloud accounts (the default before upgrading)",
+     "what": "No charges, with its own rate limits.",
+     "note": "Check per-model limits in the GroqCloud console; the official page's figures disagree, so none are listed here."
+    }
+   }
+  },
+  {
+   "id": "zhipu-flash",
+   "p": "智谱 BigModel (bigmodel.cn)",
+   "k": "models",
+   "card": "unknown",
+   "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+   "checked": "2026-12-18",
+   "kw": [
+    "GLM-4.7-Flash",
+    "GLM-4-Flash-250414",
+    "GLM-4.6V-Flash",
+    "CogView-3-Flash",
+    "免费"
+   ],
+   "t": {
+    "zh": {
+     "o": "Flash 系列免费模型",
+     "who": "平台用户",
+     "what": "标价免费：GLM-4.7-Flash、GLM-4-Flash-250414、GLM-Z1-Flash、GLM-4.6V-Flash、GLM-4V-Flash、GLM-4.1V-Thinking-Flash、CogView-3-Flash、CogVideoX-Flash。",
+     "note": "面向中国大陆的平台。"
+    },
+    "ja": {
+     "o": "Flash シリーズの無料モデル",
+     "who": "プラットフォームの利用者",
+     "what": "無料：GLM-4.7-Flash、GLM-4-Flash-250414、GLM-Z1-Flash、GLM-4.6V-Flash、GLM-4V-Flash、GLM-4.1V-Thinking-Flash、CogView-3-Flash、CogVideoX-Flash。",
+     "note": "中国本土向けのプラットフォーム。"
+    },
+    "en": {
+     "o": "Free Flash models",
+     "who": "Platform users",
+     "what": "Priced free: GLM-4.7-Flash, GLM-4-Flash-250414, GLM-Z1-Flash, GLM-4.6V-Flash, GLM-4V-Flash, GLM-4.1V-Thinking-Flash, CogView-3-Flash, CogVideoX-Flash.",
+     "note": "Mainland China platform."
+    }
+   },
+   "watch": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
+  },
+  {
+   "id": "zai-flash",
+   "p": "Z.ai (Zhipu international)",
+   "k": "models",
+   "card": "unknown",
+   "url": "https://docs.z.ai/guides/overview/pricing",
+   "checked": "2026-12-18",
+   "kw": [
+    "GLM-4.7-Flash",
+    "GLM-4.5-Flash",
+    "GLM-4.6V-Flash",
+    "Free"
+   ],
+   "t": {
+    "zh": {
+     "o": "Flash 系列免费模型（国际版）",
+     "who": "Z.ai API 用户",
+     "what": "标价免费：GLM-4.7-Flash、GLM-4.5-Flash、GLM-4.6V-Flash。",
+     "note": ""
+    },
+    "ja": {
+     "o": "Flash シリーズの無料モデル（国際版）",
+     "who": "Z.ai API ユーザー",
+     "what": "無料：GLM-4.7-Flash、GLM-4.5-Flash、GLM-4.6V-Flash。",
+     "note": ""
+    },
+    "en": {
+     "o": "Free Flash models (international)",
+     "who": "Z.ai API users",
+     "what": "Priced free: GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash.",
+     "note": ""
+    }
+   }
+  },
+  {
+   "id": "siliconflow-free",
+   "p": "硅基流动 SiliconFlow",
+   "k": "models",
+   "card": "unknown",
+   "url": "https://www.siliconflow.cn/pricing",
+   "checked": "2026-12-18",
+   "kw": [
+    "多个模型免费",
+    "注册赠送额度",
+    "GLM-Z1-9B-0414",
+    "Hunyuan-MT-7B"
+   ],
+   "t": {
+    "zh": {
+     "o": "免费模型",
+     "who": "所有用户",
+     "what": "定价页标为免费的模型有 GLM-Z1-9B-0414、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3 等。",
+     "note": "页面说新用户通常还有注册赠送额度，但没写金额。免费模型有固定限速。"
+    },
+    "ja": {
+     "o": "無料モデル",
+     "who": "全ユーザー",
+     "what": "料金ページで無料とされるモデル：GLM-Z1-9B-0414、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3 など。",
+     "note": "新規登録の特典もあるとあるが金額は書かれていない。無料モデルはレート制限が固定。"
+    },
+    "en": {
+     "o": "Free models",
+     "who": "All users",
+     "what": "Models priced free on the pricing page include GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5 and bge-m3.",
+     "note": "The page says new users usually also get a sign-up credit but gives no amount. Free models have fixed rate limits."
+    }
+   }
+  },
+  {
+   "id": "replicate-free",
+   "p": "Replicate",
+   "k": "models",
+   "card": "unknown",
+   "url": "https://replicate.com/docs/topics/billing",
+   "checked": "2026-12-18",
+   "kw": [
+    "run select models on Replicate for free",
+    "set up billing"
+   ],
+   "t": {
+    "zh": {
+     "o": "部分模型可免费试跑",
+     "who": "还没设置付款的用户",
+     "what": "部分模型可以免费跑一阵，官方没写具体额度。",
+     "note": "跑一段时间后会要求设置付款。失败的运行不收费。"
+    },
+    "ja": {
+     "o": "一部モデルを無料で試せる",
+     "who": "支払い設定前のユーザー",
+     "what": "一部のモデルはしばらく無料で動かせる。量は公表されていない。",
+     "note": "しばらくすると支払い設定を求められる。失敗した実行は課金されない。"
+    },
+    "en": {
+     "o": "Free runs on select models",
+     "who": "Users before setting up billing",
+     "what": "Some models can be run free for a while; no amount is given.",
+     "note": "After a bit you are asked to set up billing. Failed runs are never charged."
+    }
+   }
+  },
+  {
+   "id": "anthropic-5",
+   "p": "Anthropic (Claude API)",
+   "k": "credit",
+   "card": "unknown",
+   "url": "https://support.anthropic.com/en/articles/8994925-how-do-i-claim-my-free-credits",
+   "checked": "2026-12-18",
+   "kw": [
+    "one-time $5 free credit",
+    "verifying your phone number",
+    "VoIP numbers or landlines"
+   ],
+   "t": {
+    "zh": {
+     "o": "验证手机号送 5 美元",
+     "who": "Claude Console 用户，验证手机号（不支持网络电话和座机）",
+     "what": "一次性 5 美元免费额度，在 Console 首页点 Claim 领取。",
+     "note": "按 Anthropic 的额度条款，赠送额度有到期日。"
+    },
+    "ja": {
+     "o": "電話番号認証で 5 ドル",
+     "who": "Claude Console のユーザー（IP電話・固定電話は不可）",
+     "what": "1回限りの 5 ドル無料クレジット。Console の Claim から受け取る。",
+     "note": "付与クレジットには Anthropic の規約に基づく有効期限がある。"
+    },
+    "en": {
+     "o": "$5 credit for phone verification",
+     "who": "Claude Console users who verify a mobile number (no VoIP or landlines)",
+     "what": "One-time $5 free credit, claimed with Claim on the Console dashboard.",
+     "note": "Promotional credits expire under Anthropic's credit terms."
+    }
+   }
+  },
+  {
+   "id": "cerebras-5",
+   "p": "Cerebras",
+   "k": "credit",
+   "card": "yes",
+   "url": "https://inference-docs.cerebras.ai/support/rate-limits",
+   "checked": "2026-12-18",
+   "kw": [
+    "$5 in free credits",
+    "verified payment method",
+    "expire 30 days"
+   ],
+   "t": {
+    "zh": {
+     "o": "新账号 5 美元试用额度",
+     "who": "新账号，需要绑定验证过的支付方式",
+     "what": "5 美元免费额度，所有公开模型都能用，30 天内有效。",
+     "note": "不是长期免费层，用完要充值。"
+    },
+    "ja": {
+     "o": "新規アカウントに 5 ドル",
+     "who": "新規アカウント（確認済みの支払い方法の登録が必要）",
+     "what": "5 ドルの無料クレジット。全公開モデルで使え、30日で失効。",
+     "note": "継続的な無料枠ではなく、使い切ったら購入が必要。"
+    },
+    "en": {
+     "o": "$5 trial credit for new accounts",
+     "who": "New accounts that add a verified payment method",
+     "what": "$5 in free credits for all public models, expiring after 30 days.",
+     "note": "Not a renewing free tier; buy more when it runs out."
+    }
+   }
+  },
+  {
+   "id": "kimi-15",
+   "p": "Moonshot / Kimi API",
+   "k": "credit",
+   "card": "unknown",
+   "url": "https://www.kimi.com/en/help/kimi-api/api-free-trial",
+   "checked": "2026-12-18",
+   "kw": [
+    "RMB 15 voucher",
+    "mainland China mobile number",
+    "valid for 3 months"
+   ],
+   "t": {
+    "zh": {
+     "o": "注册送 15 元代金券",
+     "who": "用中国大陆手机号注册的新用户",
+     "what": "15 元代金券，自动抵扣 API 费用。",
+     "note": "3 个月内有效。"
+    },
+    "ja": {
+     "o": "登録で 15 元のクーポン",
+     "who": "中国本土の携帯番号で登録した新規ユーザー",
+     "what": "15 元のクーポンが API 利用料に自動で充当される。",
+     "note": "有効期間は 3 か月。"
+    },
+    "en": {
+     "o": "RMB 15 sign-up voucher",
+     "who": "New users who register with a mainland China mobile number",
+     "what": "RMB 15 voucher, applied to API usage automatically.",
+     "note": "Valid for 3 months."
+    }
+   }
+  },
+  {
+   "id": "alibaba-quota",
+   "p": "Alibaba Cloud Model Studio (international)",
+   "k": "credit",
+   "card": "unknown",
+   "url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+   "checked": "2026-12-18",
+   "kw": [
+    "typically 1 million tokens",
+    "valid for 90 days",
+    "Singapore region",
+    "Free Quota Only"
+   ],
+   "t": {
+    "zh": {
+     "o": "新用户每个模型的免费额度",
+     "who": "Model Studio 新用户，每人一次",
+     "what": "每个模型单独有免费额度，通常 100 万 tokens。",
+     "note": "只限新加坡区域的模型，90 天内有效，只用于实时推理。默认用完后按量收费，可以开「Free Quota Only」自动停止。"
+    },
+    "ja": {
+     "o": "新規ユーザー向けモデルごとの無料枠",
+     "who": "Model Studio の新規ユーザー（1人1回）",
+     "what": "モデルごとに無料枠があり、通常 100 万トークン。",
+     "note": "シンガポールリージョンのモデルのみ、90日間有効、リアルタイム推論のみ。超過分は従量課金（Free Quota Only で自動停止できる）。"
+    },
+    "en": {
+     "o": "New-user free quota per model",
+     "who": "New Model Studio users, once per user",
+     "what": "Each model has its own free quota, typically 1 million tokens.",
+     "note": "Singapore-region models only, valid 90 days, real-time inference only. Usage beyond it is billed unless you turn on Free Quota Only."
+    }
+   }
+  },
+  {
+   "id": "volc-50w",
+   "p": "火山方舟 Volcengine Ark",
+   "k": "credit",
+   "card": "unknown",
+   "url": "https://docs.volcengine.com/docs/ark/free-tokens-only-mode",
+   "checked": "2026-12-18",
+   "kw": [
+    "安心体验模式",
+    "50w token",
+    "服务将自动暂停"
+   ],
+   "t": {
+    "zh": {
+     "o": "安心体验模式 50 万 tokens",
+     "who": "没开通过模型服务的实名认证账号（个人或企业）",
+     "what": "平台赠送 50 万 tokens 免费额度，用完服务自动暂停。",
+     "note": "只抵扣在线推理，不含批量推理、知识库等。面向中国大陆。"
+    },
+    "ja": {
+     "o": "「安心体験モード」50万トークン",
+     "who": "モデルサービス未開通の実名認証済みアカウント（個人・法人）",
+     "what": "50万トークンの無料枠。使い切るとサービスが自動停止。",
+     "note": "オンライン推論のみ（バッチ推論やナレッジベースは対象外）。中国本土向け。"
+    },
+    "en": {
+     "o": "Safe trial mode, 500,000 tokens",
+     "who": "Verified accounts (personal or business) that haven't activated model services",
+     "what": "500,000 free tokens; the service pauses automatically when they run out.",
+     "note": "Online inference only (not batch or knowledge base). Mainland China platform."
+    }
+   }
+  },
+  {
+   "id": "gcloud-300",
+   "p": "Google Cloud",
+   "k": "credit",
+   "card": "yes",
+   "url": "https://docs.cloud.google.com/free",
+   "checked": "2026-12-18",
+   "kw": [
+    "$300 in free Welcome credit",
+    "valid for 90 days",
+    "can't pay for Gemini platform",
+    "Gemini API in AI Studio"
+   ],
+   "t": {
+    "zh": {
+     "o": "免费试用 300 美元（注意：不能用于 AI）",
+     "who": "从没付费用过 Google Cloud、Maps Platform、Firebase 的新客户，每人一次",
+     "what": "300 美元免费额度，90 天内有效。",
+     "note": "2026 年 11 月 16 日起注册的，额度不能付 Gemini 平台（原 Vertex AI）的费用，也不能付 AI Studio 的 Gemini API 和合作方模型。"
+    },
+    "ja": {
+     "o": "無料トライアル 300 ドル（注意：AI には使えない）",
+     "who": "Google Cloud・Maps Platform・Firebase の有料利用歴がない新規客（1人1回）",
+     "what": "300 ドルの無料クレジット、90日間有効。",
+     "note": "2026年11月16日以降の登録では、Gemini platform（旧 Vertex AI）、AI Studio の Gemini API、パートナーモデルの支払いに使えない。"
+    },
+    "en": {
+     "o": "$300 free trial (note: not for AI)",
+     "who": "New customers who have never paid for Google Cloud, Maps Platform or Firebase; one per customer",
+     "what": "$300 Welcome credit, valid 90 days.",
+     "note": "For sign-ups on or after 16 Nov 2026 it can't pay for Gemini platform (formerly Vertex AI), the Gemini API in AI Studio, or partner models."
+    }
+   }
+  },
+  {
+   "id": "aws-free",
+   "p": "AWS",
+   "k": "credit",
+   "card": "unknown",
+   "url": "https://aws.amazon.com/free",
+   "checked": "2026-12-18",
+   "kw": [
+    "$100 in credits immediately",
+    "earn up to $100 more",
+    "6 months"
+   ],
+   "t": {
+    "zh": {
+     "o": "新账号最多 200 美元",
+     "who": "新建的 AWS 免费套餐账号",
+     "what": "注册立即得 100 美元，体验指定服务再得最多 100 美元。",
+     "note": "免费计划账号 6 个月后或额度用完时关闭。页面没写额度能否用于 Amazon Bedrock。"
+    },
+    "ja": {
+     "o": "新規アカウントに最大 200 ドル",
+     "who": "新しく作った AWS 無料プランのアカウント",
+     "what": "作成時に 100 ドル、主要サービスを試すとさらに最大 100 ドル。",
+     "note": "無料プランは 6 か月後かクレジット消化で終了。Amazon Bedrock に使えるかはページに記載なし。"
+    },
+    "en": {
+     "o": "Up to $200 for new accounts",
+     "who": "New AWS Free Tier accounts",
+     "what": "$100 in credits right away, plus up to $100 more for trying key services.",
+     "note": "The Free plan account closes after 6 months or when credits run out. The page doesn't say whether credits cover Amazon Bedrock."
+    }
+   }
+  },
+  {
+   "id": "azure-200",
+   "p": "Microsoft Azure",
+   "k": "credit",
+   "card": "yes",
+   "url": "https://azure.microsoft.com/en-us/pricing/free-trial/",
+   "checked": "2026-12-18",
+   "kw": [
+    "$200 credit",
+    "within 30 days",
+    "Available only to new Azure customers"
+   ],
+   "t": {
+    "zh": {
+     "o": "免费账户 200 美元",
+     "who": "Azure 新客户（限页面列出的国家），用手机和银行卡验证身份",
+     "what": "200 美元额度，30 天内用于 Azure 服务。",
+     "note": "不能用于 Azure 市场商品。页面没写能否用于 Azure OpenAI。"
+    },
+    "ja": {
+     "o": "無料アカウント 200 ドル",
+     "who": "Azure の新規客（対象国のみ、電話とカードで本人確認）",
+     "what": "Azure サービスに使える 200 ドル、30日以内。",
+     "note": "Azure Marketplace には使えない。Azure OpenAI に使えるかはページに記載なし。"
+    },
+    "en": {
+     "o": "$200 free account credit",
+     "who": "New Azure customers in listed countries; phone and card verify identity",
+     "what": "$200 credit for Azure services, to use within 30 days.",
+     "note": "Not for Azure Marketplace. The page doesn't say whether it covers Azure OpenAI."
+    }
+   }
+  },
+  {
+   "id": "openai-share",
+   "p": "OpenAI API",
+   "k": "share",
+   "card": "unknown",
+   "url": "https://help.openai.com/en/articles/10306912-sharing-api-traffic-with-openai",
+   "checked": "2026-12-18",
+   "kw": [
+    "complimentary daily tokens",
+    "Eligible Build organizations",
+    "resets at 00:00 UTC"
+   ],
+   "t": {
+    "zh": {
+     "o": "共享数据换每日免费 tokens",
+     "who": "选择把 API 流量分享给 OpenAI 并符合条件的组织",
+     "what": "Build 组织每天最多 25 万（第一组模型）/ 250 万（第二组）tokens；Launch 和 Grow 组织每天 100 万 / 1000 万。共享的评测每周最多 7 次免费。",
+     "note": "只限共享的流量和列出的模型，超出按正常价收费。每天 UTC 0 点重置。你的数据会给 OpenAI 使用。"
+    },
+    "ja": {
+     "o": "データ共有で毎日無料トークン",
+     "who": "API トラフィックを OpenAI と共有し、条件を満たす組織",
+     "what": "Build 組織は1日最大 25 万（グループ1）/ 250 万（グループ2）トークン、Launch・Grow 組織は 100 万 / 1000 万。共有した評価は週 7 回まで無料。",
+     "note": "共有トラフィックと対象モデルのみ。超過は通常料金。UTC 0時リセット。データは OpenAI に使われる。"
+    },
+    "en": {
+     "o": "Free daily tokens for shared traffic",
+     "who": "Organizations that opt in to share API traffic with OpenAI and qualify",
+     "what": "Build orgs: up to 250,000 tokens/day (group 1) and 2.5 million (group 2). Launch and Grow orgs: up to 1 million and 10 million. Shared evals free for up to 7 runs a week.",
+     "note": "Shared traffic and listed models only; usage over the limit is billed. Resets 00:00 UTC. Your data is used by OpenAI."
+    }
+   }
+  },
+  {
+   "id": "copilot-student",
+   "p": "GitHub Copilot",
+   "k": "student",
+   "card": "no",
+   "url": "https://docs.github.com/en/copilot/get-started/plans",
+   "checked": "2026-12-18",
+   "kw": [
+    "Copilot Student",
+    "verified students",
+    "auto model selection"
+   ],
+   "t": {
+    "zh": {
+     "o": "Copilot 学生版（免费）",
+     "who": "通过 GitHub Education 验证的学生（13 岁以上、在读学位或文凭课程）",
+     "what": "免费使用 Copilot 的功能，含一定 AI 额度（没写数字）。模型只能用自动选择。",
+     "note": "GitHub 每月重新核对资格。如果只看到付费选项，不要付款。"
+    },
+    "ja": {
+     "o": "Copilot Student（無料）",
+     "who": "GitHub Education で認証された学生（13歳以上、学位・ディプロマ課程に在籍）",
+     "what": "Copilot の機能を無料で使える。AI クレジットの枠あり（数字は非公開）。モデルは自動選択のみ。",
+     "note": "資格は毎月再確認。有料の選択肢しか出ない場合は購入しないこと。"
+    },
+    "en": {
+     "o": "Copilot Student (free)",
+     "who": "Students verified through GitHub Education (13+, enrolled in a degree or diploma course)",
+     "what": "Copilot features for free, with an allowance of AI credits (no number given). Models through auto selection only.",
+     "note": "GitHub re-checks eligibility every month. If only paid options appear, don't buy."
+    }
+   }
+  },
+  {
+   "id": "google-ai-plus-students",
+   "p": "Google AI Plus / Pro（学生）",
+   "k": "student",
+   "card": "yes",
+   "url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-student-offer-google-ai/",
+   "checked": "2026-12-18",
+   "kw": [
+    "Google AI Plus を 1 年間無料",
+    "最大 75% 割引",
+    "140 以上の国と地域",
+    "2026 年 12 月 31 日"
+   ],
+   "t": {
+    "zh": {
+     "o": "学生免费 1 年 Google AI Plus（美国以外，含日本）",
+     "who": "140 多个国家和地区的大学生（不含美国、加拿大、香港、澳门等），用 SheerID 验证，只限个人 Google 账号",
+     "what": "Google AI Plus 免费 1 年，或 Google AI Pro 最多打 2.5 折。",
+     "note": "申请截止 2026 年 12 月 31 日。要登记付款方式，1 年后自动按原价续费（日本每月 725 日元）。"
+    },
+    "ja": {
+     "o": "学生は Google AI Plus が1年無料（米国以外・日本を含む）",
+     "who": "140以上の国と地域の大学生（米国・カナダ・香港・マカオなどを除く）、SheerID で認証、個人の Google アカウントのみ",
+     "what": "Google AI Plus を1年間無料、または Google AI Pro を最大 75% 割引。",
+     "note": "申込期限は 2026年12月31日。支払い方法の登録が必要で、1年後は通常料金（日本は月 725 円）。"
+    },
+    "en": {
+     "o": "Students: Google AI Plus free for a year (outside the US, incl. Japan)",
+     "who": "University students in 140+ countries and regions (not the US, Canada, Hong Kong, Macau and a few others), verified by SheerID; personal Google accounts only",
+     "what": "Google AI Plus free for 1 year, or Google AI Pro up to 75% off.",
+     "note": "Redeem by 31 Dec 2026. A payment method is required; after a year it renews at the normal price (¥725/month in Japan)."
+    }
+   },
+   "ends": "2026-12-31"
+  },
+  {
+   "id": "google-ai-pro-us",
+   "p": "Google AI Pro（学生，美国）",
+   "k": "student",
+   "card": "yes",
+   "url": "https://gemini.google/students/",
+   "checked": "2026-12-18",
+   "kw": [
+    "free 1-year Google AI Pro student plan",
+    "U.S. college students ages 18+",
+    "Redeem until December 31, 2026"
+   ],
+   "t": {
+    "zh": {
+     "o": "美国大学生免费 1 年 Google AI Pro",
+     "who": "18 岁以上的美国大学生",
+     "what": "Google AI Pro 免费 1 年：Gemini 用量更高、5 TB 存储等。",
+     "note": "申请截止 2026 年 12 月 31 日，每年要重新验证。之后每月 19.99 美元，要登记付款方式。"
+    },
+    "ja": {
+     "o": "米国の大学生は Google AI Pro が1年無料",
+     "who": "18歳以上の米国の大学生",
+     "what": "Google AI Pro を1年間無料（Gemini の上限アップ、5 TB ストレージなど）。",
+     "note": "申込期限 2026年12月31日、毎年再認証。その後は月 19.99 ドル。支払い方法の登録が必要。"
+    },
+    "en": {
+     "o": "US students: Google AI Pro free for a year",
+     "who": "US college students aged 18+",
+     "what": "Google AI Pro free for 1 year: higher Gemini limits, 5 TB storage and more.",
+     "note": "Redeem by 31 Dec 2026; verify each year. Then $19.99/month. A payment method is required."
+    }
+   },
+   "ends": "2026-12-31"
+  },
+  {
+   "id": "codex-students",
+   "p": "OpenAI Codex（学生）",
+   "k": "student",
+   "card": "unknown",
+   "url": "https://developers.openai.com/community/students",
+   "checked": "2026-12-18",
+   "kw": [
+    "Codex for Students",
+    "$100 in ChatGPT credits",
+    "United States and Canada"
+   ],
+   "t": {
+    "zh": {
+     "o": "学生送 100 美元 Codex 额度",
+     "who": "美国和加拿大的在读大学生，用 ChatGPT 账号和学校邮箱验证",
+     "what": "100 美元的 ChatGPT 额度，用于 Codex。",
+     "note": "额度 12 个月后过期，每人限领一次。"
+    },
+    "ja": {
+     "o": "学生に Codex 用 100 ドル",
+     "who": "米国・カナダの大学生（ChatGPT アカウントと大学メールで認証）",
+     "what": "Codex で使える 100 ドル分の ChatGPT クレジット。",
+     "note": "12か月で失効、1人1回まで。"
+    },
+    "en": {
+     "o": "$100 Codex credits for students",
+     "who": "University students in the US and Canada, verified with a ChatGPT account and university email",
+     "what": "$100 in ChatGPT credits to use in Codex.",
+     "note": "Credits expire after 12 months; one offer per student."
+    }
+   }
+  },
+  {
+   "id": "azure-students",
+   "p": "Azure for Students",
+   "k": "student",
+   "card": "no",
+   "url": "https://azure.microsoft.com/en-us/free/students",
+   "checked": "2026-12-18",
+   "kw": [
+    "Azure for Students",
+    "$100 credit",
+    "full-time university students"
+   ],
+   "t": {
+    "zh": {
+     "o": "Azure 学生版 100 美元",
+     "who": "全日制大学生，用学校邮箱注册",
+     "what": "100 美元额度，12 个月内使用，不用信用卡。",
+     "note": "在读期间每年可以续。"
+    },
+    "ja": {
+     "o": "Azure for Students 100 ドル",
+     "who": "フルタイムの大学生（学校のメールで登録）",
+     "what": "100 ドルのクレジットを12か月以内に。クレジットカード不要。",
+     "note": "在学中は毎年更新できる。"
+    },
+    "en": {
+     "o": "Azure for Students, $100",
+     "who": "Full-time university students, sign up with a school email",
+     "what": "$100 credit to use within 12 months, no credit card.",
+     "note": "Renew every year while you're a student."
+    }
+   }
+  },
+  {
+   "id": "perplexity-students",
+   "p": "Perplexity",
+   "k": "student",
+   "card": "unknown",
+   "url": "https://www.perplexity.ai/students",
+   "checked": "2026-12-18",
+   "kw": [
+    "Perplexity Pro for Students",
+    "$10/mo",
+    "Verify as student"
+   ],
+   "t": {
+    "zh": {
+     "o": "学生版 Pro 每月 10 美元",
+     "who": "通过 SheerID 验证的学生",
+     "what": "Perplexity Pro 学生价每月 10 美元。",
+     "note": "页面没写期限。学生优惠不能转让。"
+    },
+    "ja": {
+     "o": "学生向け Pro 月 10 ドル",
+     "who": "SheerID で認証された学生",
+     "what": "Perplexity Pro が学生価格で月 10 ドル。",
+     "note": "期間は記載なし。学生割引は譲渡不可。"
+    },
+    "en": {
+     "o": "Pro for students at $10/month",
+     "who": "Students verified through SheerID",
+     "what": "Perplexity Pro at $10/month.",
+     "note": "No duration stated. Student discounts can't be transferred."
+    }
+   }
+  },
+  {
+   "id": "gcp-startups-ai",
+   "p": "Google for Startups Cloud Program",
+   "k": "startup",
+   "card": "unknown",
+   "url": "https://cloud.google.com/startup/ai",
+   "checked": "2026-12-18",
+   "kw": [
+    "up to $350,000",
+    "AI-first startups",
+    "Founded within the last five years"
+   ],
+   "t": {
+    "zh": {
+     "o": "AI 初创最多 35 万美元 Google Cloud 额度",
+     "who": "有风投融资、成立 5 年内的初创（种子轮 5 年内或 A 轮 12 个月内），以 Gemini 为核心产品的算 AI 优先",
+     "what": "第 1 年 100% 抵扣最多 25 万美元（AI 优先），第 2 年 20% 最多再 10 万美元。可用于 Gemini、Gemma 等 Google 模型。",
+     "note": "分 2 年，由 Google 审核。第三方模型不在内。"
+    },
+    "ja": {
+     "o": "AI スタートアップに最大 35 万ドル",
+     "who": "VC 資金を得た設立5年以内のスタートアップ（シード5年以内、シリーズAは12か月以内）。Gemini を中核にすると AI ファースト扱い",
+     "what": "1年目は最大 25 万ドルまで 100%（AI ファースト）、2年目は 20% で最大 10 万ドル追加。Gemini・Gemma などに使える。",
+     "note": "2年間、Google の審査あり。他社モデルは対象外。"
+    },
+    "en": {
+     "o": "Up to $350,000 Google Cloud credits for AI startups",
+     "who": "VC-funded startups founded in the last 5 years (seed within 5 years or Series A within 12 months); AI-first means Gemini at the core",
+     "what": "Year 1: 100% up to $250,000 (AI-first). Year 2: 20% up to another $100,000. Covers Google models such as Gemini and Gemma.",
+     "note": "Over 2 years, at Google's discretion. Third-party models not covered."
+    }
+   }
+  },
+  {
+   "id": "gcp-startups-start",
+   "p": "Google for Startups Cloud Program",
+   "k": "startup",
+   "card": "unknown",
+   "url": "https://cloud.google.com/startup/benefits",
+   "checked": "2026-12-18",
+   "kw": [
+    "Up to $2,000 USD",
+    "valid for one year",
+    "Founded within the last 24 months"
+   ],
+   "t": {
+    "zh": {
+     "o": "Start 档：最多 2,000 美元",
+     "who": "准备融资、有可用 MVP、成立 24 个月内的科技初创",
+     "what": "最多 2,000 美元 Google Cloud 额度，1 年有效，另有 AI 学习资源。",
+     "note": "由 Google 审核。"
+    },
+    "ja": {
+     "o": "Start ティア：最大 2,000 ドル",
+     "who": "資金調達予定で MVP がある設立24か月以内のスタートアップ",
+     "what": "最大 2,000 ドルの Google Cloud クレジット（1年有効）と AI 学習コンテンツ。",
+     "note": "Google の審査あり。"
+    },
+    "en": {
+     "o": "Start tier: up to $2,000",
+     "who": "Tech startups with a working MVP, founded in the last 24 months, planning to raise",
+     "what": "Up to $2,000 in Google Cloud credits for one year, plus AI learning content.",
+     "note": "At Google's discretion."
+    }
+   }
+  },
+  {
+   "id": "aws-activate",
+   "p": "AWS Activate",
+   "k": "startup",
+   "card": "yes",
+   "url": "https://aws.amazon.com/startups/credits/",
+   "checked": "2026-12-18",
+   "kw": [
+    "Activate Founders",
+    "Activate Portfolio",
+    "Up to $200,000 USD",
+    "Pre-series B"
+   ],
+   "t": {
+    "zh": {
+     "o": "AWS Activate 初创额度",
+     "who": "B 轮前、成立 10 年内、AWS 账号为付费计划的初创",
+     "what": "Founders（自筹资金）：1,000 美元起，部分可到 5,000 美元；Portfolio（经合作投资方）：最多 20 万美元。可用于 Amazon Bedrock 做 AI 产品。",
+     "note": "按 AWS 促销额度条款。"
+    },
+    "ja": {
+     "o": "AWS Activate のスタートアップ向けクレジット",
+     "who": "シリーズB前・設立10年以内・有料プランのAWSアカウント",
+     "what": "Founders（自己資金）は 1,000 ドルから（最大 5,000 ドル）。Portfolio（提携投資家経由）は最大 20 万ドル。Amazon Bedrock での AI 開発にも。",
+     "note": "AWS のプロモーションクレジット規約に従う。"
+    },
+    "en": {
+     "o": "AWS Activate credits",
+     "who": "Pre-Series B startups founded in the last 10 years, AWS account on the Paid plan",
+     "what": "Founders (self-funded): from $1,000, some up to $5,000. Portfolio (via a partner investor): up to $200,000. Usable for building with Amazon Bedrock.",
+     "note": "Under the AWS Promotional Credit terms."
+    }
+   }
+  },
+  {
+   "id": "ms-startups",
+   "p": "Microsoft for Startups",
+   "k": "startup",
+   "card": "unknown",
+   "url": "https://www.microsoft.com/en-us/startups",
+   "checked": "2026-12-18",
+   "kw": [
+    "up to $150K USD in Startup credits",
+    "business verification",
+    "eligible Azure services"
+   ],
+   "t": {
+    "zh": {
+     "o": "最多 15 万美元 Azure 额度",
+     "who": "通过 Microsoft for Startups 审核的初创",
+     "what": "审核通过后先用额度做开发测试，完成企业验证解锁最多 5,000 美元；之后随 Azure 用量增加继续解锁，最多 15 万美元。可用于 Azure 上的 AI 和数据服务。",
+     "note": "额度用完后按 Azure 标准价收费。"
+    },
+    "ja": {
+     "o": "最大 15 万ドルの Azure クレジット",
+     "who": "Microsoft for Startups の審査に通ったスタートアップ",
+     "what": "承認後すぐ開発・テストに使え、企業確認で最大 5,000 ドル、その後 Azure の利用に応じて追加で最大 15 万ドル。Azure の AI・データサービスに使える。",
+     "note": "使い切った後は Azure の通常料金。"
+    },
+    "en": {
+     "o": "Up to $150K in Azure credits",
+     "who": "Startups approved for Microsoft for Startups",
+     "what": "Start building after approval, unlock up to $5,000 with business verification, then more as Azure usage grows, up to $150K. Usable on Azure AI and data services.",
+     "note": "After credits are used, standard Azure pay-as-you-go pricing applies."
+    }
+   }
+  },
+  {
+   "id": "openai-startups",
+   "p": "OpenAI for Startups",
+   "k": "startup",
+   "card": "unknown",
+   "url": "https://openai.com/business/why-openai/startups/",
+   "checked": "2026-12-18",
+   "kw": [
+    "eligible VC partners",
+    "unique referral code from your VC",
+    "unlock OpenAI API credits"
+   ],
+   "t": {
+    "zh": {
+     "o": "通过合作风投拿 API 额度",
+     "who": "被 OpenAI 合作风投投资的初创，需要风投给的推荐码",
+     "what": "API 额度和支持，金额页面没写。",
+     "note": "额度用完后自动按标准价收费。"
+    },
+    "ja": {
+     "o": "提携 VC 経由で API クレジット",
+     "who": "OpenAI の提携 VC から出資を受けたスタートアップ（VC の紹介コードが必要）",
+     "what": "API クレジットとサポート。金額はページに記載なし。",
+     "note": "使い切ると自動的に通常料金。"
+    },
+    "en": {
+     "o": "API credits through partner VCs",
+     "who": "Startups backed by a VC in OpenAI's partner network, with the VC's referral code",
+     "what": "API credits and support; no amount stated.",
+     "note": "Billing switches to standard rates when credits run out."
+    }
+   }
+  },
+  {
+   "id": "nvidia-inception",
+   "p": "NVIDIA Inception",
+   "k": "startup",
+   "card": "no",
+   "url": "https://www.nvidia.com/en-us/startups/",
+   "checked": "2026-12-18",
+   "kw": [
+    "NVIDIA Inception",
+    "no application fees",
+    "less than 10 years old"
+   ],
+   "t": {
+    "zh": {
+     "o": "NVIDIA Inception 初创计划",
+     "who": "已注册公司、成立不到 10 年、有网站、有明确的 NVIDIA 技术用途",
+     "what": "免费加入，有 NVIDIA 和合作方的免费云额度、DLI 培训额度（没写金额），部分 GPU 优惠价。",
+     "note": "不收申请费、会员费，不要股份。"
+    },
+    "ja": {
+     "o": "NVIDIA Inception",
+     "who": "法人登記済み・設立10年未満・Web サイトあり・NVIDIA 技術の明確な用途",
+     "what": "無料で参加でき、クラウドクレジットと DLI 研修クレジット（金額非公開）、一部 GPU の優待価格。",
+     "note": "申請料・会費・株式の要求なし。"
+    },
+    "en": {
+     "o": "NVIDIA Inception",
+     "who": "Incorporated, under 10 years old, a working website and a clear use case for NVIDIA technology",
+     "what": "Free membership with cloud credits and DLI training credits (no amounts stated), preferred pricing on some GPUs.",
+     "note": "No application or membership fees, no equity."
+    }
+   }
+  },
+  {
+   "id": "cf-startups",
+   "p": "Cloudflare for Startups",
+   "k": "startup",
+   "card": "unknown",
+   "url": "https://www.cloudflare.com/startups/",
+   "checked": "2026-12-18",
+   "kw": [
+    "up to $350k in credits",
+    "Workers AI is not covered by credits",
+    "valid for one year"
+   ],
+   "t": {
+    "zh": {
+     "o": "最多 35 万美元 Cloudflare 额度（不含 Workers AI）",
+     "who": "成立 10 年内、B 轮及以前且 12 个月内有融资的营利初创，首次申请",
+     "what": "按融资档 1 万 / 10 万 / 35 万美元，可用于 Workers、R2、D1、Vectorize 等。",
+     "note": "1 年有效。新加入的初创额度不能用于 Workers AI 和 AI Gateway。"
+    },
+    "ja": {
+     "o": "最大 35 万ドル（Workers AI は対象外）",
+     "who": "設立10年以内・シリーズBまで・12か月以内に資金調達した営利スタートアップ（初回申請）",
+     "what": "資金規模に応じて 1万 / 10万 / 35万ドル。Workers、R2、D1、Vectorize などに使える。",
+     "note": "1年有効。新規参加のスタートアップは Workers AI と AI Gateway に使えない。"
+    },
+    "en": {
+     "o": "Up to $350k in credits (Workers AI excluded)",
+     "who": "For-profit startups up to Series B, founded in the last 10 years, funded in the last 12 months; first-time applicants",
+     "what": "$10k / $100k / $350k by funding tier, for Workers, R2, D1, Vectorize and more.",
+     "note": "Valid one year. For new startups, credits don't cover Workers AI or AI Gateway."
+    }
+   }
+  }
+ ]
+}

@@ -217,6 +217,15 @@ def search_index(models):
             f"{x.get('day')} · ▲ {x.get('up') or 0}", x.get("sum"),
             " ".join(v for v in ((tr.get("zh") or {}).get("t"), (tr.get("zh") or {}).get("s")) if v),
             " ".join(v for v in ((tr.get("ja") or {}).get("t"), (tr.get("ja") or {}).get("s")) if v))
+    for e in (load(os.path.join(DATA, "deals.json"), {}) or {}).get("deals", []):
+        t = e.get("t") or {}
+        if e.get("ends") and e["ends"] < dt.datetime.now(JST).date().isoformat():
+            continue
+        tz, tj, te = (t.get(l) or {} for l in LANGS)
+        add("deal", f"{e.get('p')} · {te.get('o') or ''}", e.get("url"), "deals.html", f"{e.get('checked') or ''}",
+            " ".join(v for v in (te.get("what"), te.get("who")) if v),
+            " ".join(v for v in (tz.get("o"), tz.get("what"), tz.get("who")) if v),
+            " ".join(v for v in (tj.get("o"), tj.get("what"), tj.get("who")) if v))
     for e in out:
         if not re.match(r"^https?://", e.get("u") or ""):
             e.pop("u", None)

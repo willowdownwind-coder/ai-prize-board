@@ -141,24 +141,24 @@ mark{background:var(--hi);color:var(--hiInk);padding:0 .1em}
 const T={
  zh:{brand:'搜索·订阅',tag:'一次搜遍全站，订阅每天的更新',title:'搜索·订阅｜AI黑科技日榜全站搜索与 RSS',nav:['黑科技日榜','开源项目发现','模型排行','AI比赛'],
   h1:'搜全站',lede:'一次搜遍今天的黑科技日榜、开源项目、模型排行、最近两周的论文和 AI 比赛。可以用中文、日文或英文搜，多个词用空格隔开。',q:'输入名称、用途或关键词',
-  kinds:{all:'全部',tech:'今日日榜',oss:'开源项目',model:'模型',paper:'论文',contest:'AI比赛'},
+  kinds:{all:'全部',tech:'今日日榜',oss:'开源项目',model:'模型',paper:'论文',contest:'AI比赛',deal:'免费额度'},
   count:(n,q)=>`“${q}”找到 ${n} 条`,hint:'输入关键词开始搜索',none:q=>`没有找到“${q}”，换个说法或用英文试试。`,more:'显示更多',load:'正在读取搜索数据…',fail:'搜索数据读取失败，请稍后刷新。',
   rssH:'RSS 订阅',rssL:'把下面的地址加到 Feedly、Inoreader 等 RSS 阅读器里，每天的更新会自动送到。',copy:'复制地址',copied:'已复制',open:'打开',
   feeds:{tech:['黑科技日榜','每天一条，列出当天 GitHub、Hugging Face 和 Show HN 的前几名'],papers:['每日 AI 论文','每篇论文一条，带一句话摘要和代码链接'],models:['模型上新与调价','新收录的模型和 API 价格变动']},upd:'更新'},
  ja:{brand:'検索・購読',tag:'サイト全体を検索、毎日の更新を購読',title:'検索・購読｜AIテック日報 サイト内検索と RSS',nav:['テック日報','オープンソース発見','モデルランキング','AIコンテスト'],
   h1:'サイト全体を検索',lede:'今日のテック日報、オープンソース、モデルランキング、直近2週間の論文、AIコンテストをまとめて検索できます。日本語・中国語・英語で検索でき、複数の語はスペースで区切ります。',q:'名前・用途・キーワードを入力',
-  kinds:{all:'すべて',tech:'今日の日報',oss:'オープンソース',model:'モデル',paper:'論文',contest:'AIコンテスト'},
+  kinds:{all:'すべて',tech:'今日の日報',oss:'オープンソース',model:'モデル',paper:'論文',contest:'AIコンテスト',deal:'無料枠・特典'},
   count:(n,q)=>`「${q}」の検索結果 ${n}件`,hint:'キーワードを入力すると検索します',none:q=>`「${q}」は見つかりませんでした。別の言い方や英語でお試しください。`,more:'もっと見る',load:'検索データを読み込み中…',fail:'検索データの読み込みに失敗しました。時間をおいて再読み込みしてください。',
   rssH:'RSS で購読',rssL:'下のアドレスを Feedly や Inoreader などの RSS リーダーに追加すると、毎日の更新が自動で届きます。',copy:'アドレスをコピー',copied:'コピーしました',open:'開く',
   feeds:{tech:['テック日報','1日1件。その日の GitHub・Hugging Face・Show HN の上位'],papers:['今日のAI論文','論文ごとに1件。1行要約とコードへのリンク付き'],models:['モデルの新着と価格変更','新しく登録されたモデルと API 価格の変更']},upd:'更新'},
  en:{brand:'Search & RSS',tag:'Search the whole site, subscribe to the daily updates',title:'Search & RSS — AI Tech Daily site search and feeds',nav:['Tech Daily','Open-Source Finder','Model Board','AI Contests'],
   h1:'Search the site',lede:'Search today\'s tech daily list, the open-source finder, the model board, the last two weeks of papers and the AI contests at once, in English, Chinese or Japanese. Separate several words with spaces.',q:'Name, use or keyword',
-  kinds:{all:'All',tech:'Today\'s list',oss:'Open source',model:'Models',paper:'Papers',contest:'AI contests'},
+  kinds:{all:'All',tech:'Today\'s list',oss:'Open source',model:'Models',paper:'Papers',contest:'AI contests',deal:'Free credits'},
   count:(n,q)=>`${n} results for “${q}”`,hint:'Type a keyword to search',none:q=>`Nothing found for “${q}”. Try other words.`,more:'Show more',load:'Loading the search data…',fail:'Could not load the search data. Please refresh later.',
   rssH:'RSS feeds',rssL:'Add an address below to an RSS reader such as Feedly or Inoreader to get the daily updates automatically.',copy:'Copy address',copied:'Copied',open:'Open',
   feeds:{tech:['AI Tech Daily','One item a day with the top GitHub, Hugging Face and Show HN entries'],papers:['Daily AI Papers','One item per paper, with a one-line summary and code link'],models:['New models and price changes','Newly listed models and API price changes']},upd:'Updated'}
 };
-const KINDS=['all','tech','oss','model','paper','contest'],PAGE=40;
+const KINDS=['all','tech','oss','model','paper','contest','deal'],PAGE=40;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
@@ -194,7 +194,7 @@ function hl(s){
  const re=new RegExp('('+ts.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
  return String(s??'').split(re).map((part,i)=>i%2?`<mark>${esc(part)}</mark>`:esc(part)).join('');
 }
-const PAGEOF={tech:'./',oss:'oss.html',model:'models.html',paper:'papers.html',contest:'contests.html'};
+const PAGEOF={tech:'./',oss:'oss.html',model:'models.html',paper:'papers.html',contest:'contests.html',deal:'deals.html'};
 function row(e,L){
  const t=T[L],desc=(L==='zh'&&e.z)||(L==='ja'&&e.j)||e.d||'';
  const page=(e.k==='tech'?'./'+(e.p||''):e.p||PAGEOF[e.k])+'#'+L;

@@ -1,13 +1,13 @@
-// Shared bits for every page: the nav links added after the first four pages (papers, search)
+// Shared bits for every page: the nav links added after the first four pages (papers, deals, search)
 // and the RSS links. Each page sets <html lang> when its language changes; this follows it.
 (function(){
- const N={papers:['每日论文','今日の論文','Daily Papers'],search:['搜索·订阅','検索・購読','Search & RSS']};
- const H={papers:'papers.html',search:'search.html'};
+ const N={papers:['每日论文','今日の論文','Daily Papers'],deals:['免费额度','無料枠・特典','Free credits'],search:['搜索·订阅','検索・購読','Search & RSS']};
+ const H={papers:'papers.html',deals:'deals.html',search:'search.html'};
  const li=()=>{const l=(document.documentElement.lang||'').toLowerCase();return l.startsWith('zh')?0:l.startsWith('ja')?1:2};
  const code=()=>['zh','ja','en'][li()];
  function nav(){
   const box=document.querySelector('nav.nav');if(!box)return;
-  for(const k of ['papers','search']){
+  for(const k of ['papers','deals','search']){
    let a=box.querySelector(`a[data-nav="${k}"]`);
    if(!a){a=document.createElement('a');a.dataset.nav=k;box.appendChild(a);if(location.pathname.endsWith('/'+H[k]))a.setAttribute('aria-current','page')}
    if(a.textContent!==N[k][li()])a.textContent=N[k][li()];
