@@ -2,6 +2,33 @@
  "date": "2026-12-18",
  "papers": [
   {
+   "id": "2612.29238",
+   "day": "2026-12-18",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "sum": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control.",
+   "aisum": false,
+   "abs": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interfa…",
+   "au": [
+    "Juanxi Tian",
+    "Jiadong Hou",
+    "Xin Lin",
+    "Baiang Li"
+   ],
+   "nau": 17,
+   "up": 41,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/OpenEnvision/WorldAtlas",
+   "ghs": 166,
+   "proj": "https://openenvision.org/WorldAtlas",
+   "kw": [],
+   "cats": [
+    "video",
+    "vision",
+    "3d"
+   ]
+  },
+  {
    "id": "2612.27404",
    "day": "2026-12-18",
    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
@@ -15,7 +42,7 @@
     "Tongmin Kim"
    ],
    "nau": 23,
-   "up": 36,
+   "up": 39,
    "cm": 1,
    "pub": "2026-12-16",
    "gh": "https://github.com/worv-ai/COOK-E",
@@ -41,7 +68,7 @@
     "Xinchao Wang"
    ],
    "nau": 4,
-   "up": 26,
+   "up": 32,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/czg1225/PEAR-Go",
@@ -62,33 +89,6 @@
    ]
   },
   {
-   "id": "2612.29238",
-   "day": "2026-12-18",
-   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-   "sum": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control.",
-   "aisum": false,
-   "abs": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interfa…",
-   "au": [
-    "Juanxi Tian",
-    "Jiadong Hou",
-    "Xin Lin",
-    "Baiang Li"
-   ],
-   "nau": 17,
-   "up": 23,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/OpenEnvision/WorldAtlas",
-   "ghs": 166,
-   "proj": "https://openenvision.org/WorldAtlas",
-   "kw": [],
-   "cats": [
-    "video",
-    "vision",
-    "3d"
-   ]
-  },
-  {
    "id": "2612.22854",
    "day": "2026-12-18",
    "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
@@ -102,7 +102,7 @@
     "Ruiqi Li"
    ],
    "nau": 11,
-   "up": 14,
+   "up": 15,
    "cm": 1,
    "pub": "2026-12-14",
    "gh": "https://github.com/MM-Speech/AudioGram",
@@ -123,6 +123,31 @@
    ]
   },
   {
+   "id": "2612.29132",
+   "day": "2026-12-18",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "sum": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.",
+   "aisum": false,
+   "abs": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer la…",
+   "au": [
+    "Yilong Xu",
+    "Zilin Wang",
+    "Hangyu Ran",
+    "Shuangjie Fan"
+   ],
+   "nau": 18,
+   "up": 14,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/LARK-AI-Lab/Recurva",
+   "ghs": 3,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "code"
+   ]
+  },
+  {
    "id": "2612.21694",
    "day": "2026-12-18",
    "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
@@ -136,7 +161,7 @@
     "Yiren Song"
    ],
    "nau": 5,
-   "up": 13,
+   "up": 14,
    "cm": 1,
    "pub": "2026-12-14",
    "gh": "",
@@ -154,6 +179,94 @@
     "video",
     "data",
     "vision"
+   ]
+  },
+  {
+   "id": "2612.29005",
+   "day": "2026-12-18",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "sum": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context.",
+   "aisum": false,
+   "abs": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more wi…",
+   "au": [
+    "Junjie Chen",
+    "Yanbin Hao",
+    "Pengyu Liu",
+    "Meng Wang"
+   ],
+   "nau": 4,
+   "up": 12,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/CoderChen01/agentic-behavioral-perception",
+   "ghs": 1,
+   "proj": "https://junjie-chen.info/agentic-behavioral-perception/",
+   "kw": [],
+   "cats": [
+    "agent",
+    "vision",
+    "video"
+   ]
+  },
+  {
+   "id": "2612.29037",
+   "day": "2026-12-18",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "sum": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
+   "aisum": false,
+   "abs": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) model…",
+   "au": [
+    "Yuanhao Guo",
+    "Junhao Tan",
+    "Hejun Zhang",
+    "Boxuan Dong"
+   ],
+   "nau": 8,
+   "up": 12,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/iPPLab/DirectAct",
+   "ghs": 6,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "vision",
+    "3d",
+    "knowledge"
+   ]
+  },
+  {
+   "id": "2612.29160",
+   "day": "2026-12-18",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "sum": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+   "aisum": true,
+   "abs": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight,…",
+   "au": [
+    "Zhixuan Liu",
+    "Ziyue Xu",
+    "Yixing Zhang",
+    "Zhuoyu Wu"
+   ],
+   "nau": 10,
+   "up": 12,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/DAGroup-PKU/ESPA",
+   "ghs": 4,
+   "proj": "https://dagroup-pku.github.io/ESPAxLUMI.github.io/",
+   "kw": [
+    "on-device inference",
+    "local inference",
+    "frontier models",
+    "model weights",
+    "memory hierarchy",
+    "inference throughput"
+   ],
+   "cats": [
+    "infra",
+    "security",
+    "chat"
    ]
   },
   {
@@ -204,7 +317,7 @@
     "Shilin Zhang"
    ],
    "nau": 17,
-   "up": 9,
+   "up": 11,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
@@ -222,33 +335,6 @@
     "vision",
     "3d",
     "agent"
-   ]
-  },
-  {
-   "id": "2612.29037",
-   "day": "2026-12-18",
-   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-   "sum": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
-   "aisum": false,
-   "abs": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) model…",
-   "au": [
-    "Yuanhao Guo",
-    "Junhao Tan",
-    "Hejun Zhang",
-    "Boxuan Dong"
-   ],
-   "nau": 8,
-   "up": 6,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/iPPLab/DirectAct",
-   "ghs": null,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "vision",
-    "3d",
-    "knowledge"
    ]
   },
   {
@@ -279,6 +365,32 @@
    ]
   },
   {
+   "id": "2612.28590",
+   "day": "2026-12-18",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "sum": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI.",
+   "aisum": false,
+   "abs": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoi…",
+   "au": [
+    "Runjia Qian",
+    "Yunhan Zhou",
+    "Fan Wu",
+    "Jiaxing Li"
+   ],
+   "nau": 23,
+   "up": 6,
+   "cm": 2,
+   "pub": "2026-12-17",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://unia0735.github.io/roboforcing/",
+   "kw": [],
+   "cats": [
+    "video",
+    "3d"
+   ]
+  },
+  {
    "id": "2612.27713",
    "day": "2026-12-18",
    "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
@@ -303,6 +415,33 @@
     "agent",
     "code",
     "infra"
+   ]
+  },
+  {
+   "id": "2612.25928",
+   "day": "2026-12-18",
+   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+   "sum": "In open-ended bioinformatics research, several analyses can support defensible conclusions.",
+   "aisum": false,
+   "abs": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and verifies quotations from execution logs. We report process scores and resource use separately. Acro…",
+   "au": [
+    "Zhangchi Feng",
+    "Yangyifei Luo",
+    "Zhuoxiao Yang",
+    "Yuen Zeng"
+   ],
+   "nau": 32,
+   "up": 5,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+   "ghs": 5,
+   "proj": "https://speedai.com/research/codar-bio-bench",
+   "kw": [],
+   "cats": [
+    "agent",
+    "code",
+    "data"
    ]
   },
   {
@@ -345,7 +484,7 @@
     "Adyesha Singhdeo"
    ],
    "nau": 6,
-   "up": 4,
+   "up": 5,
    "cm": 1,
    "pub": "2026-12-11",
    "gh": "https://github.com/DabiriAghdam/DashWorld",
@@ -364,37 +503,88 @@
    ]
   },
   {
-   "id": "2612.29160",
+   "id": "2612.29408",
    "day": "2026-12-18",
-   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-   "sum": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
-   "aisum": true,
-   "abs": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight,…",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "sum": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.",
+   "aisum": false,
+   "abs": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baselin…",
    "au": [
-    "Zhixuan Liu",
-    "Ziyue Xu",
-    "Yixing Zhang",
-    "Zhuoyu Wu"
+    "Hanoona Rasheed",
+    "Mohammed Irfan Kurpath",
+    "Mohamed Atef Abouelhadid",
+    "Ankan Deria"
    ],
-   "nau": 10,
-   "up": 3,
+   "nau": 15,
+   "up": 4,
    "cm": 1,
    "pub": "2026-12-17",
-   "gh": "https://github.com/DAGroup-PKU/ESPA",
-   "ghs": null,
-   "proj": "https://dagroup-pku.github.io/ESPAxLUMI.github.io/",
+   "gh": "https://github.com/mbzuai-oryx/autocv-bench",
+   "ghs": 3,
+   "proj": "https://mbzuai-oryx.github.io/autocv-bench/",
+   "kw": [],
+   "cats": [
+    "agent",
+    "vision",
+    "code"
+   ]
+  },
+  {
+   "id": "2612.29253",
+   "day": "2026-12-18",
+   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+   "sum": "A generative verifier judges code states with rationales and repair regions, supplying reusable reward feedback that improves code-generation decisions and final task success while reducing reliance on repeated execution.",
+   "aisum": true,
+   "abs": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-rel…",
+   "au": [
+    "Zihan Ma",
+    "Taolin Zhang",
+    "Jiahao Wang",
+    "Shudong Liu"
+   ],
+   "nau": 8,
+   "up": 4,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/mazihan880/CodeVerifier",
+   "ghs": 0,
+   "proj": "https://huggingface.co/MichaelErchi/CodeVerifier",
    "kw": [
-    "on-device inference",
-    "local inference",
-    "frontier models",
-    "model weights",
-    "memory hierarchy",
-    "inference throughput"
+    "reinforcement learning with verifiable rewards",
+    "policy",
+    "generative verifier",
+    "CodeVerifier",
+    "prompting judges",
+    "scalar reward models"
    ],
    "cats": [
-    "infra",
-    "security",
-    "chat"
+    "code"
+   ]
+  },
+  {
+   "id": "2612.26425",
+   "day": "2026-12-18",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "sum": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
+   "aisum": false,
+   "abs": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels)…",
+   "au": [
+    "Qin Zhao",
+    "Haobo Li",
+    "Yanhong Zeng",
+    "Xinyang Wang"
+   ],
+   "nau": 7,
+   "up": 4,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "3d",
+    "video"
    ]
   },
   {
@@ -431,87 +621,158 @@
    ]
   },
   {
-   "id": "2612.29253",
+   "id": "2612.29300",
    "day": "2026-12-18",
-   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
-   "sum": "A generative verifier judges code states with rationales and repair regions, supplying reusable reward feedback that improves code-generation decisions and final task success while reducing reliance on repeated execution.",
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "sum": "Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and reactivatable, with evaluation artifacts and mitigation trade-offs.",
    "aisum": true,
-   "abs": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-rel…",
+   "abs": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than remo…",
    "au": [
-    "Zihan Ma",
-    "Taolin Zhang",
-    "Jiahao Wang",
-    "Shudong Liu"
+    "Adilet Metinov"
    ],
-   "nau": 8,
+   "nau": 1,
    "up": 2,
    "cm": 1,
    "pub": "2026-12-17",
-   "gh": "https://github.com/mazihan880/CodeVerifier",
-   "ghs": 0,
-   "proj": "https://huggingface.co/MichaelErchi/CodeVerifier",
-   "kw": [
-    "reinforcement learning with verifiable rewards",
-    "policy",
-    "generative verifier",
-    "CodeVerifier",
-    "prompting judges",
-    "scalar reward models"
-   ],
-   "cats": [
-    "code"
-   ]
-  },
-  {
-   "id": "2612.26425",
-   "day": "2026-12-18",
-   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-   "sum": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
-   "aisum": false,
-   "abs": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels)…",
-   "au": [
-    "Qin Zhao",
-    "Haobo Li",
-    "Yanhong Zeng",
-    "Xinyang Wang"
-   ],
-   "nau": 7,
-   "up": 1,
-   "cm": 1,
-   "pub": "2026-12-16",
    "gh": "",
    "ghs": null,
    "proj": "",
-   "kw": [],
+   "kw": [
+    "backdoor language models",
+    "poisoned documents",
+    "pretraining",
+    "trigger",
+    "counter-evidence",
+    "backdoor suppression"
+   ],
    "cats": [
-    "3d",
-    "video"
+    "knowledge",
+    "infra",
+    "chat"
    ]
   },
   {
-   "id": "2612.28590",
+   "id": "2612.09051",
    "day": "2026-12-18",
-   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-   "sum": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI.",
+   "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+   "sum": "Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading.",
    "aisum": false,
-   "abs": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoi…",
+   "abs": "Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading. We study this problem for wooden shelving. Frontier agents built upon multimodal large language models (MLLMs) generate plausible 3D shapes; however, even when given a finite element simulator, they write simplified self-tests and produce freestanding designs that fail under realistic loads. We introduce WoodCrafter, a semi-agentic design method built on a division of labor: an MLLM agent decides what to build and how it will be used, while prescribed, non-overridable joint and physics procedures, whose physical m…",
    "au": [
-    "Runjia Qian",
-    "Yunhan Zhou",
-    "Fan Wu",
-    "Jiaxing Li"
+    "Yilin Liu",
+    "Niladri Shekhar Dutt",
+    "Changjian Li",
+    "Niloy Mitra"
    ],
-   "nau": 23,
+   "nau": 4,
+   "up": 2,
+   "cm": 1,
+   "pub": "2026-12-05",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://yilinliu77.github.io/WoodCrafter/",
+   "kw": [],
+   "cats": [
+    "vision",
+    "agent",
+    "3d"
+   ]
+  },
+  {
+   "id": "2612.27258",
+   "day": "2026-12-18",
+   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+   "sum": "Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs.",
+   "aisum": true,
+   "abs": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an alternative condition that specifies what should appear in place of the IP. Prompt rewriting and anchor-based concept erasure provide such a condition, but rewriting often leaves the IP on attribute-based…",
+   "au": [
+    "Akio Hayakawa",
+    "Masato Ishii",
+    "Takashi Shibuya",
+    "Yuki Mitsufuji"
+   ],
+   "nau": 4,
+   "up": 1,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/SonyResearch/Understudy",
+   "ghs": 0,
+   "proj": "https://ahykw.github.io/understudy/",
+   "kw": [
+    "text-to-image models",
+    "training-free method",
+    "saturated prompts",
+    "named prompts",
+    "attribute-based prompts",
+    "prompt rewriting"
+   ],
+   "cats": [
+    "infra",
+    "vision"
+   ]
+  },
+  {
+   "id": "2612.27478",
+   "day": "2026-12-18",
+   "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+   "sum": "PixelPrism decouples high-resolution pixel diffusion generation into a frozen low-resolution coarse branch that previews semantic structure and a lightweight high-resolution prism branch that adds fine detail via closed-form timestep matching, enabling faster and preview-consistent sampling.",
+   "aisum": true,
+   "abs": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this inefficiency is more severe in practice, as a user may try several prompts and seeds but intend to keep only the most desirable image. Existing solutions either use larger image patches, which lose fine detail, or upsample a low-resolution sample in a separate stage, which changes the desired content or adds little detail. We observe that pixel space allows high-resolution generation to be decoupled across resolutions. Accordingly, we present PixelPrism, a unified denoising framework with two branches.…",
+   "au": [
+    "Lehan Yang",
+    "Haitian Zheng",
+    "Zhifei Zhang",
+    "Daniel Lin"
+   ],
+   "nau": 8,
+   "up": 1,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/Hansxsourse/PixelPrism",
+   "ghs": 0,
+   "proj": "https://bio.lehanyang.info/PixelPrism/",
+   "kw": [
+    "pixel diffusion models",
+    "text-to-image generators",
+    "high pixel-level fidelity",
+    "high-resolution generation",
+    "pixel space",
+    "unified denoising framework"
+   ],
+   "cats": [
+    "vision"
+   ]
+  },
+  {
+   "id": "2612.28238",
+   "day": "2026-12-18",
+   "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+   "sum": "Depth-MOPD improves multi-teacher on-policy distillation by fusing intermediate predictions and dynamically selecting high-loss layers, yielding better specialist fusion and recovery with less training compute.",
+   "aisum": true,
+   "abs": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from their shared base model at intermediate layers, where large teacher-student gaps persist under output-only distillation. We propose Depth-MOPD to realize a fusion of minds across depth: along student trajectories, it fuses specialists' intermediate predictions weighted by alignment with the student's needs and uses the resulting losses to dynamically select high-loss layers online. Across two model families and three sca…",
+   "au": [
+    "Runyang You",
+    "Zhiyuan Liu",
+    "Juntao Cheng",
+    "Tiezheng Yu"
+   ],
+   "nau": 6,
    "up": 1,
    "cm": 1,
    "pub": "2026-12-17",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://unia0735.github.io/roboforcing/",
-   "kw": [],
+   "gh": "https://github.com/ModalityDance/Depth-MOPD",
+   "ghs": 0,
+   "proj": "",
+   "kw": [
+    "multi-teacher on-policy distillation",
+    "MOPD",
+    "reinforcement learning",
+    "RL specialists",
+    "student model",
+    "output-only distillation"
+   ],
    "cats": [
-    "video",
-    "3d"
+    "other"
    ]
   },
   {
@@ -574,6 +835,125 @@
    ]
   },
   {
+   "id": "2612.14378",
+   "day": "2026-12-18",
+   "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+   "sum": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training.",
+   "aisum": false,
+   "abs": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks. We segment a public 300-hour teleoperation dataset of two 22-DoF tactile hands at changes in hand-object contact into contact snippets, short segments in which a hand grasps,…",
+   "au": [
+    "Jingliang Li",
+    "Daoyuan Zhu",
+    "Jindou Jia",
+    "Jiahua Dong"
+   ],
+   "nau": 8,
+   "up": 1,
+   "cm": 1,
+   "pub": "2026-12-09",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://jingliangli.com/DaP/",
+   "kw": [],
+   "cats": [
+    "data",
+    "agent",
+    "code"
+   ]
+  },
+  {
+   "id": "2612.26210",
+   "day": "2026-12-18",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "sum": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views.",
+   "aisum": false,
+   "abs": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them…",
+   "au": [
+    "Yiming Zhang",
+    "Yixiang Hu",
+    "Peijun Dong",
+    "Shaofeng Zhang"
+   ],
+   "nau": 8,
+   "up": 0,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/Visionary-Laboratory/SceneCompiler",
+   "ghs": null,
+   "proj": "https://visionary-laboratory.github.io/SceneCompiler/",
+   "kw": [],
+   "cats": [
+    "code",
+    "video",
+    "3d"
+   ]
+  },
+  {
+   "id": "2612.28819",
+   "day": "2026-12-18",
+   "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+   "sum": "A geometric decomposition of latent reasoning chains based on singular value decomposition improves distillation-based latent reasoning by aligning principal directions and expanding orthogonal subspaces, yielding better difficult mathematical reasoning.",
+   "aisum": true,
+   "abs": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two g…",
+   "au": [
+    "Ziwen Zhao",
+    "Haowei He",
+    "Shuangyong Song",
+    "Menglin Yang"
+   ],
+   "nau": 4,
+   "up": 0,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/Newiz430/Geometric-Decomposition",
+   "ghs": null,
+   "proj": "https://newiz430.github.io/Geometric-Decomposition",
+   "kw": [
+    "latent chain-of-thought reasoning",
+    "LLMs",
+    "continuous latent states",
+    "language CoT tokens",
+    "outcome-rewarding objectives",
+    "latent reasoning"
+   ],
+   "cats": [
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.29130",
+   "day": "2026-12-18",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "sum": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
+   "aisum": true,
+   "abs": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: period…",
+   "au": [
+    "Israel Ben David",
+    "Noam Issachar",
+    "Matan Levy",
+    "Dani Lischinski"
+   ],
+   "nau": 4,
+   "up": 0,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/IsraelBenDavid/StereoGraft",
+   "ghs": null,
+   "proj": "https://www.ibendavid.com/stereograft/",
+   "kw": [
+    "training-free method",
+    "frozen text-to-video models",
+    "stereo video generation",
+    "depth estimation",
+    "intermediate video predictions",
+    "sampling trajectory"
+   ],
+   "cats": [
+    "video",
+    "infra"
+   ]
+  },
+  {
    "id": "2612.24627",
    "day": "2026-12-18",
    "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
@@ -626,34 +1006,7 @@
    "cats": [
     "agent"
    ]
-  },
-  {
-   "id": "2612.14378",
-   "day": "2026-12-18",
-   "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
-   "sum": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training.",
-   "aisum": false,
-   "abs": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks. We segment a public 300-hour teleoperation dataset of two 22-DoF tactile hands at changes in hand-object contact into contact snippets, short segments in which a hand grasps,…",
-   "au": [
-    "Jingliang Li",
-    "Daoyuan Zhu",
-    "Jindou Jia",
-    "Jiahua Dong"
-   ],
-   "nau": 8,
-   "up": 0,
-   "cm": 1,
-   "pub": "2026-12-09",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://jingliangli.com/DaP/",
-   "kw": [],
-   "cats": [
-    "data",
-    "agent",
-    "code"
-   ]
   }
  ],
- "updated": "2026-12-18T15:36+09:00"
+ "updated": "2026-12-18T16:52+09:00"
 }
