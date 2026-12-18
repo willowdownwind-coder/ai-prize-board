@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 模型排行</title>
+<meta name="description" content="AI 大模型能力排行、API 价格、任务成本和速度，一页看全。数据来自 Artificial Analysis、OpenRouter 和 LMArena，每天自动更新。中文、日本語、English。">
+<meta name="claude:search" content="A trilingual (Chinese, Japanese, English) daily-updated board of AI language models: Artificial Analysis Intelligence Index, LMArena (Arena) leaderboard scores by category, API prices per million tokens, cost of a sample task, and output speed and latency where available. Part of AI Tech Daily (AI黑科技日榜).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#d8d8d4,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600;--hiInk:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header.band{padding-block:16px;border-bottom:1px solid var(--line)}
+header .in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.langs{display:flex;gap:4px}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.langs button{font-size:15px;min-height:44px;min-width:52px;padding:0 12px;border:1px solid var(--line);background:transparent}
+.langs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.hero{background:var(--plane)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+.lede{margin:0 0 18px;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats b{display:block;font-size:30px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
+.next{background:var(--bg);border:1px solid var(--line);padding:20px}
+.next .k{font-size:14px;color:var(--mute);margin:0}
+.next .big{font-size:clamp(56px,9vw,96px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
+.next .big span{font-size:.3em;font-weight:500;letter-spacing:0;margin-left:6px}
+.next .nm{font-weight:700;font-size:19px;margin:0;line-height:1.3}
+.next .pz{margin:6px 0 0;color:var(--mute)}
+.hl{background:var(--hi);color:var(--hiInk);padding:0 .2em}
+.controls{display:grid;gap:10px;padding-block:18px;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;border-radius:22px}
+#q,#sort{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#q{flex:1 1 220px;max-width:380px}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--ink)}
+.count{font-size:14px;color:var(--mute);margin:16px 0 0}
+ol{list-style:none;margin:0;padding:0}
+li.c{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) minmax(0,14em);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.c{grid-template-columns:minmax(0,1fr)}}
+.d .n{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.d .n.hot{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.d .u{font-size:14px;color:var(--mute)}
+.d .dt{font-size:14px;margin-top:4px}
+.bar{height:6px;background:var(--plane);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.t h2{font-size:19px;line-height:1.3;margin:0 0 2px}
+.t h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.t .org{font-size:14px;color:var(--mute);margin:0 0 6px}
+.t p{margin:3px 0;font-size:15px}
+.t .lbl{color:var(--mute)}
+.t .mt{border:0;background:none;padding:4px 0;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.t .more{font-size:14px;color:var(--mute)}
+.t .more a{color:inherit}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px}
+.p .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.p small{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.4}
+.empty,.load{padding:40px 0;color:var(--mute)}
+.pager{display:flex;justify-content:center;padding:24px 0}
+.pager button{min-height:44px;padding:0 22px;border:1px solid var(--line);background:transparent;font-size:15px}
+.warn{font-size:14px;color:var(--mute);margin:16px 0 0}
+footer{border-top:1px solid var(--line)}
+footer h3{font-size:17px;margin:0 0 10px}
+footer ul{margin:0;padding-left:1.2em}
+footer li{margin:4px 0}
+footer a{color:inherit}
+
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+.nav a[aria-current=page]{border-bottom-color:var(--hi);font-weight:700}
+.hd-r{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9em);gap:6px 20px;padding:18px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.k{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}li.k .m{grid-column:2}}
+.rk{font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.rk.top{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.k h2{font-size:18px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.k h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.k p{margin:3px 0;font-size:15px}
+.k .sub{font-size:14px;color:var(--mute)}
+.k .sub a{color:inherit}
+.m .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.m small{display:block;font-size:14px;color:var(--mute);margin-top:2px;line-height:1.4}
+#day{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#cats button small,#tabs button small{opacity:.7}
+.promo{background:var(--bg);border:1px solid var(--line);padding:20px;color:inherit;text-decoration:none;display:block}
+.promo .k2{font-size:14px;color:var(--mute);margin:0}
+.promo .big{font-size:clamp(48px,8vw,80px);font-weight:700;line-height:1;margin:6px 0 4px;letter-spacing:-.03em}
+.promo .big span{font-size:.3em;font-weight:500;letter-spacing:0;margin-left:6px}
+.promo .nm{font-weight:700;font-size:17px;margin:0;line-height:1.35}
+.promo .go{display:inline-block;margin-top:12px;background:var(--hi);color:var(--hiInk);font-weight:700;padding:6px 12px}
+#sort,#lang,#lic{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+#inds button{min-height:44px}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#inds button small,#cats button small{opacity:.7}
+li.k .m{text-align:right}
+@media(max-width:760px){li.k .m{text-align:left}}
+.fav{min-width:44px;min-height:44px;font-size:24px;line-height:1;border:1px solid var(--line);background:transparent;padding:0}
+.fav[aria-pressed=true]{background:var(--hi);color:var(--hiInk);border-color:var(--hiInk)}
+.bd{font-size:12px;font-weight:700;background:var(--hi);color:var(--hiInk);padding:1px 6px;vertical-align:middle;white-space:nowrap}
+.ib{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+.ib li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--plane)}
+.ib button{border:0;background:none;padding:0;min-height:40px;font-size:15px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.ib b{font-size:20px}
+
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-top:8px}
+.tabs button{font-size:16px;min-height:48px;padding:0 18px;border:0;border-bottom:4px solid transparent;background:none}
+.tabs button[aria-selected=true]{border-bottom-color:var(--hi);font-weight:700}
+.num{font:inherit;font-size:16px;min-height:44px;width:8.5em;padding:0 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.calc{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:15px}
+.calc label{display:flex;gap:6px;align-items:center}
+#prov,#board{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+.tw{overflow-x:auto;margin-top:12px;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 10px;border-bottom:1px solid var(--plane);text-align:right;vertical-align:top;white-space:nowrap}
+th{font-size:13px;font-weight:700;color:var(--mute);position:sticky;top:0;background:var(--bg)}
+th button{display:inline-block;border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline dotted;text-underline-offset:3px;min-height:32px;text-align:right}
+th[aria-sort] button{color:var(--ink)}
+td.m,th.m{text-align:left;white-space:normal;min-width:13em}
+td.m b{font-size:16px}
+td.m .s{display:block;font-size:13px;color:var(--mute)}
+.s2{display:block;font-size:12px;color:var(--mute);font-weight:400}
+td.rk2{font-weight:700;font-size:18px;text-align:left}
+td.rk2.top span{background:var(--hi);color:var(--hiInk);padding:0 .15em}
+.big2{font-size:18px;font-weight:700}
+.na{color:var(--mute)}
+.tg{font-size:11px;border:1px solid var(--line);padding:0 5px;border-radius:8px;margin-left:4px;white-space:nowrap;font-weight:400}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0;max-width:80ch}
+.top3{list-style:none;margin:8px 0 0;padding:0}
+.top3 li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--plane);padding:6px 0;font-size:16px}
+.top3 b{font-size:22px}
+</style>
+
+<!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
+<script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="brand" id="brand">AI 模型排行<small id="tag"></small></div>
+  <div class="hd-r">
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html"></a><a id="navMod" href="models.html" aria-current="page"></a><a id="navCon" href="contests.html"></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
+    </div>
+  </div>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <div>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="promo" id="topBox"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="in">
+  <div class="tabs" role="tablist"><button role="tab" id="tabAll" data-t="all"></button><button role="tab" id="tabArena" data-t="arena"></button></div>
+
+  <section id="pAll">
+    <div class="controls">
+      <div class="row">
+        <select id="sort" aria-label="Sort"></select>
+        <select id="prov" aria-label="Provider"></select>
+        <label class="tog"><input type="checkbox" id="scored" checked><span id="scoredL"></span></label>
+        <label class="tog"><input type="checkbox" id="openOnly"><span id="openL"></span></label>
+        <input id="q" type="search" autocomplete="off">
+      </div>
+      <div class="calc"><span id="calcL"></span>
+        <label><span id="inL"></span><input class="num" id="tin" type="number" min="0" step="1000" inputmode="numeric"></label>
+        <label><span id="outL"></span><input class="num" id="tout" type="number" min="0" step="500" inputmode="numeric"></label>
+      </div>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="tw"><table><thead id="th"></thead><tbody id="tb"><tr><td class="m">…</td></tr></tbody></table></div>
+    <div class="pager" id="pager" hidden><button id="moreBtn"></button></div>
+    <p class="note" id="noteAll"></p>
+  </section>
+
+  <section id="pArena" hidden>
+    <div class="controls"><div class="row">
+      <div class="chips" id="boards" role="group"></div>
+      <input id="q2" type="search" autocomplete="off">
+    </div></div>
+    <p class="count" id="count2"></p>
+    <div class="tw"><table><thead id="th2"></thead><tbody id="tb2"></tbody></table></div>
+    <div class="pager" id="pager2" hidden><button id="moreBtn2"></button></div>
+    <p class="note" id="noteArena"></p>
+  </section>
+  <p class="warn" id="warn"></p>
+</div></main>
+
+<footer class="band"><div class="in">
+  <h3 id="srcH"></h3>
+  <ul id="srcList"></ul>
+</div></footer>
+
+<script>
+{
+const T={
+ zh:{brand:'AI 模型排行',tag:'能力、价格、成本和速度一页看全',title:'AI 模型排行｜大模型能力排名·API 价格·任务成本·速度（每日更新）',nav:['黑科技日榜','开源项目发现','模型排行','AI比赛'],
+  h1:'哪个模型更聪明、更便宜、更快',lede:'把 Artificial Analysis 的智能指数、LMArena 的用户盲测排名和各模型的 API 价格放在一张表里，每天自动更新。可以按能力、价格、成本或速度排序，也能输入自己的用量算出每次任务大概花多少钱。',
+  stM:'个模型',stS:'个有智能指数',stA:'LMArena 文本榜发布',upd:'更新',topK:'智能指数前三（Artificial Analysis）',
+  tabAll:'综合排行',tabArena:'LMArena 竞技场',
+  sort:{ii:'按智能指数',ar:'按 LMArena 文本分',cheap:'按任务成本（便宜在前）',pout:'按输出价格（便宜在前）',value:'按性价比（智能指数÷任务成本）',tps:'按输出速度',ttft:'按首字延迟（快在前）',cost:'按 AA 整套测试成本（便宜在前）',date:'按发布时间（新在前）'},
+  provAll:'全部厂商',scoredL:'只看有智能指数的',openL:'只看开放权重',q:'搜索模型或厂商',
+  calcL:'示例任务：',inL:'输入',outL:'输出 tokens',
+  count:n=>`共 ${n} 个模型`,none:'没有符合条件的模型',more:'显示更多',
+  col:{rk:'#',m:'模型',ii:'智能指数',ar:'LMArena 文本分',pin:'输入价',pout:'输出价',task:'示例任务成本',cost:'AA 整套测试成本',tps:'输出速度',ttft:'首字延迟'},
+  unit:{pm:'美元/百万 tokens',tps:'tokens/秒',s:'秒'},ctx:'上下文',open:'开放权重',viaOR:'价格：OpenRouter',viaAA:'价格：AA',rank:'第',rankS:'名',
+  noteAll:d=>`智能指数是 Artificial Analysis 用多项考试算出的综合分（越高越强）。价格单位是每百万 tokens 的美元价；“示例任务成本”是按你上面填的输入、输出 tokens 用这个价格算出来的，不是实测。${d.aa?'“AA 整套测试成本”是 Artificial Analysis 实际跑完它整套智能指数测试花的钱，速度和首字延迟也是它测的。':'输出速度、首字延迟和 AA 整套测试成本需要 Artificial Analysis 的数据接口，暂无数据。'}LMArena 分数按模型名自动对应，名字对不上的显示为 —。`,
+  boards:{text:'文本总榜',coding:'编程',math:'数学',hard:'难题',creative:'创意写作',chinese:'中文',japanese:'日语',webdev:'网页开发',vision:'看图'},
+  col2:{rk:'排名',m:'模型',org:'厂商',sc:'分数',ci:'95% 区间',v:'投票数',lic:'许可'},
+  q2:'搜索模型',count2:(n,d)=>`${n} 个模型 · 榜单发布于 ${d}`,
+  noteArena:'LMArena 让真实用户同时看两个匿名模型的回答并投票，分数（Bradley-Terry 评分）越高越受欢迎。文本类榜单使用“风格控制”版本，排名以数据集给出的为准；分数接近、区间重叠的模型其实差不多。',
+  warn:'数据由程序每天自动从各来源抓取并原样显示，可能有延迟或对应错误；价格以各厂商官网为准。本页不代表推荐。',
+  srcH:'数据来源',src:{aa:'智能指数：Artificial Analysis',aaVia:'（经 OpenRouter 获取）',or:'API 价格：OpenRouter 模型列表',arena:'竞技场排名：LMArena 官方数据集（CC BY 4.0）',aaApi:'速度与测试成本：Artificial Analysis 数据接口'},
+  load:'正在读取…',fail:'数据读取失败，请稍后刷新。'},
+ ja:{brand:'AIモデルランキング',tag:'性能・価格・コスト・速度をひと目で',title:'AIモデルランキング｜LLMの性能順位・API価格・タスクコスト・速度（毎日更新）',nav:['テック日報','オープンソース発見','モデルランキング','AIコンテスト'],
+  h1:'どのモデルが賢くて、安くて、速いか',lede:'Artificial Analysis の知能指数、LMArena のブラインド投票ランキング、各モデルの API 価格を一つの表にまとめ、毎日自動で更新しています。性能・価格・コスト・速度で並べ替えられ、自分の使用量を入れれば 1 回のタスクのおおよその料金も計算できます。',
+  stM:'モデル',stS:'に知能指数あり',stA:'LMArena テキスト公開日',upd:'更新',topK:'知能指数トップ3（Artificial Analysis）',
+  tabAll:'総合ランキング',tabArena:'LMArena アリーナ',
+  sort:{ii:'知能指数順',ar:'LMArena テキストスコア順',cheap:'タスクコストが安い順',pout:'出力価格が安い順',value:'コスパ順（知能指数÷タスクコスト）',tps:'出力速度順',ttft:'最初の応答が速い順',cost:'AA テスト一式コストが安い順',date:'公開が新しい順'},
+  provAll:'すべての提供元',scoredL:'知能指数ありのみ',openL:'オープンウェイトのみ',q:'モデル・提供元を検索',
+  calcL:'例のタスク：',inL:'入力',outL:'出力トークン',
+  count:n=>`${n} モデル`,none:'条件に合うモデルはありません',more:'もっと見る',
+  col:{rk:'#',m:'モデル',ii:'知能指数',ar:'LMArena テキスト',pin:'入力価格',pout:'出力価格',task:'例のタスクのコスト',cost:'AA テスト一式コスト',tps:'出力速度',ttft:'最初の応答'},
+  unit:{pm:'ドル／100万トークン',tps:'トークン／秒',s:'秒'},ctx:'コンテキスト',open:'オープンウェイト',viaOR:'価格：OpenRouter',viaAA:'価格：AA',rank:'',rankS:'位',
+  noteAll:d=>`知能指数は Artificial Analysis が複数の試験から算出した総合スコア（高いほど強い）です。価格は 100 万トークンあたりの米ドル。「例のタスクのコスト」は上で入力したトークン数とこの価格から計算した目安で、実測ではありません。${d.aa?'「AA テスト一式コスト」は Artificial Analysis が知能指数のテスト一式を実際に走らせた費用で、速度と最初の応答までの時間も同社の計測です。':'出力速度・最初の応答までの時間・AA テスト一式コストは Artificial Analysis のデータ API が必要なため、まだ表示できません。'}LMArena のスコアはモデル名で自動的に対応づけており、一致しないものは — です。`,
+  boards:{text:'テキスト総合',coding:'コーディング',math:'数学',hard:'難問',creative:'創作',chinese:'中国語',japanese:'日本語',webdev:'Web開発',vision:'画像理解'},
+  col2:{rk:'順位',m:'モデル',org:'提供元',sc:'スコア',ci:'95%区間',v:'投票数',lic:'ライセンス'},
+  q2:'モデルを検索',count2:(n,d)=>`${n} モデル · ${d} 公開のランキング`,
+  noteArena:'LMArena は実際のユーザーが匿名の2モデルの回答を見比べて投票する仕組みで、スコア（Bradley-Terry 評価）が高いほど好まれています。テキスト系はスタイル補正版で、順位はデータセットの値をそのまま表示しています。スコアが近く区間が重なるモデルはほぼ同等です。',
+  warn:'各出典のデータをプログラムで毎日自動取得してそのまま表示しています。遅れや対応づけの誤りがあり得ます。価格は各社公式サイトが正です。推薦ではありません。',
+  srcH:'データの出典',src:{aa:'知能指数：Artificial Analysis',aaVia:'（OpenRouter 経由で取得）',or:'API 価格：OpenRouter モデル一覧',arena:'アリーナ順位：LMArena 公式データセット（CC BY 4.0）',aaApi:'速度とテストコスト：Artificial Analysis データ API'},
+  load:'読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。'},
+ en:{brand:'AI Model Board',tag:'Intelligence, price, cost and speed in one place',title:'AI Model Board — LLM intelligence ranking, API prices, task cost and speed (daily)',nav:['Tech Daily','Open-Source Finder','Model Board','AI Contests'],
+  h1:'Which model is smartest, cheapest and fastest',lede:'The Artificial Analysis Intelligence Index, LMArena\'s blind-vote rankings and each model\'s API prices in one table, updated every day. Sort by intelligence, price, cost or speed, and enter your own token counts to see roughly what one task costs.',
+  stM:'models',stS:'with an Intelligence Index',stA:'LMArena text board published',upd:'Updated',topK:'Top 3 by Intelligence Index (Artificial Analysis)',
+  tabAll:'Overall',tabArena:'LMArena',
+  sort:{ii:'Intelligence Index',ar:'LMArena text score',cheap:'Task cost (cheapest first)',pout:'Output price (cheapest first)',value:'Value (index ÷ task cost)',tps:'Output speed',ttft:'Time to first token (fastest first)',cost:'AA test-suite cost (cheapest first)',date:'Newest first'},
+  provAll:'All providers',scoredL:'Only with an Intelligence Index',openL:'Open weights only',q:'Search model or provider',
+  calcL:'Sample task:',inL:'input',outL:'output tokens',
+  count:n=>`${n} models`,none:'Nothing matches',more:'Show more',
+  col:{rk:'#',m:'Model',ii:'Intelligence',ar:'LMArena text',pin:'Input',pout:'Output',task:'Sample task cost',cost:'AA test-suite cost',tps:'Output speed',ttft:'First token'},
+  unit:{pm:'USD / 1M tokens',tps:'tokens/s',s:'s'},ctx:'context',open:'open weights',viaOR:'price: OpenRouter',viaAA:'price: AA',rank:'#',rankS:'',
+  noteAll:d=>`The Intelligence Index is Artificial Analysis's composite score over several evaluations (higher is stronger). Prices are US dollars per million tokens. "Sample task cost" is worked out from these prices and the token counts you enter above; it is not measured. ${d.aa?'"AA test-suite cost" is what Artificial Analysis actually spent running its full Intelligence Index, and speed and first-token time are its measurements too.':'Output speed, first-token time and AA test-suite cost need the Artificial Analysis data API and are not available yet.'} LMArena scores are matched by model name; models whose names don\'t match show —.`,
+  boards:{text:'Text overall',coding:'Coding',math:'Math',hard:'Hard prompts',creative:'Creative writing',chinese:'Chinese',japanese:'Japanese',webdev:'WebDev',vision:'Vision'},
+  col2:{rk:'Rank',m:'Model',org:'Provider',sc:'Score',ci:'95% CI',v:'Votes',lic:'Licence'},
+  q2:'Search model',count2:(n,d)=>`${n} models · board published ${d}`,
+  noteArena:'On LMArena real users compare two anonymous models\' answers and vote; a higher score (Bradley-Terry rating) means people preferred it more. Text boards use the style-controlled version, and ranks are shown as the dataset gives them. Models with close scores and overlapping intervals are roughly tied.',
+  warn:'Collected automatically every day and shown as each source gives it; figures can lag and name matching can be wrong. Providers\' own sites have the final prices. Not an endorsement.',
+  srcH:'Data from',src:{aa:'Intelligence Index: Artificial Analysis',aaVia:' (via OpenRouter)',or:'API prices: OpenRouter models list',arena:'Arena rankings: LMArena leaderboard dataset (CC BY 4.0)',aaApi:'Speed and test cost: Artificial Analysis data API'},
+  load:'Loading…',fail:'Could not load the data. Please refresh later.'}
+};
+const NAVH=['./','oss.html','models.html','contests.html'],NAVID=['navTech','navOss','navMod','navCon'];
+const SORTS=['ii','ar','cheap','value','pout','tps','ttft','cost','date'],AAS=['tps','ttft','cost'],BOARDS=['text','coding','math','hard','creative','chinese','japanese','webdev','vision'];
+const PAGE=60;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const qp=new URLSearchParams(location.search);
+const st={lang:'zh',tab:qp.get('tab')==='arena'?'arena':'all',sort:SORTS.includes(qp.get('sort'))?qp.get('sort'):'ii',prov:'',scored:qp.get('all')!=='1',open:false,q:'',
+ tin:+(store.get('apb-mod-in')||10000),tout:+(store.get('apb-mod-out')||2000),shown:PAGE,board:BOARDS.includes(qp.get('board'))?qp.get('board'):'text',q2:'',shown2:PAGE};
+let D=null,FAILED=false,HASAA=false;
+const LOC={zh:'zh-CN',ja:'ja-JP',en:'en-US'};
+const fmt=(v,L,d=0)=>v==null?'':Number(v).toLocaleString(LOC[L],{maximumFractionDigits:d,minimumFractionDigits:0});
+const usd=v=>{if(v==null)return'';const a=Math.abs(v);return'$'+(a===0?'0':a<0.001?v.toPrecision(2):a<1?v.toFixed(a<0.01?4:3):a<100?v.toFixed(2):Math.round(v).toLocaleString('en-US'))};
+const taskCost=r=>r.pin==null||r.pout==null?null:(r.pin*st.tin+r.pout*st.tout)/1e6;
+const NA='<span class="na">—</span>';
+function pickLang(){
+ const h=location.hash.slice(1);if(T[h])return h;
+ const s=store.get('apb-lang');if(T[s])return s;
+ for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
+ return'en';
+}
+function syncUrl(){
+ const p=new URLSearchParams();if(st.tab!=='all')p.set('tab',st.tab);if(st.sort!=='ii')p.set('sort',st.sort);if(!st.scored)p.set('all','1');if(st.tab==='arena'&&st.board!=='text')p.set('board',st.board);
+ history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang);
+}
+// sort keys: [value, higher-is-better]
+const KEY={ii:r=>[r.ii,1],ar:r=>[r.ar,1],cheap:r=>[taskCost(r),0],pout:r=>[r.pout,0],value:r=>{const c=taskCost(r);return[r.ii!=null&&c>0?r.ii/c:null,1]},
+ tps:r=>[r.tps,1],ttft:r=>[r.ttft,0],cost:r=>[r.cost,0],date:r=>[r.date?Date.parse(r.date):null,1]};
+function rows(){
+ if(!D)return[];
+ const q=st.q.trim().toLowerCase();
+ const r=D.rows.filter(m=>(!st.scored||m.ii!=null)&&(!st.open||m.open)&&(!st.prov||m.org===st.prov)&&(!q||`${m.name} ${m.org} ${m.or||''} ${m.aa||''}`.toLowerCase().includes(q)));
+ const f=KEY[st.sort];
+ return r.map(m=>[m,f(m)]).sort((a,b)=>{const[x,hx]=a[1],[y]=b[1];if(x==null&&y==null)return(b[0].ii??-1)-(a[0].ii??-1);if(x==null)return 1;if(y==null)return-1;return hx?y-x:x-y}).map(p=>p[0]);
+}
+function head(L){
+ const t=T[L],c=t.col,u=t.unit,sk={ii:'ii',ar:'ar',pout:'pout',task:'cheap',cost:'cost',tps:'tps',ttft:'ttft'};
+ const th=(k,label,sub,cls)=>{const s=sk[k];const lab=`${esc(label)}${sub?`<span class="s2">${esc(sub)}</span>`:''}`;
+  return`<th scope="col"${cls?` class="${cls}"`:''}${s&&st.sort===s?` aria-sort="${['cheap','pout','ttft','cost'].includes(s)?'ascending':'descending'}"`:''}>${s?`<button data-sort="${s}">${lab}</button>`:lab}</th>`};
+ $('th').innerHTML='<tr>'+th('rk',c.rk,'','m" style="min-width:0;text-align:left')+th('m',c.m,'','m')+th('ii',c.ii,'AA')+th('ar',c.ar,'')+th('pin',c.pin,u.pm)+th('pout',c.pout,u.pm)
+  +th('task',c.task,`${fmt(st.tin,L)} + ${fmt(st.tout,L)} tok`)+(HASAA?th('cost',c.cost,'USD')+th('tps',c.tps,u.tps)+th('ttft',c.ttft,u.s):'')+'</tr>';
+}
+function line(m,i,L){
+ const t=T[L],tc=taskCost(m),sub=[esc(m.org)];
+ if(m.date)sub.push(esc(m.date));
+ if(m.ctx)sub.push(`${esc(t.ctx)} ${fmt(m.ctx>=1e6?m.ctx/1e6:m.ctx/1e3,L,1)}${m.ctx>=1e6?'M':'K'}`);
+ const via=m.src==='or'?t.viaOR:t.viaAA;
+ const link=m.or?`https://openrouter.ai/${encodeURI(m.or)}`:m.aa?`https://artificialanalysis.ai/models/${encodeURIComponent(m.aa)}`:'';
+ return`<tr><td class="rk2${i<3&&st.sort==='ii'?' top':''}"><span>${i+1}</span></td>
+  <td class="m"><b>${link?`<a href="${esc(link)}" target="_blank" rel="noopener" style="color:inherit">${esc(m.name)}</a>`:esc(m.name)}</b>${m.open?`<span class="tg">${esc(t.open)}</span>`:''}<span class="s">${sub.join(' · ')}</span></td>
+  <td>${m.ii!=null?`<span class="big2">${fmt(m.ii,L,1)}</span>`:NA}</td>
+  <td>${m.ar!=null?`${fmt(m.ar,L)}<span class="s2">${esc(t.rank)}${m.arRk}${esc(t.rankS)}</span>`:NA}</td>
+  <td>${m.pin!=null?usd(m.pin):NA}</td>
+  <td>${m.pout!=null?usd(m.pout):NA}<span class="s2">${esc(via)}</span></td>
+  <td>${tc!=null?`<span class="big2">${usd(tc)}</span>`:NA}</td>
+  ${HASAA?`<td>${m.cost!=null?usd(m.cost):NA}</td>
+  <td>${m.tps!=null?fmt(m.tps,L,0):NA}</td>
+  <td>${m.ttft!=null?fmt(m.ttft,L,2):NA}</td>`:''}</tr>`;
+}
+function renderAll(L){
+ const t=T[L];
+ const provs={};for(const m of D.rows)if(!st.scored||m.ii!=null)provs[m.org]=(provs[m.org]||0)+1;
+ $('prov').innerHTML=`<option value="">${esc(t.provAll)}</option>`+Object.keys(provs).sort((a,b)=>provs[b]-provs[a]||a.localeCompare(b)).map(p=>`<option value="${esc(p)}"${st.prov===p?' selected':''}>${esc(p)} (${provs[p]})</option>`).join('');
+ head(L);
+ const r=rows();
+ $('count').textContent=t.count(r.length);
+ $('tb').innerHTML=r.length?r.slice(0,st.shown).map((m,i)=>line(m,i,L)).join(''):`<tr><td class="m" colspan="10">${esc(t.none)}</td></tr>`;
+ $('pager').hidden=r.length<=st.shown;
+ $('noteAll').textContent=t.noteAll({aa:!!(D.src&&D.src.aa)});
+}
+function renderArena(L){
+ const t=T[L],A=D.arena||{};
+ $('boards').innerHTML=BOARDS.filter(b=>A[b]).map(b=>`<button data-b="${b}" aria-pressed="${st.board===b}">${esc(t.boards[b])} <small>${A[b].rows.length}</small></button>`).join('');
+ const B=A[st.board]||{rows:[]},c=t.col2,q=st.q2.trim().toLowerCase();
+ const r=B.rows.filter(x=>!q||`${x[1]} ${x[2]}`.toLowerCase().includes(q));
+ $('th2').innerHTML=`<tr><th scope="col" class="m" style="min-width:0;text-align:left">${esc(c.rk)}</th><th scope="col" class="m">${esc(c.m)}</th><th scope="col">${esc(c.sc)}</th><th scope="col">${esc(c.ci)}</th><th scope="col">${esc(c.v)}</th><th scope="col" class="m" style="min-width:0">${esc(c.lic)}</th></tr>`;
+ $('count2').textContent=t.count2(r.length,B.date||'?');
+ $('tb2').innerHTML=r.slice(0,st.shown2).map(x=>`<tr><td class="rk2${x[0]<=3?' top':''}"><span>${x[0]??''}</span></td><td class="m"><b>${esc(x[1])}</b><span class="s">${esc(x[2])}</span></td>
+  <td><span class="big2">${fmt(x[4],L)}</span></td><td>${x[5]!=null&&x[6]!=null?`${fmt(x[5],L)}–${fmt(x[6],L)}`:NA}</td><td>${fmt(x[7],L)}</td><td class="m" style="min-width:0">${esc(x[3]||'')}</td></tr>`).join('');
+ $('pager2').hidden=r.length<=st.shown2;
+ $('noteArena').textContent=t.noteArena;
+}
+function render(){
+ const L=st.lang,t=T[L];
+ document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
+ $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
+ NAVID.forEach((id,i)=>{$(id).textContent=t.nav[i];$(id).href=NAVH[i]+'#'+L});
+ $('h1').textContent=t.h1;$('lede').textContent=t.lede;
+ $('tabAll').textContent=t.tabAll;$('tabArena').textContent=t.tabArena;
+ $('tabAll').setAttribute('aria-selected',st.tab==='all');$('tabArena').setAttribute('aria-selected',st.tab==='arena');
+ $('pAll').hidden=st.tab!=='all';$('pArena').hidden=st.tab!=='arena';
+ $('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('q2').placeholder=t.q2;$('q2').setAttribute('aria-label',t.q2);
+ $('scoredL').textContent=t.scoredL;$('openL').textContent=t.openL;$('scored').checked=st.scored;$('openOnly').checked=st.open;
+ $('calcL').textContent=t.calcL;$('inL').textContent=t.inL;$('outL').textContent=t.outL;$('tin').value=st.tin;$('tout').value=st.tout;
+ $('moreBtn').textContent=t.more;$('moreBtn2').textContent=t.more;$('warn').textContent=t.warn;$('srcH').textContent=t.srcH;
+ for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
+ $('sort').innerHTML=SORTS.filter(k=>HASAA||!AAS.includes(k)).map(k=>`<option value="${k}"${st.sort===k?' selected':''}>${esc(t.sort[k])}</option>`).join('');
+ const S=D&&D.src||{},A=D&&D.arena||{};
+ const li=(h,txt,extra)=>`<li><a href="${h}" target="_blank" rel="noopener">${esc(txt)}</a>${extra?esc(extra):''}</li>`;
+ $('srcList').innerHTML=li('https://artificialanalysis.ai/',t.src.aa,t.src.aaVia+(S.or?` · ${S.or.date}`:''))
+  +(S.aa?li('https://artificialanalysis.ai/',t.src.aaApi,` · ${S.aa.date}`):'')
+  +li('https://openrouter.ai/models',t.src.or,S.or?` · ${S.or.date}`:'')
+  +li('https://lmarena.ai/leaderboard',t.src.arena,A.text&&A.text.date?` · ${A.text.date}`:'')
+  +`<li><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset" target="_blank" rel="noopener">lmarena-ai/leaderboard-dataset</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></li>`;
+ if(FAILED){$('tb').innerHTML=`<tr><td class="m">${esc(t.fail)}</td></tr>`;return}
+ if(!D){$('tb').innerHTML=`<tr><td class="m">${esc(t.load)}</td></tr>`;return}
+ const upd=(D.updated||'').slice(0,16).replace('T',' ');
+ const nS=D.rows.filter(m=>m.ii!=null).length;
+ $('stats').innerHTML=`<div><b>${fmt(D.rows.length,L)}</b>${esc(t.stM)}</div><div><b>${fmt(nS,L)}</b>${esc(t.stS)}</div>`
+  +(A.text&&A.text.date?`<div><b style="font-size:17px;margin-top:13px">${esc(A.text.date)}</b>${esc(t.stA)}</div>`:'')
+  +(upd?`<div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)} (JST)</div>`:'');
+ const top=D.rows.filter(m=>m.ii!=null).sort((a,b)=>b.ii-a.ii).slice(0,3);
+ $('topBox').innerHTML=`<p class="k2">${esc(t.topK)}</p><ol class="top3">${top.map(m=>`<li><span>${esc(m.name)}<span class="s2" style="display:block;font-size:13px;color:var(--mute)">${esc(m.org)}${m.pout!=null?` · ${usd(m.pin)} / ${usd(m.pout)}`:''}</span></span><b>${fmt(m.ii,L,1)}</b></li>`).join('')}</ol>`;
+ if(st.tab==='all')renderAll(L);else renderArena(L);
+}
+function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
+const reset=()=>{st.shown=PAGE;st.shown2=PAGE;syncUrl();render()};
+document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b){st.tab=b.dataset.t;reset()}});
+$('sort').addEventListener('change',e=>{st.sort=e.target.value;reset()});
+$('th').addEventListener('click',e=>{const b=e.target.closest('button[data-sort]');if(b){st.sort=b.dataset.sort;reset()}});
+$('prov').addEventListener('change',e=>{st.prov=e.target.value;reset()});
+$('scored').addEventListener('change',e=>{st.scored=e.target.checked;reset()});
+$('openOnly').addEventListener('change',e=>{st.open=e.target.checked;reset()});
+$('q').addEventListener('input',e=>{st.q=e.target.value;st.shown=PAGE;render()});
+$('q2').addEventListener('input',e=>{st.q2=e.target.value;st.shown2=PAGE;render()});
+for(const [id,k] of [['tin','tin'],['tout','tout']])$(id).addEventListener('change',e=>{const v=Math.max(0,Math.round(+e.target.value||0));st[k]=v;store.set(k==='tin'?'apb-mod-in':'apb-mod-out',v);render()});
+$('boards').addEventListener('click',e=>{const b=e.target.closest('button[data-b]');if(b){st.board=b.dataset.b;reset()}});
+$('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+$('moreBtn2').addEventListener('click',()=>{st.shown2+=PAGE;render()});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
+st.lang=pickLang();render();
+fetch('data/models.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;D.rows=D.rows||[];HASAA=D.rows.some(m=>m.tps!=null||m.cost!=null||m.ttft!=null);if(!HASAA&&AAS.includes(st.sort))st.sort='ii';render()}).catch(()=>{FAILED=true;render()});
+}
+</script>
+</body>
+</html>

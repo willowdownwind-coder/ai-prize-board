@@ -127,7 +127,7 @@ li.k .m{text-align:right}
 <header class="band"><div class="in">
   <div class="brand" id="brand">开源项目发现<small id="tag"></small></div>
   <div class="hd-r">
-    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html" aria-current="page"></a><a id="navCon" href="contests.html"></a></nav>
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html" aria-current="page"></a><a id="navMod" href="models.html"></a><a id="navCon" href="contests.html"></a></nav>
     <div class="langs" role="group" aria-label="Language">
       <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
     </div>
@@ -173,7 +173,7 @@ li.k .m{text-align:right}
 <script>
 {
 const T={
- zh:{brand:'开源项目发现',tag:'按行业和用途找好用的开源项目',title:'开源项目发现｜按行业和用途分类的 GitHub 开源项目库',nav:['黑科技日榜','开源项目发现','AI比赛'],
+ zh:{brand:'开源项目发现',tag:'按行业和用途找好用的开源项目',title:'开源项目发现｜按行业和用途分类的 GitHub 开源项目库',nav:['黑科技日榜','开源项目发现','AI比赛','模型排行'],
   h1:'按行业和用途，找能直接拿来用的开源项目',lede:'从 GitHub 按主题收集星数较多的开源项目，每天再把日榜上涨得快的新项目加进来，项目库会一直变大。可以按行业、用途、编程语言和许可证筛选，喜欢的点 ☆ 收藏（只存在这台设备上）。',
   stP:'个项目',stI:'个行业',stN:'个本周新加入',upd:'更新',indK:'各行业项目数',
   allInd:'全部行业',allUse:'全部用途',sort:{s:'按星数',p:'最近有更新',added:'最新加入',rise:'最近上日榜'},
@@ -182,7 +182,7 @@ const T={
   stars:'星',upd2:'最后更新',site:'官网',newB:'新加入',riseB:'上过日榜',fav:'收藏',unfav:'取消收藏',orig:'英文原文',
   warn:'项目库由程序根据 GitHub 公开数据自动整理，行业和用途分类按关键词判断，可能不准，也不代表推荐或安全担保。使用前请自行确认项目的来源、许可证和维护情况。',
   srcH:'数据来源',srcTech:'AI黑科技日榜（新项目来源）',load:'正在读取…',fail:'数据读取失败，请稍后刷新。'},
- ja:{brand:'オープンソース発見',tag:'業界・用途別に使えるオープンソースを探す',title:'オープンソース発見｜業界・用途別の GitHub オープンソースプロジェクト集',nav:['テック日報','オープンソース発見','AIコンテスト'],
+ ja:{brand:'オープンソース発見',tag:'業界・用途別に使えるオープンソースを探す',title:'オープンソース発見｜業界・用途別の GitHub オープンソースプロジェクト集',nav:['テック日報','オープンソース発見','AIコンテスト','モデルランキング'],
   h1:'業界と用途から、すぐ使えるオープンソースを探す',lede:'GitHub のトピックからスターの多いオープンソースプロジェクトを集め、毎日テック日報で伸びている新作も追加しているので、一覧はどんどん増えていきます。業界・用途・言語・ライセンスで絞り込め、気になるものは ☆ でお気に入りに（この端末にだけ保存）。',
   stP:'件のプロジェクト',stI:'業界',stN:'件が今週追加',upd:'更新',indK:'業界別のプロジェクト数',
   allInd:'すべての業界',allUse:'すべての用途',sort:{s:'スター数順',p:'最近更新された順',added:'追加が新しい順',rise:'最近日報に載った順'},
@@ -191,7 +191,7 @@ const T={
   stars:'スター',upd2:'最終更新',site:'公式サイト',newB:'新着',riseB:'日報掲載',fav:'お気に入りに追加',unfav:'お気に入りから外す',orig:'英語原文',
   warn:'GitHub の公開データからプログラムで自動作成した一覧です。業界・用途の分類はキーワードによる判定のため、誤りがあり得ます。推薦や安全性の保証ではありません。使う前に配布元・ライセンス・保守状況をご確認ください。',
   srcH:'データの出典',srcTech:'AIテック日報（新作の出典）',load:'読み込み中…',fail:'読み込みに失敗しました。時間をおいて再読み込みしてください。'},
- en:{brand:'Open-Source Finder',tag:'Useful open-source projects by industry and use',title:'Open-Source Finder — GitHub projects by industry and use',nav:['Tech Daily','Open-Source Finder','AI Contests'],
+ en:{brand:'Open-Source Finder',tag:'Useful open-source projects by industry and use',title:'Open-Source Finder — GitHub projects by industry and use',nav:['Tech Daily','Open-Source Finder','AI Contests','Model Board'],
   h1:'Find open-source projects you can use, by industry and by use',lede:'Well-starred projects collected from GitHub topics, plus the fast-rising new repositories from the daily list, so the catalog keeps growing. Filter by industry, use, language and licence, and tap ☆ to keep favorites (saved on this device only).',
   stP:'projects',stI:'industries',stN:'added this week',upd:'Updated',indK:'Projects per industry',
   allInd:'All industries',allUse:'All uses',sort:{s:'Most stars',p:'Recently updated',added:'Newest in catalog',rise:'Recently on the daily list'},
@@ -279,7 +279,7 @@ function render(){
  const L=st.lang,t=T[L],x=li(L);
  document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
  $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
- [['navTech','./'],['navOss','oss.html'],['navCon','contests.html']].forEach(([id,h],i)=>{$(id).textContent=t.nav[i];$(id).href=h+'#'+L});
+ [['navTech','./'],['navOss','oss.html'],['navCon','contests.html'],['navMod','models.html']].forEach(([id,h],i)=>{$(id).textContent=t.nav[i];$(id).href=h+'#'+L});
  $('srcTech').textContent=t.srcTech;$('srcTech').href='./#'+L;
  $('h1').textContent=t.h1;$('lede').textContent=t.lede;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('q').value=st.q;
  $('activeL').textContent=t.activeL;$('favL').textContent=t.favL(FAV.size);$('favOnly').checked=st.favOnly;

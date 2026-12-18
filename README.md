@@ -7,6 +7,7 @@ A trilingual daily list of new and rising open-source tools and AI projects, wit
 
 - `index.html` — the tech daily list: rising new GitHub repositories, trending Hugging Face apps and models, and Show HN launches; past days can be picked from a date menu.
 - `oss.html` — the open-source finder: a catalog of useful GitHub projects that keeps growing, by industry and by use.
+- `models.html` — the model board: AI models by Artificial Analysis Intelligence Index and LMArena score, with API prices, a sample-task cost calculator, and (with an Artificial Analysis key) output speed, first-token time and the cost of running the index.
 - `contests.html` — open AI contests sorted by deadline.
 - `posts.html` — ready-to-copy drafts for Xiaohongshu and X, built from the day's data (not linked from the site).
 
@@ -95,3 +96,13 @@ python3 -m http.server                  # then open http://localhost:8000
 - Without an API key, contest text is shown in its original language (the interface, categories, dates and prize amounts are still translated). Translations are machine translations; each card links back to the original text.
 - Press-release judgements come from a model and can be wrong; anything it marks as open is shown with the release as its source. At most 40 new releases are judged per run, so the first few runs work through the backlog.
 - Japanese coverage otherwise depends on koubo.jp's category pages (about the newest 50 per category).
+
+## Model board (`collector/models.py` -> `data/models.json`)
+
+Standard library only, runs daily in the workflow. Sources, each figure kept as given, with attribution on the page:
+- OpenRouter models API (public, no key): API prices per token, and each model's Artificial Analysis Intelligence Index.
+- LMArena leaderboard dataset on Hugging Face (`lmarena-ai/leaderboard-dataset`, CC BY 4.0), read through the datasets-server API: latest text (style control: overall, coding, math, hard prompts, creative writing, Chinese, Japanese), WebDev and vision boards.
+- Artificial Analysis free data API (optional): set the repository secret `ARTIFICIAL_ANALYSIS_API_KEY` (free account at artificialanalysis.ai). Adds output speed, time to first token and the cost of running the Intelligence Index. Free tier is 100 requests a day; a run uses a few.
+
+A source that fails keeps its previous figures (`data/models_raw.json`). LMArena scores are matched to models by a loose name key, so some models show none.
+
