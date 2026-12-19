@@ -2,33 +2,6 @@
  "date": "2026-12-18",
  "papers": [
   {
-   "id": "2612.23279",
-   "day": "2026-12-18",
-   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-   "sum": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
-   "aisum": false,
-   "abs": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and ev…",
-   "au": [
-    "Kirill Borodin",
-    "Maxim Maslov",
-    "Vasilii Kudryavtsev",
-    "German Berezin"
-   ],
-   "nau": 8,
-   "up": 332,
-   "cm": 2,
-   "pub": "2026-12-14",
-   "gh": "https://github.com/lab260ai/AASIST4",
-   "ghs": 0,
-   "proj": "https://bitmanagerai-speech-lab.github.io/aasist4_release/",
-   "kw": [],
-   "cats": [
-    "audio",
-    "vision",
-    "data"
-   ]
-  },
-  {
    "id": "2612.28817",
    "day": "2026-12-18",
    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
@@ -42,16 +15,43 @@
     "Yixing Ma"
    ],
    "nau": 21,
-   "up": 69,
-   "cm": 1,
+   "up": 82,
+   "cm": 2,
    "pub": "2026-12-17",
    "gh": "https://github.com/Tulirous/ARC-AGI-3D",
-   "ghs": 2,
+   "ghs": 5,
    "proj": "https://www.cardinal-agi.com/benchmark/arc-agi-3d",
    "kw": [],
    "cats": [
     "3d",
     "agent"
+   ]
+  },
+  {
+   "id": "2612.23279",
+   "day": "2026-12-18",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "sum": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
+   "aisum": false,
+   "abs": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and ev…",
+   "au": [
+    "Kirill Borodin",
+    "Maxim Maslov",
+    "Vasilii Kudryavtsev",
+    "German Berezin"
+   ],
+   "nau": 8,
+   "up": 76,
+   "cm": 4,
+   "pub": "2026-12-14",
+   "gh": "https://github.com/lab260ai/AASIST4",
+   "ghs": 6,
+   "proj": "https://bitmanagerai-speech-lab.github.io/aasist4_release/",
+   "kw": [],
+   "cats": [
+    "audio",
+    "vision",
+    "data"
    ]
   },
   {
@@ -68,11 +68,11 @@
     "Zhuoyu Wu"
    ],
    "nau": 10,
-   "up": 61,
-   "cm": 1,
+   "up": 65,
+   "cm": 2,
    "pub": "2026-12-17",
    "gh": "https://github.com/DAGroup-PKU/ESPA",
-   "ghs": 20,
+   "ghs": 24,
    "proj": "https://dagroup-pku.github.io/ESPAxLUMI.github.io/",
    "kw": [
     "on-device inference",
@@ -102,17 +102,44 @@
     "Baiang Li"
    ],
    "nau": 17,
-   "up": 56,
-   "cm": 1,
+   "up": 58,
+   "cm": 2,
    "pub": "2026-12-17",
    "gh": "https://github.com/OpenEnvision/WorldAtlas",
-   "ghs": 175,
+   "ghs": 177,
    "proj": "https://openenvision.org/WorldAtlas",
    "kw": [],
    "cats": [
     "video",
     "vision",
     "3d"
+   ]
+  },
+  {
+   "id": "2612.25628",
+   "day": "2026-12-18",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "sum": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.",
+   "aisum": false,
+   "abs": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether ag…",
+   "au": [
+    "Renxiong Wang",
+    "Jingxuan Fan",
+    "Xueying Ding",
+    "Harish Adsule"
+   ],
+   "nau": 103,
+   "up": 51,
+   "cm": 2,
+   "pub": "2026-12-15",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://labs.scale.com/lab-first-exam",
+   "kw": [],
+   "cats": [
+    "agent",
+    "vision",
+    "data"
    ]
   },
   {
@@ -129,11 +156,11 @@
     "Tongmin Kim"
    ],
    "nau": 23,
-   "up": 47,
+   "up": 50,
    "cm": 2,
    "pub": "2026-12-16",
    "gh": "https://github.com/worv-ai/COOK-E",
-   "ghs": 17,
+   "ghs": 18,
    "proj": "https://worv-ai.github.io/COOK-E/",
    "kw": [],
    "cats": [
@@ -155,14 +182,41 @@
     "Shuangjie Fan"
    ],
    "nau": 18,
-   "up": 46,
+   "up": 49,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/LARK-AI-Lab/Recurva",
-   "ghs": 32,
+   "ghs": 43,
    "proj": "",
    "kw": [],
    "cats": [
+    "code"
+   ]
+  },
+  {
+   "id": "2612.29408",
+   "day": "2026-12-18",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "sum": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.",
+   "aisum": false,
+   "abs": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baselin…",
+   "au": [
+    "Hanoona Rasheed",
+    "Mohammed Irfan Kurpath",
+    "Mohamed Atef Abouelhadid",
+    "Ankan Deria"
+   ],
+   "nau": 15,
+   "up": 47,
+   "cm": 3,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/mbzuai-oryx/autocv-bench",
+   "ghs": 42,
+   "proj": "https://mbzuai-oryx.github.io/autocv-bench/",
+   "kw": [],
+   "cats": [
+    "agent",
+    "vision",
     "code"
    ]
   },
@@ -180,11 +234,11 @@
     "Xinchao Wang"
    ],
    "nau": 4,
-   "up": 40,
+   "up": 46,
    "cm": 2,
    "pub": "2026-12-17",
    "gh": "https://github.com/czg1225/PEAR-Go",
-   "ghs": 50,
+   "ghs": 58,
    "proj": "https://czg1225.github.io/PEAR-Go-Project-Page/",
    "kw": [
     "Robot-use agents (RUAs)",
@@ -214,70 +268,17 @@
     "Meng Wang"
    ],
    "nau": 4,
-   "up": 38,
+   "up": 42,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/CoderChen01/agentic-behavioral-perception",
-   "ghs": 5,
+   "ghs": 11,
    "proj": "https://junjie-chen.info/agentic-behavioral-perception/",
    "kw": [],
    "cats": [
     "agent",
     "vision",
     "video"
-   ]
-  },
-  {
-   "id": "2612.29408",
-   "day": "2026-12-18",
-   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-   "sum": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.",
-   "aisum": false,
-   "abs": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baselin…",
-   "au": [
-    "Hanoona Rasheed",
-    "Mohammed Irfan Kurpath",
-    "Mohamed Atef Abouelhadid",
-    "Ankan Deria"
-   ],
-   "nau": 15,
-   "up": 38,
-   "cm": 2,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/mbzuai-oryx/autocv-bench",
-   "ghs": 32,
-   "proj": "https://mbzuai-oryx.github.io/autocv-bench/",
-   "kw": [],
-   "cats": [
-    "agent",
-    "vision",
-    "code"
-   ]
-  },
-  {
-   "id": "2612.28590",
-   "day": "2026-12-18",
-   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-   "sum": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI.",
-   "aisum": false,
-   "abs": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoi…",
-   "au": [
-    "Runjia Qian",
-    "Yunhan Zhou",
-    "Fan Wu",
-    "Jiaxing Li"
-   ],
-   "nau": 23,
-   "up": 21,
-   "cm": 2,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/UNIA0735/roboforcing-code",
-   "ghs": 0,
-   "proj": "https://unia0735.github.io/roboforcing/",
-   "kw": [],
-   "cats": [
-    "video",
-    "3d"
    ]
   },
   {
@@ -294,11 +295,11 @@
     "Dani Lischinski"
    ],
    "nau": 4,
-   "up": 19,
+   "up": 22,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/IsraelBenDavid/StereoGraft",
-   "ghs": 16,
+   "ghs": 18,
    "proj": "https://www.ibendavid.com/stereograft/",
    "kw": [
     "training-free method",
@@ -311,6 +312,59 @@
    "cats": [
     "video",
     "infra"
+   ]
+  },
+  {
+   "id": "2612.28590",
+   "day": "2026-12-18",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "sum": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI.",
+   "aisum": false,
+   "abs": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoi…",
+   "au": [
+    "Runjia Qian",
+    "Yunhan Zhou",
+    "Fan Wu",
+    "Jiaxing Li"
+   ],
+   "nau": 23,
+   "up": 22,
+   "cm": 2,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/UNIA0735/roboforcing-code",
+   "ghs": 0,
+   "proj": "https://unia0735.github.io/roboforcing/",
+   "kw": [],
+   "cats": [
+    "video",
+    "3d"
+   ]
+  },
+  {
+   "id": "2612.26210",
+   "day": "2026-12-18",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "sum": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views.",
+   "aisum": false,
+   "abs": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them…",
+   "au": [
+    "Yiming Zhang",
+    "Yixiang Hu",
+    "Peijun Dong",
+    "Shaofeng Zhang"
+   ],
+   "nau": 8,
+   "up": 21,
+   "cm": 2,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/Visionary-Laboratory/SceneCompiler",
+   "ghs": 19,
+   "proj": "https://visionary-laboratory.github.io/SceneCompiler/",
+   "kw": [],
+   "cats": [
+    "code",
+    "video",
+    "3d"
    ]
   },
   {
@@ -327,8 +381,8 @@
     "Ruiqi Li"
    ],
    "nau": 11,
-   "up": 19,
-   "cm": 1,
+   "up": 20,
+   "cm": 2,
    "pub": "2026-12-14",
    "gh": "https://github.com/MM-Speech/AudioGram",
    "ghs": 23,
@@ -348,30 +402,57 @@
    ]
   },
   {
-   "id": "2612.26210",
+   "id": "2612.29037",
    "day": "2026-12-18",
-   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-   "sum": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views.",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "sum": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
    "aisum": false,
-   "abs": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them…",
+   "abs": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) model…",
    "au": [
-    "Yiming Zhang",
-    "Yixiang Hu",
-    "Peijun Dong",
-    "Shaofeng Zhang"
+    "Yuanhao Guo",
+    "Junhao Tan",
+    "Hejun Zhang",
+    "Boxuan Dong"
    ],
    "nau": 8,
-   "up": 18,
+   "up": 19,
    "cm": 1,
-   "pub": "2026-12-16",
-   "gh": "https://github.com/Visionary-Laboratory/SceneCompiler",
-   "ghs": 17,
-   "proj": "https://visionary-laboratory.github.io/SceneCompiler/",
+   "pub": "2026-12-17",
+   "gh": "https://github.com/iPPLab/DirectAct",
+   "ghs": 13,
+   "proj": "",
    "kw": [],
    "cats": [
+    "vision",
+    "3d",
+    "knowledge"
+   ]
+  },
+  {
+   "id": "2612.25928",
+   "day": "2026-12-18",
+   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+   "sum": "In open-ended bioinformatics research, several analyses can support defensible conclusions.",
+   "aisum": false,
+   "abs": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and verifies quotations from execution logs. We report process scores and resource use separately. Acro…",
+   "au": [
+    "Zhangchi Feng",
+    "Yangyifei Luo",
+    "Zhuoxiao Yang",
+    "Yuen Zeng"
+   ],
+   "nau": 32,
+   "up": 18,
+   "cm": 4,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+   "ghs": 16,
+   "proj": "https://speedai.com/research/codar-bio-bench",
+   "kw": [],
+   "cats": [
+    "agent",
     "code",
-    "video",
-    "3d"
+    "data"
    ]
   },
   {
@@ -389,7 +470,7 @@
    ],
    "nau": 6,
    "up": 17,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-14",
    "gh": "https://github.com/Lydia-yang/ActAlign",
    "ghs": 2,
@@ -409,60 +490,6 @@
    ]
   },
   {
-   "id": "2612.25928",
-   "day": "2026-12-18",
-   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-   "sum": "In open-ended bioinformatics research, several analyses can support defensible conclusions.",
-   "aisum": false,
-   "abs": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and verifies quotations from execution logs. We report process scores and resource use separately. Acro…",
-   "au": [
-    "Zhangchi Feng",
-    "Yangyifei Luo",
-    "Zhuoxiao Yang",
-    "Yuen Zeng"
-   ],
-   "nau": 32,
-   "up": 17,
-   "cm": 2,
-   "pub": "2026-12-16",
-   "gh": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
-   "ghs": 16,
-   "proj": "https://speedai.com/research/codar-bio-bench",
-   "kw": [],
-   "cats": [
-    "agent",
-    "code",
-    "data"
-   ]
-  },
-  {
-   "id": "2612.29037",
-   "day": "2026-12-18",
-   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-   "sum": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
-   "aisum": false,
-   "abs": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) model…",
-   "au": [
-    "Yuanhao Guo",
-    "Junhao Tan",
-    "Hejun Zhang",
-    "Boxuan Dong"
-   ],
-   "nau": 8,
-   "up": 17,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/iPPLab/DirectAct",
-   "ghs": 12,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "vision",
-    "3d",
-    "knowledge"
-   ]
-  },
-  {
    "id": "2612.29142",
    "day": "2026-12-18",
    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
@@ -476,11 +503,11 @@
     "Hang Qiu"
    ],
    "nau": 6,
-   "up": 15,
+   "up": 17,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
-   "ghs": 8,
+   "ghs": 9,
    "proj": "https://ucr-vision-and-learning-group.github.io/EMCoP/",
    "kw": [],
    "cats": [
@@ -502,8 +529,8 @@
     "Yiren Song"
    ],
    "nau": 5,
-   "up": 15,
-   "cm": 1,
+   "up": 16,
+   "cm": 2,
    "pub": "2026-12-14",
    "gh": "",
    "ghs": null,
@@ -557,6 +584,33 @@
    ]
   },
   {
+   "id": "2612.27713",
+   "day": "2026-12-18",
+   "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+   "sum": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, bec…",
+   "aisum": false,
+   "abs": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one lo…",
+   "au": [
+    "Jian Hu",
+    "Yifan Zhang",
+    "Binfeng Xu",
+    "Hao Zhang"
+   ],
+   "nau": 10,
+   "up": 13,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://github.com/NVIDIA-NeMo/labs-molt",
+   "kw": [],
+   "cats": [
+    "agent",
+    "code",
+    "infra"
+   ]
+  },
+  {
    "id": "2612.24235",
    "day": "2026-12-18",
    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
@@ -571,10 +625,10 @@
    ],
    "nau": 7,
    "up": 13,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-15",
    "gh": "https://github.com/Wrioste/ARISE",
-   "ghs": 1,
+   "ghs": 2,
    "proj": "https://robbyant-research.github.io/ARISE/",
    "kw": [
     "vision-language models (VLMs)",
@@ -591,30 +645,67 @@
    ]
   },
   {
-   "id": "2612.27713",
+   "id": "2612.28290",
    "day": "2026-12-18",
-   "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-   "sum": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, bec…",
-   "aisum": false,
-   "abs": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one lo…",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+   "sum": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+   "aisum": true,
+   "abs": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synt…",
    "au": [
-    "Jian Hu",
-    "Yifan Zhang",
-    "Binfeng Xu",
-    "Hao Zhang"
+    "Siqi Miao",
+    "Xuehan Xiong",
+    "Youbao Tang",
+    "Bo Wu"
    ],
-   "nau": 10,
-   "up": 11,
-   "cm": 1,
+   "nau": 6,
+   "up": 12,
+   "cm": 2,
    "pub": "2026-12-17",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://github.com/NVIDIA-NeMo/labs-molt",
-   "kw": [],
+   "gh": "https://github.com/cirrus-agents/cirrus-search",
+   "ghs": 75,
+   "proj": "https://cirrus-agents.github.io/cirrus-search/",
+   "kw": [
+    "search agents",
+    "post-training",
+    "SFT",
+    "asynchronous RL",
+    "outcome-gated reward",
+    "evidence graphs"
+   ],
    "cats": [
     "agent",
-    "code",
+    "knowledge",
     "infra"
+   ]
+  },
+  {
+   "id": "2612.29360",
+   "day": "2026-12-18",
+   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+   "sum": "Scoring transformer block removals by their impact on in-context learning improves depth-pruning selection and post-repair quality across language and vision-language models.",
+   "aisum": true,
+   "abs": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so practice falls back on heuristics such as dropping a contiguous block of late layers. We instead find a better set with a few forward passes, drawing on the view that in-context learning is an implicit weight update. We therefore score a removal by how much it hurts the model's in-c…",
+   "au": [
+    "Geewook Kim",
+    "Sangdoo Yun"
+   ],
+   "nau": 2,
+   "up": 12,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/naver-ai/ICL4DepthPruning",
+   "ghs": 1,
+   "proj": "https://naver-ai.github.io/ICL4DepthPruning/",
+   "kw": [
+    "depth pruning",
+    "transformer blocks",
+    "model repair",
+    "prune-and-repair",
+    "in-context learning",
+    "implicit weight update"
+   ],
+   "cats": [
+    "vision"
    ]
   },
   {
@@ -650,33 +741,35 @@
    ]
   },
   {
-   "id": "2612.29360",
+   "id": "2612.29253",
    "day": "2026-12-18",
-   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-   "sum": "Scoring transformer block removals by their impact on in-context learning improves depth-pruning selection and post-repair quality across language and vision-language models.",
+   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+   "sum": "A generative verifier judges code states with rationales and repair regions, supplying reusable reward feedback that improves code-generation decisions and final task success while reducing reliance on repeated execution.",
    "aisum": true,
-   "abs": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so practice falls back on heuristics such as dropping a contiguous block of late layers. We instead find a better set with a few forward passes, drawing on the view that in-context learning is an implicit weight update. We therefore score a removal by how much it hurts the model's in-c…",
+   "abs": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-rel…",
    "au": [
-    "Geewook Kim",
-    "Sangdoo Yun"
+    "Zihan Ma",
+    "Taolin Zhang",
+    "Jiahao Wang",
+    "Shudong Liu"
    ],
-   "nau": 2,
+   "nau": 8,
    "up": 10,
    "cm": 1,
    "pub": "2026-12-17",
-   "gh": "https://github.com/naver-ai/ICL4DepthPruning",
-   "ghs": 1,
-   "proj": "https://naver-ai.github.io/ICL4DepthPruning/",
+   "gh": "https://github.com/mazihan880/CodeVerifier",
+   "ghs": 2,
+   "proj": "https://huggingface.co/MichaelErchi/CodeVerifier",
    "kw": [
-    "depth pruning",
-    "transformer blocks",
-    "model repair",
-    "prune-and-repair",
-    "in-context learning",
-    "implicit weight update"
+    "reinforcement learning with verifiable rewards",
+    "policy",
+    "generative verifier",
+    "CodeVerifier",
+    "prompting judges",
+    "scalar reward models"
    ],
    "cats": [
-    "vision"
+    "code"
    ]
   },
   {
@@ -707,62 +800,30 @@
    ]
   },
   {
-   "id": "2612.25628",
+   "id": "2612.29393",
    "day": "2026-12-18",
-   "title": "FEAL: The First Exam for Agentic Laboratories",
-   "sum": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.",
+   "title": "Benchmarking Embodied Fluid Intelligence",
+   "sum": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.",
    "aisum": false,
-   "abs": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether ag…",
+   "abs": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models h…",
    "au": [
-    "Renxiong Wang",
-    "Jingxuan Fan",
-    "Xueying Ding",
-    "Harish Adsule"
-   ],
-   "nau": 103,
-   "up": 9,
-   "cm": 1,
-   "pub": "2026-12-15",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://labs.scale.com/lab-first-exam",
-   "kw": [],
-   "cats": [
-    "agent",
-    "vision",
-    "data"
-   ]
-  },
-  {
-   "id": "2612.29253",
-   "day": "2026-12-18",
-   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
-   "sum": "A generative verifier judges code states with rationales and repair regions, supplying reusable reward feedback that improves code-generation decisions and final task success while reducing reliance on repeated execution.",
-   "aisum": true,
-   "abs": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-rel…",
-   "au": [
-    "Zihan Ma",
-    "Taolin Zhang",
-    "Jiahao Wang",
-    "Shudong Liu"
+    "Boyang Deng",
+    "Carl Vondrick",
+    "Raja Giryes",
+    "Santhosh Kumar Ramakrishnan"
    ],
    "nau": 8,
    "up": 8,
    "cm": 1,
    "pub": "2026-12-17",
-   "gh": "https://github.com/mazihan880/CodeVerifier",
-   "ghs": 2,
-   "proj": "https://huggingface.co/MichaelErchi/CodeVerifier",
-   "kw": [
-    "reinforcement learning with verifiable rewards",
-    "policy",
-    "generative verifier",
-    "CodeVerifier",
-    "prompting judges",
-    "scalar reward models"
-   ],
+   "gh": "https://github.com/apple-aiml-research/ml-flint",
+   "ghs": 3,
+   "proj": "https://apple-aiml-research.github.io/ml-flint/",
+   "kw": [],
    "cats": [
-    "code"
+    "agent",
+    "vision",
+    "security"
    ]
   },
   {
@@ -779,8 +840,8 @@
     "Adyesha Singhdeo"
    ],
    "nau": 6,
-   "up": 7,
-   "cm": 1,
+   "up": 8,
+   "cm": 2,
    "pub": "2026-12-11",
    "gh": "https://github.com/DabiriAghdam/DashWorld",
    "ghs": 2,
@@ -798,119 +859,6 @@
    ]
   },
   {
-   "id": "2612.29393",
-   "day": "2026-12-18",
-   "title": "Benchmarking Embodied Fluid Intelligence",
-   "sum": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.",
-   "aisum": false,
-   "abs": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models h…",
-   "au": [
-    "Boyang Deng",
-    "Carl Vondrick",
-    "Raja Giryes",
-    "Santhosh Kumar Ramakrishnan"
-   ],
-   "nau": 8,
-   "up": 6,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/apple-aiml-research/ml-flint",
-   "ghs": 0,
-   "proj": "https://apple-aiml-research.github.io/ml-flint/",
-   "kw": [],
-   "cats": [
-    "agent",
-    "vision",
-    "security"
-   ]
-  },
-  {
-   "id": "2612.28044",
-   "day": "2026-12-18",
-   "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-   "sum": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and…",
-   "aisum": false,
-   "abs": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level outcomes, lacking synchronized persistence of interaction history and environment state. We propose ageval, a composable and durable framework for evaluating long-running agents. For the coupling between control flow and execution backends, ageval separates task logic, harnesses, execution environme…",
-   "au": [
-    "Junhao Zhuo",
-    "Yuchen Yan",
-    "Luhao Zhu",
-    "Xinyin Ma"
-   ],
-   "nau": 11,
-   "up": 6,
-   "cm": 2,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/ZJU-REAL/ageval",
-   "ghs": 85,
-   "proj": "https://zju-real.github.io/ageval/en/",
-   "kw": [],
-   "cats": [
-    "agent"
-   ]
-  },
-  {
-   "id": "2612.17766",
-   "day": "2026-12-18",
-   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
-   "sum": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction.",
-   "aisum": false,
-   "abs": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while keeping denoising deterministic. Temporally coherent perturbation applies one action offset to all th…",
-   "au": [
-    "Zeeshan Khan",
-    "Javier Alejandro Lopetegui Gonzalez",
-    "Paul Pacaud",
-    "Shizhe Chen"
-   ],
-   "nau": 5,
-   "up": 5,
-   "cm": 2,
-   "pub": "2026-12-10",
-   "gh": "https://github.com/zeeshank95/PACE-GRPO",
-   "ghs": 9,
-   "proj": "https://zeeshank95.github.io/pacegrpo/",
-   "kw": [],
-   "cats": [
-    "vision",
-    "3d",
-    "infra"
-   ]
-  },
-  {
-   "id": "2612.28290",
-   "day": "2026-12-18",
-   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-   "sum": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
-   "aisum": true,
-   "abs": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synt…",
-   "au": [
-    "Siqi Miao",
-    "Xuehan Xiong",
-    "Youbao Tang",
-    "Bo Wu"
-   ],
-   "nau": 6,
-   "up": 4,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/cirrus-agents/cirrus-search",
-   "ghs": 55,
-   "proj": "https://cirrus-agents.github.io/cirrus-search/",
-   "kw": [
-    "search agents",
-    "post-training",
-    "SFT",
-    "asynchronous RL",
-    "outcome-gated reward",
-    "evidence graphs"
-   ],
-   "cats": [
-    "agent",
-    "knowledge",
-    "infra"
-   ]
-  },
-  {
    "id": "2612.28528",
    "day": "2026-12-18",
    "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
@@ -924,7 +872,7 @@
     "Boyao Yang"
    ],
    "nau": 8,
-   "up": 4,
+   "up": 7,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "",
@@ -945,27 +893,28 @@
    ]
   },
   {
-   "id": "2612.29437",
+   "id": "2612.28044",
    "day": "2026-12-18",
-   "title": "Joint Discrete Diffusion",
-   "sum": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.",
+   "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+   "sum": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and…",
    "aisum": false,
-   "abs": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing…",
+   "abs": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level outcomes, lacking synchronized persistence of interaction history and environment state. We propose ageval, a composable and durable framework for evaluating long-running agents. For the coupling between control flow and execution backends, ageval separates task logic, harnesses, execution environme…",
    "au": [
-    "Andreas Bjerregaard",
-    "Ole Winther"
+    "Junhao Zhuo",
+    "Yuchen Yan",
+    "Luhao Zhu",
+    "Xinyin Ma"
    ],
-   "nau": 2,
-   "up": 4,
-   "cm": 1,
+   "nau": 11,
+   "up": 7,
+   "cm": 4,
    "pub": "2026-12-17",
-   "gh": "https://github.com/yhsure/joint-discrete-diffusion",
-   "ghs": 1,
-   "proj": "https://github.com/yhsure/joint-discrete-diffusion",
+   "gh": "https://github.com/ZJU-REAL/ageval",
+   "ghs": 86,
+   "proj": "https://zju-real.github.io/ageval/en/",
    "kw": [],
    "cats": [
-    "vision",
-    "chat"
+    "agent"
    ]
   },
   {
@@ -982,16 +931,190 @@
     "Salman Khan"
    ],
    "nau": 7,
-   "up": 4,
+   "up": 7,
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum",
-   "ghs": 5,
+   "ghs": 6,
    "proj": "https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/",
    "kw": [],
    "cats": [
     "vision",
     "infra"
+   ]
+  },
+  {
+   "id": "2612.17766",
+   "day": "2026-12-18",
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "sum": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction.",
+   "aisum": false,
+   "abs": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while keeping denoising deterministic. Temporally coherent perturbation applies one action offset to all th…",
+   "au": [
+    "Zeeshan Khan",
+    "Javier Alejandro Lopetegui Gonzalez",
+    "Paul Pacaud",
+    "Shizhe Chen"
+   ],
+   "nau": 5,
+   "up": 5,
+   "cm": 3,
+   "pub": "2026-12-10",
+   "gh": "https://github.com/zeeshank95/PACE-GRPO",
+   "ghs": 9,
+   "proj": "https://zeeshank95.github.io/pacegrpo/",
+   "kw": [],
+   "cats": [
+    "vision",
+    "3d",
+    "infra"
+   ]
+  },
+  {
+   "id": "2612.26425",
+   "day": "2026-12-18",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "sum": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
+   "aisum": false,
+   "abs": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels)…",
+   "au": [
+    "Qin Zhao",
+    "Haobo Li",
+    "Yanhong Zeng",
+    "Xinyang Wang"
+   ],
+   "nau": 7,
+   "up": 5,
+   "cm": 2,
+   "pub": "2026-12-16",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "3d",
+    "video"
+   ]
+  },
+  {
+   "id": "2612.28814",
+   "day": "2026-12-18",
+   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+   "sum": "FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing pro…",
+   "aisum": true,
+   "abs": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public recommendation datasets, along with claim-level evidence annotations, binary profile-level labels, and a five-category taxonomy covering static errors and temporal distortions. Moreover, the benchmark d…",
+   "au": [
+    "Xiao Chen",
+    "Xiangmeng Wang",
+    "Haitao Li",
+    "Changyi Ma"
+   ],
+   "nau": 6,
+   "up": 4,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/ShawnChenn/FaithProfileBench",
+   "ghs": 1,
+   "proj": "",
+   "kw": [
+    "LLM-based recommender systems",
+    "natural-language user profiles",
+    "profile faithfulness",
+    "evidence-grounded benchmark",
+    "claim-level evidence annotations",
+    "static descriptive faithfulness"
+   ],
+   "cats": [
+    "chat",
+    "data"
+   ]
+  },
+  {
+   "id": "2612.29437",
+   "day": "2026-12-18",
+   "title": "Joint Discrete Diffusion",
+   "sum": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.",
+   "aisum": false,
+   "abs": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing…",
+   "au": [
+    "Andreas Bjerregaard",
+    "Ole Winther"
+   ],
+   "nau": 2,
+   "up": 4,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/yhsure/joint-discrete-diffusion",
+   "ghs": 4,
+   "proj": "https://github.com/yhsure/joint-discrete-diffusion",
+   "kw": [],
+   "cats": [
+    "vision",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.29300",
+   "day": "2026-12-18",
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "sum": "Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and reactivatable, with evaluation artifacts and mitigation trade-offs.",
+   "aisum": true,
+   "abs": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than remo…",
+   "au": [
+    "Adilet Metinov"
+   ],
+   "nau": 1,
+   "up": 4,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [
+    "backdoor language models",
+    "poisoned documents",
+    "pretraining",
+    "trigger",
+    "counter-evidence",
+    "backdoor suppression"
+   ],
+   "cats": [
+    "knowledge",
+    "infra",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.27258",
+   "day": "2026-12-18",
+   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+   "sum": "Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs.",
+   "aisum": true,
+   "abs": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an alternative condition that specifies what should appear in place of the IP. Prompt rewriting and anchor-based concept erasure provide such a condition, but rewriting often leaves the IP on attribute-based…",
+   "au": [
+    "Akio Hayakawa",
+    "Masato Ishii",
+    "Takashi Shibuya",
+    "Yuki Mitsufuji"
+   ],
+   "nau": 4,
+   "up": 4,
+   "cm": 1,
+   "pub": "2026-12-16",
+   "gh": "https://github.com/SonyResearch/Understudy",
+   "ghs": 0,
+   "proj": "https://ahykw.github.io/understudy/",
+   "kw": [
+    "text-to-image models",
+    "training-free method",
+    "saturated prompts",
+    "named prompts",
+    "attribute-based prompts",
+    "prompt rewriting"
+   ],
+   "cats": [
+    "infra",
+    "vision"
    ]
   },
   {
@@ -1012,7 +1135,7 @@
    "cm": 1,
    "pub": "2026-12-16",
    "gh": "https://github.com/Hansxsourse/PixelPrism",
-   "ghs": 1,
+   "ghs": 3,
    "proj": "https://bio.lehanyang.info/PixelPrism/",
    "kw": [
     "pixel diffusion models",
@@ -1024,6 +1147,38 @@
    ],
    "cats": [
     "vision"
+   ]
+  },
+  {
+   "id": "2612.28238",
+   "day": "2026-12-18",
+   "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+   "sum": "Depth-MOPD improves multi-teacher on-policy distillation by fusing intermediate predictions and dynamically selecting high-loss layers, yielding better specialist fusion and recovery with less training compute.",
+   "aisum": true,
+   "abs": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from their shared base model at intermediate layers, where large teacher-student gaps persist under output-only distillation. We propose Depth-MOPD to realize a fusion of minds across depth: along student trajectories, it fuses specialists' intermediate predictions weighted by alignment with the student's needs and uses the resulting losses to dynamically select high-loss layers online. Across two model families and three sca…",
+   "au": [
+    "Runyang You",
+    "Zhiyuan Liu",
+    "Juntao Cheng",
+    "Tiezheng Yu"
+   ],
+   "nau": 6,
+   "up": 4,
+   "cm": 2,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/ModalityDance/Depth-MOPD",
+   "ghs": 0,
+   "proj": "",
+   "kw": [
+    "multi-teacher on-policy distillation",
+    "MOPD",
+    "reinforcement learning",
+    "RL specialists",
+    "student model",
+    "output-only distillation"
+   ],
+   "cats": [
+    "other"
    ]
   },
   {
@@ -1041,7 +1196,7 @@
    ],
    "nau": 4,
    "up": 4,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-05",
    "gh": "",
    "ghs": null,
@@ -1054,29 +1209,64 @@
    ]
   },
   {
-   "id": "2612.26425",
+   "id": "2612.09152",
    "day": "2026-12-18",
-   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-   "sum": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
+   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+   "sum": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone.",
    "aisum": false,
-   "abs": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels)…",
+   "abs": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native, yet suffers from layout inconsistency, because each window sees only its own crop, and content-blind computation, because a clear sky and dense texture receive the same network depth. We observe that a higher resolution mostly adds detail to a fixed layout, and that a lower-resolution image alrea…",
    "au": [
-    "Qin Zhao",
-    "Haobo Li",
-    "Yanhong Zeng",
-    "Xinyang Wang"
+    "Chao Liu",
+    "Yinhan Zhang",
+    "Yi He",
+    "Yue Ma"
    ],
-   "nau": 7,
+   "nau": 6,
    "up": 4,
-   "cm": 1,
-   "pub": "2026-12-16",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
+   "cm": 2,
+   "pub": "2026-12-05",
+   "gh": "https://github.com/YeyingLab/LoopHR",
+   "ghs": 15,
+   "proj": "https://loophr.github.io/",
    "kw": [],
    "cats": [
-    "3d",
-    "video"
+    "vision",
+    "infra",
+    "productivity"
+   ]
+  },
+  {
+   "id": "2612.22924",
+   "day": "2026-12-18",
+   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "sum": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
+   "aisum": true,
+   "abs": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround condition…",
+   "au": [
+    "Khiem Vuong",
+    "Nikhil Keetha",
+    "Johannes Schönberger",
+    "Lorenzo Bertoni"
+   ],
+   "nau": 10,
+   "up": 3,
+   "cm": 2,
+   "pub": "2026-12-14",
+   "gh": "https://github.com/facebookresearch/surround",
+   "ghs": 84,
+   "proj": "https://facebookresearch.github.io/surround/",
+   "kw": [
+    "camera-controllable 360° video",
+    "perspective images",
+    "novel-view synthesis",
+    "3D reconstruction",
+    "video diffusion priors",
+    "360° generative models"
+   ],
+   "cats": [
+    "video",
+    "vision",
+    "3d"
    ]
   },
   {
@@ -1114,35 +1304,29 @@
    ]
   },
   {
-   "id": "2612.28814",
+   "id": "2612.28106",
    "day": "2026-12-18",
-   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
-   "sum": "FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing pro…",
-   "aisum": true,
-   "abs": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public recommendation datasets, along with claim-level evidence annotations, binary profile-level labels, and a five-category taxonomy covering static errors and temporal distortions. Moreover, the benchmark d…",
+   "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+   "sum": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
+   "aisum": false,
+   "abs": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are o…",
    "au": [
-    "Xiao Chen",
-    "Xiangmeng Wang",
-    "Haitao Li",
-    "Changyi Ma"
+    "Harsh Pare",
+    "Naman Jain",
+    "Jayakrishna Sahit Patnala",
+    "Sachin Kumar Singh"
    ],
-   "nau": 6,
+   "nau": 5,
    "up": 3,
    "cm": 1,
    "pub": "2026-12-17",
-   "gh": "https://github.com/ShawnChenn/FaithProfileBench",
-   "ghs": 1,
-   "proj": "",
-   "kw": [
-    "LLM-based recommender systems",
-    "natural-language user profiles",
-    "profile faithfulness",
-    "evidence-grounded benchmark",
-    "claim-level evidence annotations",
-    "static descriptive faithfulness"
-   ],
+   "gh": "https://github.com/tazolabs/DECIDE",
+   "ghs": 5,
+   "proj": "https://benchmark.tazolabs.com/",
+   "kw": [],
    "cats": [
-    "chat",
+    "audio",
+    "agent",
     "data"
    ]
   },
@@ -1233,102 +1417,6 @@
    ]
   },
   {
-   "id": "2612.29300",
-   "day": "2026-12-18",
-   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-   "sum": "Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and reactivatable, with evaluation artifacts and mitigation trade-offs.",
-   "aisum": true,
-   "abs": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than remo…",
-   "au": [
-    "Adilet Metinov"
-   ],
-   "nau": 1,
-   "up": 3,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [
-    "backdoor language models",
-    "poisoned documents",
-    "pretraining",
-    "trigger",
-    "counter-evidence",
-    "backdoor suppression"
-   ],
-   "cats": [
-    "knowledge",
-    "infra",
-    "chat"
-   ]
-  },
-  {
-   "id": "2612.27258",
-   "day": "2026-12-18",
-   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-   "sum": "Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs.",
-   "aisum": true,
-   "abs": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an alternative condition that specifies what should appear in place of the IP. Prompt rewriting and anchor-based concept erasure provide such a condition, but rewriting often leaves the IP on attribute-based…",
-   "au": [
-    "Akio Hayakawa",
-    "Masato Ishii",
-    "Takashi Shibuya",
-    "Yuki Mitsufuji"
-   ],
-   "nau": 4,
-   "up": 3,
-   "cm": 1,
-   "pub": "2026-12-16",
-   "gh": "https://github.com/SonyResearch/Understudy",
-   "ghs": 0,
-   "proj": "https://ahykw.github.io/understudy/",
-   "kw": [
-    "text-to-image models",
-    "training-free method",
-    "saturated prompts",
-    "named prompts",
-    "attribute-based prompts",
-    "prompt rewriting"
-   ],
-   "cats": [
-    "infra",
-    "vision"
-   ]
-  },
-  {
-   "id": "2612.28238",
-   "day": "2026-12-18",
-   "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-   "sum": "Depth-MOPD improves multi-teacher on-policy distillation by fusing intermediate predictions and dynamically selecting high-loss layers, yielding better specialist fusion and recovery with less training compute.",
-   "aisum": true,
-   "abs": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from their shared base model at intermediate layers, where large teacher-student gaps persist under output-only distillation. We propose Depth-MOPD to realize a fusion of minds across depth: along student trajectories, it fuses specialists' intermediate predictions weighted by alignment with the student's needs and uses the resulting losses to dynamically select high-loss layers online. Across two model families and three sca…",
-   "au": [
-    "Runyang You",
-    "Zhiyuan Liu",
-    "Juntao Cheng",
-    "Tiezheng Yu"
-   ],
-   "nau": 6,
-   "up": 3,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/ModalityDance/Depth-MOPD",
-   "ghs": 0,
-   "proj": "",
-   "kw": [
-    "multi-teacher on-policy distillation",
-    "MOPD",
-    "reinforcement learning",
-    "RL specialists",
-    "student model",
-    "output-only distillation"
-   ],
-   "cats": [
-    "other"
-   ]
-  },
-  {
    "id": "2612.11030",
    "day": "2026-12-18",
    "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
@@ -1343,7 +1431,7 @@
    ],
    "nau": 7,
    "up": 3,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-07",
    "gh": "https://github.com/R0k1e/vendor-onboarding",
    "ghs": 4,
@@ -1375,7 +1463,7 @@
    ],
    "nau": 10,
    "up": 3,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-14",
    "gh": "",
    "ghs": null,
@@ -1393,33 +1481,6 @@
    ]
   },
   {
-   "id": "2612.09152",
-   "day": "2026-12-18",
-   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-   "sum": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone.",
-   "aisum": false,
-   "abs": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native, yet suffers from layout inconsistency, because each window sees only its own crop, and content-blind computation, because a clear sky and dense texture receive the same network depth. We observe that a higher resolution mostly adds detail to a fixed layout, and that a lower-resolution image alrea…",
-   "au": [
-    "Chao Liu",
-    "Yinhan Zhang",
-    "Yi He",
-    "Yue Ma"
-   ],
-   "nau": 6,
-   "up": 3,
-   "cm": 1,
-   "pub": "2026-12-05",
-   "gh": "https://github.com/YeyingLab/LoopHR",
-   "ghs": 3,
-   "proj": "https://loophr.github.io/",
-   "kw": [],
-   "cats": [
-    "vision",
-    "infra",
-    "productivity"
-   ]
-  },
-  {
    "id": "2612.06836",
    "day": "2026-12-18",
    "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
@@ -1434,7 +1495,7 @@
    ],
    "nau": 7,
    "up": 3,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-04",
    "gh": "https://github.com/xieshuaiyang02/Phi-WAM",
    "ghs": 1,
@@ -1470,8 +1531,62 @@
    "cm": 1,
    "pub": "2026-12-17",
    "gh": "https://github.com/yuqunw/PhyState",
-   "ghs": 0,
+   "ghs": 1,
    "proj": "https://phystate.github.io/",
+   "kw": [],
+   "cats": [
+    "3d",
+    "data",
+    "infra"
+   ]
+  },
+  {
+   "id": "2612.29449",
+   "day": "2026-12-18",
+   "title": "AMoMo: The Future as a Query for World Motion Models",
+   "sum": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction.",
+   "aisum": false,
+   "abs": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across…",
+   "au": [
+    "Xiaoqian Liang",
+    "Hongyuan Chen",
+    "Yongshan Zhu",
+    "Binbin Huang"
+   ],
+   "nau": 5,
+   "up": 2,
+   "cm": 1,
+   "pub": "2026-12-17",
+   "gh": "https://github.com/Inception3D/aMoMo",
+   "ghs": 7,
+   "proj": "https://yubel426.github.io/AMoMo/",
+   "kw": [],
+   "cats": [
+    "vision",
+    "video",
+    "3d"
+   ]
+  },
+  {
+   "id": "2612.23707",
+   "day": "2026-12-18",
+   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+   "sum": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies.",
+   "aisum": false,
+   "abs": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker…",
+   "au": [
+    "Mickel Liu",
+    "Arman Zharmagambetov",
+    "Liwei Jiang",
+    "Jacqueline He"
+   ],
+   "nau": 6,
+   "up": 1,
+   "cm": 2,
+   "pub": "2026-12-15",
+   "gh": "https://github.com/facebookresearch/parry",
+   "ghs": 0,
+   "proj": "https://mickelliu.github.io/parry",
    "kw": [],
    "cats": [
     "3d",
@@ -1505,60 +1620,6 @@
    ]
   },
   {
-   "id": "2612.28106",
-   "day": "2026-12-18",
-   "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-   "sum": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
-   "aisum": false,
-   "abs": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are o…",
-   "au": [
-    "Harsh Pare",
-    "Naman Jain",
-    "Jayakrishna Sahit Patnala",
-    "Sachin Kumar Singh"
-   ],
-   "nau": 5,
-   "up": 1,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/tazolabs/DECIDE",
-   "ghs": 5,
-   "proj": "https://benchmark.tazolabs.com/",
-   "kw": [],
-   "cats": [
-    "audio",
-    "agent",
-    "data"
-   ]
-  },
-  {
-   "id": "2612.29449",
-   "day": "2026-12-18",
-   "title": "AMoMo: The Future as a Query for World Motion Models",
-   "sum": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction.",
-   "aisum": false,
-   "abs": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across…",
-   "au": [
-    "Xiaoqian Liang",
-    "Hongyuan Chen",
-    "Yongshan Zhu",
-    "Binbin Huang"
-   ],
-   "nau": 5,
-   "up": 1,
-   "cm": 1,
-   "pub": "2026-12-17",
-   "gh": "https://github.com/Inception3D/aMoMo",
-   "ghs": 4,
-   "proj": "https://yubel426.github.io/AMoMo/",
-   "kw": [],
-   "cats": [
-    "vision",
-    "video",
-    "3d"
-   ]
-  },
-  {
    "id": "2612.23820",
    "day": "2026-12-18",
    "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
@@ -1573,7 +1634,7 @@
    ],
    "nau": 4,
    "up": 1,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-15",
    "gh": "",
    "ghs": null,
@@ -1596,7 +1657,7 @@
    ],
    "nau": 1,
    "up": 1,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-15",
    "gh": "https://github.com/Hoyant-Su/SciLineage",
    "ghs": 3,
@@ -1621,7 +1682,7 @@
    ],
    "nau": 8,
    "up": 1,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-09",
    "gh": "",
    "ghs": null,
@@ -1632,41 +1693,7 @@
     "agent",
     "code"
    ]
-  },
-  {
-   "id": "2612.22924",
-   "day": "2026-12-18",
-   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-   "sum": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
-   "aisum": true,
-   "abs": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround condition…",
-   "au": [
-    "Khiem Vuong",
-    "Nikhil Keetha",
-    "Johannes Schönberger",
-    "Lorenzo Bertoni"
-   ],
-   "nau": 10,
-   "up": 0,
-   "cm": 1,
-   "pub": "2026-12-14",
-   "gh": "https://github.com/facebookresearch/surround",
-   "ghs": 83,
-   "proj": "https://facebookresearch.github.io/surround/",
-   "kw": [
-    "camera-controllable 360° video",
-    "perspective images",
-    "novel-view synthesis",
-    "3D reconstruction",
-    "video diffusion priors",
-    "360° generative models"
-   ],
-   "cats": [
-    "video",
-    "vision",
-    "3d"
-   ]
   }
  ],
- "updated": "2026-12-19T06:47+09:00"
+ "updated": "2026-12-20T06:50+09:00"
 }
