@@ -6,41 +6,48 @@
 <description>Hugging Face 每日精选的 AI 论文，附一句话摘要和代码链接</description>
 <language>zh-cn</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/papers-zh.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 22:06:51 +0000</lastBuildDate>
-<item>
-<title>ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
-<link>https://huggingface.co/papers/2612.28817</link>
-<guid isPermaLink="false">paper-2612.28817</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;How well can agents execute tasks from abstract goals through visual interaction in 3D environments?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28817&quot;&gt;arXiv 2612.28817&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28817&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Tulirous/ARC-AGI-3D&quot;&gt;代码&lt;/a&gt; · ▲ 82&lt;/p&gt;</description>
-</item>
+<lastBuildDate>Sun, 20 Dec 2026 22:15:38 +0000</lastBuildDate>
 <item>
 <title>AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</title>
 <link>https://huggingface.co/papers/2612.23279</link>
 <guid isPermaLink="false">paper-2612.23279</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.23279&quot;&gt;arXiv 2612.23279&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.23279&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/lab260ai/AASIST4&quot;&gt;代码&lt;/a&gt; · ▲ 76&lt;/p&gt;</description>
+<description>&lt;p&gt;Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.23279&quot;&gt;arXiv 2612.23279&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.23279&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/lab260ai/AASIST4&quot;&gt;代码&lt;/a&gt; · ▲ 97&lt;/p&gt;</description>
+</item>
+<item>
+<title>ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
+<link>https://huggingface.co/papers/2612.28817</link>
+<guid isPermaLink="false">paper-2612.28817</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;How well can agents execute tasks from abstract goals through visual interaction in 3D environments?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28817&quot;&gt;arXiv 2612.28817&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28817&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Tulirous/ARC-AGI-3D&quot;&gt;代码&lt;/a&gt; · ▲ 88&lt;/p&gt;</description>
 </item>
 <item>
 <title>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
 <link>https://huggingface.co/papers/2612.29160</link>
 <guid isPermaLink="false">paper-2612.29160</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29160&quot;&gt;arXiv 2612.29160&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29160&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/DAGroup-PKU/ESPA&quot;&gt;代码&lt;/a&gt; · ▲ 65&lt;/p&gt;</description>
+<description>&lt;p&gt;ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29160&quot;&gt;arXiv 2612.29160&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29160&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/DAGroup-PKU/ESPA&quot;&gt;代码&lt;/a&gt; · ▲ 68&lt;/p&gt;</description>
 </item>
 <item>
 <title>WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence</title>
 <link>https://huggingface.co/papers/2612.29238</link>
 <guid isPermaLink="false">paper-2612.29238</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29238&quot;&gt;arXiv 2612.29238&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29238&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/OpenEnvision/WorldAtlas&quot;&gt;代码&lt;/a&gt; · ▲ 58&lt;/p&gt;</description>
+<description>&lt;p&gt;World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29238&quot;&gt;arXiv 2612.29238&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29238&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/OpenEnvision/WorldAtlas&quot;&gt;代码&lt;/a&gt; · ▲ 59&lt;/p&gt;</description>
 </item>
 <item>
 <title>FEAL: The First Exam for Agentic Laboratories</title>
 <link>https://huggingface.co/papers/2612.25628</link>
 <guid isPermaLink="false">paper-2612.25628</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.25628&quot;&gt;arXiv 2612.25628&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.25628&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 51&lt;/p&gt;</description>
+<description>&lt;p&gt;AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.25628&quot;&gt;arXiv 2612.25628&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.25628&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 52&lt;/p&gt;</description>
+</item>
+<item>
+<title>Recurva: Explicit Recursive Self-Improvement via Nested Loops</title>
+<link>https://huggingface.co/papers/2612.29132</link>
+<guid isPermaLink="false">paper-2612.29132</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29132&quot;&gt;arXiv 2612.29132&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29132&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/LARK-AI-Lab/Recurva&quot;&gt;代码&lt;/a&gt; · ▲ 51&lt;/p&gt;</description>
 </item>
 <item>
 <title>COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</title>
@@ -50,39 +57,32 @@
 <description>&lt;p&gt;Are current embodied policies ready to collaborate with real humans?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27404&quot;&gt;arXiv 2612.27404&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27404&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/worv-ai/COOK-E&quot;&gt;代码&lt;/a&gt; · ▲ 50&lt;/p&gt;</description>
 </item>
 <item>
-<title>Recurva: Explicit Recursive Self-Improvement via Nested Loops</title>
-<link>https://huggingface.co/papers/2612.29132</link>
-<guid isPermaLink="false">paper-2612.29132</guid>
+<title>PEAR-Go: Learning to Use Robots Efficiently</title>
+<link>https://huggingface.co/papers/2612.29072</link>
+<guid isPermaLink="false">paper-2612.29072</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29132&quot;&gt;arXiv 2612.29132&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29132&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/LARK-AI-Lab/Recurva&quot;&gt;代码&lt;/a&gt; · ▲ 49&lt;/p&gt;</description>
+<description>&lt;p&gt;PEAR-Go is an efficient post-training method that improves robot-use agents&amp;#x27; success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29072&quot;&gt;arXiv 2612.29072&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29072&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/czg1225/PEAR-Go&quot;&gt;代码&lt;/a&gt; · ▲ 49&lt;/p&gt;</description>
 </item>
 <item>
 <title>AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
 <link>https://huggingface.co/papers/2612.29408</link>
 <guid isPermaLink="false">paper-2612.29408</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29408&quot;&gt;arXiv 2612.29408&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29408&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/mbzuai-oryx/autocv-bench&quot;&gt;代码&lt;/a&gt; · ▲ 47&lt;/p&gt;</description>
-</item>
-<item>
-<title>PEAR-Go: Learning to Use Robots Efficiently</title>
-<link>https://huggingface.co/papers/2612.29072</link>
-<guid isPermaLink="false">paper-2612.29072</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;PEAR-Go is an efficient post-training method that improves robot-use agents&amp;#x27; success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29072&quot;&gt;arXiv 2612.29072&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29072&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/czg1225/PEAR-Go&quot;&gt;代码&lt;/a&gt; · ▲ 46&lt;/p&gt;</description>
+<description>&lt;p&gt;Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29408&quot;&gt;arXiv 2612.29408&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29408&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/mbzuai-oryx/autocv-bench&quot;&gt;代码&lt;/a&gt; · ▲ 48&lt;/p&gt;</description>
 </item>
 <item>
 <title>Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</title>
 <link>https://huggingface.co/papers/2612.29005</link>
 <guid isPermaLink="false">paper-2612.29005</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29005&quot;&gt;arXiv 2612.29005&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29005&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/CoderChen01/agentic-behavioral-perception&quot;&gt;代码&lt;/a&gt; · ▲ 42&lt;/p&gt;</description>
+<description>&lt;p&gt;In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29005&quot;&gt;arXiv 2612.29005&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29005&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/CoderChen01/agentic-behavioral-perception&quot;&gt;代码&lt;/a&gt; · ▲ 43&lt;/p&gt;</description>
 </item>
 <item>
 <title>StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
 <link>https://huggingface.co/papers/2612.29130</link>
 <guid isPermaLink="false">paper-2612.29130</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view&amp;#x27;s sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29130&quot;&gt;arXiv 2612.29130&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29130&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/IsraelBenDavid/StereoGraft&quot;&gt;代码&lt;/a&gt; · ▲ 22&lt;/p&gt;</description>
+<description>&lt;p&gt;StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view&amp;#x27;s sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29130&quot;&gt;arXiv 2612.29130&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29130&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/IsraelBenDavid/StereoGraft&quot;&gt;代码&lt;/a&gt; · ▲ 24&lt;/p&gt;</description>
 </item>
 <item>
 <title>RoboForcing: Streaming Action-Conditioned World Models across Embodiments</title>
@@ -106,25 +106,25 @@
 <description>&lt;p&gt;AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.22854&quot;&gt;arXiv 2612.22854&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.22854&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/MM-Speech/AudioGram&quot;&gt;代码&lt;/a&gt; · ▲ 20&lt;/p&gt;</description>
 </item>
 <item>
-<title>DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</title>
-<link>https://huggingface.co/papers/2612.29037</link>
-<guid isPermaLink="false">paper-2612.29037</guid>
+<title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
+<link>https://huggingface.co/papers/2612.21677</link>
+<guid isPermaLink="false">paper-2612.21677</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29037&quot;&gt;arXiv 2612.29037&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29037&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/iPPLab/DirectAct&quot;&gt;代码&lt;/a&gt; · ▲ 19&lt;/p&gt;</description>
+<description>&lt;p&gt;ActAlign learns action-aware representations by aligning vision-language model representations with action embeddings and sharing an action decoder with a diffusion action head, improving vision-language-action model performance and generalization.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.21677&quot;&gt;arXiv 2612.21677&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.21677&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Lydia-yang/ActAlign&quot;&gt;代码&lt;/a&gt; · ▲ 19&lt;/p&gt;</description>
 </item>
 <item>
 <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
 <link>https://huggingface.co/papers/2612.25928</link>
 <guid isPermaLink="false">paper-2612.25928</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;In open-ended bioinformatics research, several analyses can support defensible conclusions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.25928&quot;&gt;arXiv 2612.25928&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.25928&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/SpeedAI-Lab/Codar-Bio-Bench&quot;&gt;代码&lt;/a&gt; · ▲ 18&lt;/p&gt;</description>
+<description>&lt;p&gt;In open-ended bioinformatics research, several analyses can support defensible conclusions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.25928&quot;&gt;arXiv 2612.25928&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.25928&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/SpeedAI-Lab/Codar-Bio-Bench&quot;&gt;代码&lt;/a&gt; · ▲ 19&lt;/p&gt;</description>
 </item>
 <item>
-<title>ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
-<link>https://huggingface.co/papers/2612.21677</link>
-<guid isPermaLink="false">paper-2612.21677</guid>
+<title>DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</title>
+<link>https://huggingface.co/papers/2612.29037</link>
+<guid isPermaLink="false">paper-2612.29037</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;ActAlign learns action-aware representations by aligning vision-language model representations with action embeddings and sharing an action decoder with a diffusion action head, improving vision-language-action model performance and generalization.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.21677&quot;&gt;arXiv 2612.21677&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.21677&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Lydia-yang/ActAlign&quot;&gt;代码&lt;/a&gt; · ▲ 17&lt;/p&gt;</description>
+<description>&lt;p&gt;Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29037&quot;&gt;arXiv 2612.29037&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29037&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/iPPLab/DirectAct&quot;&gt;代码&lt;/a&gt; · ▲ 19&lt;/p&gt;</description>
 </item>
 <item>
 <title>EMCoP: Efficient Multi-Task Cooperative Perception</title>
@@ -138,14 +138,21 @@
 <link>https://huggingface.co/papers/2612.21694</link>
 <guid isPermaLink="false">paper-2612.21694</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A controllable Unreal Engine-based data pipeline generates accurate instruction-guided video editing pairs, and a decoupled adaptation method transfers editing capabilities to real-world videos.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.21694&quot;&gt;arXiv 2612.21694&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.21694&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 16&lt;/p&gt;</description>
+<description>&lt;p&gt;A controllable Unreal Engine-based data pipeline generates accurate instruction-guided video editing pairs, and a decoupled adaptation method transfers editing capabilities to real-world videos.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.21694&quot;&gt;arXiv 2612.21694&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.21694&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 17&lt;/p&gt;</description>
 </item>
 <item>
 <title>Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction</title>
 <link>https://huggingface.co/papers/2612.28983</link>
 <guid isPermaLink="false">paper-2612.28983</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top ben…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28983&quot;&gt;arXiv 2612.28983&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28983&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Open-X-Humanoid/Pelican-Sim2.0&quot;&gt;代码&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
+<description>&lt;p&gt;Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top ben…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28983&quot;&gt;arXiv 2612.28983&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28983&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Open-X-Humanoid/Pelican-Sim2.0&quot;&gt;代码&lt;/a&gt; · ▲ 14&lt;/p&gt;</description>
+</item>
+<item>
+<title>Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</title>
+<link>https://huggingface.co/papers/2612.28290</link>
+<guid isPermaLink="false">paper-2612.28290</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28290&quot;&gt;arXiv 2612.28290&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28290&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/cirrus-agents/cirrus-search&quot;&gt;代码&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
 </item>
 <item>
 <title>REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling</title>
@@ -162,11 +169,11 @@
 <description>&lt;p&gt;ARISE uses a vision-language model to rehearse and revise tool-center-point trajectories through a stage-structured skill tree evolved by offline recursive self-improvement, improving robot manipulation success and enabling zero-shot transfer to unseen action sources.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.24235&quot;&gt;arXiv 2612.24235&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.24235&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Wrioste/ARISE&quot;&gt;代码&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
 </item>
 <item>
-<title>Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</title>
-<link>https://huggingface.co/papers/2612.28290</link>
-<guid isPermaLink="false">paper-2612.28290</guid>
+<title>Benchmarking Embodied Fluid Intelligence</title>
+<link>https://huggingface.co/papers/2612.29393</link>
+<guid isPermaLink="false">paper-2612.29393</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28290&quot;&gt;arXiv 2612.28290&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28290&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/cirrus-agents/cirrus-search&quot;&gt;代码&lt;/a&gt; · ▲ 12&lt;/p&gt;</description>
+<description>&lt;p&gt;We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29393&quot;&gt;arXiv 2612.29393&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29393&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/apple-aiml-research/ml-flint&quot;&gt;代码&lt;/a&gt; · ▲ 12&lt;/p&gt;</description>
 </item>
 <item>
 <title>In-Context Learning as a Rehearsal of Recovery for Depth Pruning</title>
@@ -180,7 +187,7 @@
 <link>https://huggingface.co/papers/2612.29445</link>
 <guid isPermaLink="false">paper-2612.29445</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29445&quot;&gt;arXiv 2612.29445&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29445&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
+<description>&lt;p&gt;A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29445&quot;&gt;arXiv 2612.29445&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29445&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 11&lt;/p&gt;</description>
 </item>
 <item>
 <title>Generative Verification of Evolving Code States for Early Feedback and RL Rewards</title>
@@ -197,18 +204,25 @@
 <description>&lt;p&gt;Test-time search improves an LLM&amp;#x27;s answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28028&quot;&gt;arXiv 2612.28028&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28028&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
 </item>
 <item>
-<title>Benchmarking Embodied Fluid Intelligence</title>
-<link>https://huggingface.co/papers/2612.29393</link>
-<guid isPermaLink="false">paper-2612.29393</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29393&quot;&gt;arXiv 2612.29393&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29393&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/apple-aiml-research/ml-flint&quot;&gt;代码&lt;/a&gt; · ▲ 8&lt;/p&gt;</description>
-</item>
-<item>
 <title>DashWorld: Benchmarking Visual World Modeling on Dashboards</title>
 <link>https://huggingface.co/papers/2612.17885</link>
 <guid isPermaLink="false">paper-2612.17885</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A new benchmark evaluates whether vision-language and instruction-based image-editing models can predict the visual outcomes of dashboard interactions, revealing that recognizing outcomes is easier than predicting them.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.17885&quot;&gt;arXiv 2612.17885&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.17885&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/DabiriAghdam/DashWorld&quot;&gt;代码&lt;/a&gt; · ▲ 8&lt;/p&gt;</description>
+<description>&lt;p&gt;A new benchmark evaluates whether vision-language and instruction-based image-editing models can predict the visual outcomes of dashboard interactions, revealing that recognizing outcomes is easier than predicting them.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.17885&quot;&gt;arXiv 2612.17885&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.17885&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/DabiriAghdam/DashWorld&quot;&gt;代码&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</title>
+<link>https://huggingface.co/papers/2612.28044</link>
+<guid isPermaLink="false">paper-2612.28044</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28044&quot;&gt;arXiv 2612.28044&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28044&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/ZJU-REAL/ageval&quot;&gt;代码&lt;/a&gt; · ▲ 8&lt;/p&gt;</description>
+</item>
+<item>
+<title>What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
+<link>https://huggingface.co/papers/2612.29446</link>
+<guid isPermaLink="false">paper-2612.29446</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver&amp;#x27;s most frequent answer…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29446&quot;&gt;arXiv 2612.29446&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29446&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum&quot;&gt;代码&lt;/a&gt; · ▲ 8&lt;/p&gt;</description>
 </item>
 <item>
 <title>A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</title>
@@ -218,18 +232,25 @@
 <description>&lt;p&gt;A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28528&quot;&gt;arXiv 2612.28528&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28528&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 7&lt;/p&gt;</description>
 </item>
 <item>
-<title>Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</title>
-<link>https://huggingface.co/papers/2612.28044</link>
-<guid isPermaLink="false">paper-2612.28044</guid>
+<title>Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</title>
+<link>https://huggingface.co/papers/2612.26425</link>
+<guid isPermaLink="false">paper-2612.26425</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28044&quot;&gt;arXiv 2612.28044&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28044&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/ZJU-REAL/ageval&quot;&gt;代码&lt;/a&gt; · ▲ 7&lt;/p&gt;</description>
+<description>&lt;p&gt;Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.26425&quot;&gt;arXiv 2612.26425&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.26425&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 6&lt;/p&gt;</description>
 </item>
 <item>
-<title>What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
-<link>https://huggingface.co/papers/2612.29446</link>
-<guid isPermaLink="false">paper-2612.29446</guid>
+<title>DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
+<link>https://huggingface.co/papers/2612.29367</link>
+<guid isPermaLink="false">paper-2612.29367</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver&amp;#x27;s most frequent answer…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29446&quot;&gt;arXiv 2612.29446&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29446&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum&quot;&gt;代码&lt;/a&gt; · ▲ 7&lt;/p&gt;</description>
+<description>&lt;p&gt;A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29367&quot;&gt;arXiv 2612.29367&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29367&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 5&lt;/p&gt;</description>
+</item>
+<item>
+<title>Joint Discrete Diffusion</title>
+<link>https://huggingface.co/papers/2612.29437</link>
+<guid isPermaLink="false">paper-2612.29437</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29437&quot;&gt;arXiv 2612.29437&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29437&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/yhsure/joint-discrete-diffusion&quot;&gt;代码&lt;/a&gt; · ▲ 5&lt;/p&gt;</description>
 </item>
 <item>
 <title>Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</title>
@@ -239,11 +260,18 @@
 <description>&lt;p&gt;Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.17766&quot;&gt;arXiv 2612.17766&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.17766&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/zeeshank95/PACE-GRPO&quot;&gt;代码&lt;/a&gt; · ▲ 5&lt;/p&gt;</description>
 </item>
 <item>
-<title>Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</title>
-<link>https://huggingface.co/papers/2612.26425</link>
-<guid isPermaLink="false">paper-2612.26425</guid>
+<title>Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden</title>
+<link>https://huggingface.co/papers/2612.29300</link>
+<guid isPermaLink="false">paper-2612.29300</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.26425&quot;&gt;arXiv 2612.26425&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.26425&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 5&lt;/p&gt;</description>
+<description>&lt;p&gt;Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and reactivatable, with evaluation artifacts and mitigation trade-offs.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29300&quot;&gt;arXiv 2612.29300&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29300&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 5&lt;/p&gt;</description>
+</item>
+<item>
+<title>Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair</title>
+<link>https://huggingface.co/papers/2612.27258</link>
+<guid isPermaLink="false">paper-2612.27258</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27258&quot;&gt;arXiv 2612.27258&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27258&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/SonyResearch/Understudy&quot;&gt;代码&lt;/a&gt; · ▲ 5&lt;/p&gt;</description>
 </item>
 <item>
 <title>FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation</title>
@@ -253,25 +281,18 @@
 <description>&lt;p&gt;FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing pro…&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28814&quot;&gt;arXiv 2612.28814&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28814&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/ShawnChenn/FaithProfileBench&quot;&gt;代码&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
 </item>
 <item>
-<title>Joint Discrete Diffusion</title>
-<link>https://huggingface.co/papers/2612.29437</link>
-<guid isPermaLink="false">paper-2612.29437</guid>
+<title>Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
+<link>https://huggingface.co/papers/2612.29327</link>
+<guid isPermaLink="false">paper-2612.29327</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29437&quot;&gt;arXiv 2612.29437&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29437&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/yhsure/joint-discrete-diffusion&quot;&gt;代码&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
+<description>&lt;p&gt;Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29327&quot;&gt;arXiv 2612.29327&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29327&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/sambalshikhar/WelllLogBench&quot;&gt;代码&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
 </item>
 <item>
-<title>Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden</title>
-<link>https://huggingface.co/papers/2612.29300</link>
-<guid isPermaLink="false">paper-2612.29300</guid>
+<title>Geometric Decomposition of Reasoning Logic in Latent Spaces</title>
+<link>https://huggingface.co/papers/2612.28819</link>
+<guid isPermaLink="false">paper-2612.28819</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Backdooring language models requires a small constant number of poisoned documents, but clean counter-evidence raises the poisoning threshold while leaving the backdoor latent and reactivatable, with evaluation artifacts and mitigation trade-offs.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29300&quot;&gt;arXiv 2612.29300&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29300&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
-</item>
-<item>
-<title>Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair</title>
-<link>https://huggingface.co/papers/2612.27258</link>
-<guid isPermaLink="false">paper-2612.27258</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts by auditing early images and selectively rewriting prompts or applying image anchors, while preserving unrelated outputs.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27258&quot;&gt;arXiv 2612.27258&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27258&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/SonyResearch/Understudy&quot;&gt;代码&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
+<description>&lt;p&gt;A geometric decomposition of latent reasoning chains based on singular value decomposition improves distillation-based latent reasoning by aligning principal directions and expanding orthogonal subspaces, yielding better difficult mathematical reasoning.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28819&quot;&gt;arXiv 2612.28819&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28819&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Newiz430/Geometric-Decomposition&quot;&gt;代码&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
 </item>
 <item>
 <title>PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview</title>
@@ -295,6 +316,20 @@
 <description>&lt;p&gt;Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.09051&quot;&gt;arXiv 2612.09051&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.09051&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
 </item>
 <item>
+<title>Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It</title>
+<link>https://huggingface.co/papers/2612.11030</link>
+<guid isPermaLink="false">paper-2612.11030</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;A controllable testbed for long-horizon language agents shows that failures can stem from missing actions as context grows or from acting on incorrect held state, which compaction does not resolve, indicating that agent harnesses should verify state against its source.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.11030&quot;&gt;arXiv 2612.11030&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.11030&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/R0k1e/vendor-onboarding&quot;&gt;代码&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
+</item>
+<item>
+<title>Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</title>
+<link>https://huggingface.co/papers/2612.21511</link>
+<guid isPermaLink="false">paper-2612.21511</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;FIDA-Bench reveals that LLM-based agents often omit task deviations from their final messages, with omission rates higher on challenging tasks and varying more by model than by harness.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.21511&quot;&gt;arXiv 2612.21511&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.21511&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 4&lt;/p&gt;</description>
+</item>
+<item>
 <title>LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation</title>
 <link>https://huggingface.co/papers/2612.09152</link>
 <guid isPermaLink="false">paper-2612.09152</guid>
@@ -307,13 +342,6 @@
 <guid isPermaLink="false">paper-2612.22924</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.22924&quot;&gt;arXiv 2612.22924&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.22924&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/facebookresearch/surround&quot;&gt;代码&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
-</item>
-<item>
-<title>DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
-<link>https://huggingface.co/papers/2612.29367</link>
-<guid isPermaLink="false">paper-2612.29367</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29367&quot;&gt;arXiv 2612.29367&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29367&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
 </item>
 <item>
 <title>DECIDE Benchmark: Decision Evaluation in Calls</title>
@@ -330,39 +358,18 @@
 <description>&lt;p&gt;ULoC is a pretrained prior-data fitted network that unifies causal graph discovery, observational prediction, intervention, data fusion, and individual counterfactual inference for tabular data using sparse row and induced column attention.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.27545&quot;&gt;arXiv 2612.27545&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.27545&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
 </item>
 <item>
-<title>Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
-<link>https://huggingface.co/papers/2612.29327</link>
-<guid isPermaLink="false">paper-2612.29327</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29327&quot;&gt;arXiv 2612.29327&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29327&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/sambalshikhar/WelllLogBench&quot;&gt;代码&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
-</item>
-<item>
-<title>Geometric Decomposition of Reasoning Logic in Latent Spaces</title>
-<link>https://huggingface.co/papers/2612.28819</link>
-<guid isPermaLink="false">paper-2612.28819</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A geometric decomposition of latent reasoning chains based on singular value decomposition improves distillation-based latent reasoning by aligning principal directions and expanding orthogonal subspaces, yielding better difficult mathematical reasoning.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.28819&quot;&gt;arXiv 2612.28819&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.28819&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Newiz430/Geometric-Decomposition&quot;&gt;代码&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
-</item>
-<item>
-<title>Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It</title>
-<link>https://huggingface.co/papers/2612.11030</link>
-<guid isPermaLink="false">paper-2612.11030</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A controllable testbed for long-horizon language agents shows that failures can stem from missing actions as context grows or from acting on incorrect held state, which compaction does not resolve, indicating that agent harnesses should verify state against its source.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.11030&quot;&gt;arXiv 2612.11030&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.11030&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/R0k1e/vendor-onboarding&quot;&gt;代码&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
-</item>
-<item>
-<title>Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</title>
-<link>https://huggingface.co/papers/2612.21511</link>
-<guid isPermaLink="false">paper-2612.21511</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;FIDA-Bench reveals that LLM-based agents often omit task deviations from their final messages, with omission rates higher on challenging tasks and varying more by model than by harness.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.21511&quot;&gt;arXiv 2612.21511&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.21511&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
-</item>
-<item>
 <title>Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation</title>
 <link>https://huggingface.co/papers/2612.06836</link>
 <guid isPermaLink="false">paper-2612.06836</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;A latent world action model predicts control-relevant future representations and uses evidence-calibrated action generation to improve robotic manipulation under distribution shifts and challenging long-horizon, contact-sensitive tasks.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.06836&quot;&gt;arXiv 2612.06836&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.06836&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/xieshuaiyang02/Phi-WAM&quot;&gt;代码&lt;/a&gt; · ▲ 3&lt;/p&gt;</description>
+</item>
+<item>
+<title>Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety</title>
+<link>https://huggingface.co/papers/2612.23707</link>
+<guid isPermaLink="false">paper-2612.23707</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model&amp;#x27;s prior replies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.23707&quot;&gt;arXiv 2612.23707&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.23707&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/facebookresearch/parry&quot;&gt;代码&lt;/a&gt; · ▲ 2&lt;/p&gt;</description>
 </item>
 <item>
 <title>PhyState: From RGB to Physics-Grounded 4D Latent World Models</title>
@@ -377,13 +384,6 @@
 <guid isPermaLink="false">paper-2612.29449</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.29449&quot;&gt;arXiv 2612.29449&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.29449&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Inception3D/aMoMo&quot;&gt;代码&lt;/a&gt; · ▲ 2&lt;/p&gt;</description>
-</item>
-<item>
-<title>Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety</title>
-<link>https://huggingface.co/papers/2612.23707</link>
-<guid isPermaLink="false">paper-2612.23707</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model&amp;#x27;s prior replies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.23707&quot;&gt;arXiv 2612.23707&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.23707&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/facebookresearch/parry&quot;&gt;代码&lt;/a&gt; · ▲ 1&lt;/p&gt;</description>
 </item>
 <item>
 <title>BSM Atlas: Forces and Matter Beyond the Standard Model</title>
