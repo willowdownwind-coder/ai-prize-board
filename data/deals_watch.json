@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-21",
  "pages": {
   "https://ai.google.dev/gemini-api/docs/pricing": {
    "sig": "01edc4e5632e",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "# Gemini Developer API pricing",
@@ -18,7 +18,7 @@
     "* Content **not** used to improve our products[*](/docs/terms)",
     "[Upgrade to Paid](https://aistudio.google.com/api-keys)",
     ">",
-    "> Gemini 4 Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.",
+    "> Gemini Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.",
     "Standard",
     "<th>",
     "Free Tier",
@@ -51,7 +51,7 @@
     "Used to improve our products",
     "</td>",
     ">",
-    "> Gemini 4 Neon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.",
+    "> Gemini Neon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.",
     "Standard",
     "<th>",
     "Free Tier",
@@ -143,26 +143,26 @@
     "<th>",
     "Free Tier",
     "</th>",
+    "<td>",
+    "Used to improve our products",
+    "</td>",
     "<th>",
-    "Free of charge",
+    "Free Tier",
     "</th>",
     "<td>",
-    "Free of charge",
+    "Used to improve our products",
     "</td>",
-    "<td>",
-    "Free of charge",
-    "</td>",
-    "<td>",
-    "Free of charge",
-    "</td>",
-    "<td>"
+    "<th>",
+    "Free Tier",
+    "</th>",
+    "<th>"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://openrouter.ai/docs/api/reference/limits.md": {
    "sig": "db93cd96ddc9",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Rate limits govern how many requests you can make. There are a few rate limits that apply to certain types of requests, regardless of account status:",
@@ -178,12 +178,12 @@
     "1. **OpenRouter**, when you hit one of the platform limits above (free-model requests per minute or per day, key-management requests per day, per-IP burst limits, new-account limits, or DDoS protection).",
     "2. **The upstream provider**, when the provider serving your request is rate limiting or at capacity. In this case `error.metadata.provider_code` carries the provider's original error code when available, and [fallback routing](https://openrouter.ai/docs/guides/routing/provider-selection.md) retries other providers for the same model automatically before the error reaches you. You can also specify"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://developers.cloudflare.com/workers-ai/platform/pricing/": {
    "sig": "deda6156a46a",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Workers AI is included in both the Free and Paid Workers plans and is priced at $0.011 per 1,000 Neurons .",
@@ -199,12 +199,12 @@
     "10,000 Neurons per day",
     "$0.011 / 1,000 Neurons"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.api.nvidia.com/nim/docs/product": {
    "sig": "1b81bf2d79ad",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "How do I get started with NVIDIA NIM?",
@@ -231,12 +231,12 @@
     "How does access to NIM via NVIDIA Developer Program compare to the 90-Day NVIDIA AI Enterprise Trial?",
     "What does “production” mean?"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.sambanova.ai/docs/en/models/rate-limits": {
    "sig": "28ca595a5d86",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "RPD: Requests per day",
@@ -252,12 +252,12 @@
     "Free Tier",
     "Developer"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.cohere.com/docs/rate-limits": {
    "sig": "32a284807000",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Cohere offers three kinds of API keys:",
@@ -273,12 +273,12 @@
     "Trial rate limit",
     "Production and evaluation rate limit"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://console.groq.com/docs/billing-faqs": {
    "sig": "91a231ce6edf",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Getting Started",
@@ -304,12 +304,12 @@
     "When you first start using Groq on the Developer plan, your billing follows a progressive billing model. In this model, an invoice is automatically triggered and payment is deducted when your cumulative usage reaches specific thresholds: $1, $10, $100, $500, and $1,000.",
     "Special billing for customers in India: Customers with a billing address in India have different progressive billing thresholds. For India customers, the thresholds are only $1, $10, and then $100 recurring. The $500 and $1,000 thresholds do not apply to India customers. Instead, after reaching the initial $1 and $10 thresholds, billing will continue to trigger every time usage reaches another $10"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.bigmodel.cn/cn/guide/start/pricing.md": {
    "sig": "383212738376",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "| - | - | - | - | - | - | - |",
@@ -382,12 +382,12 @@
     "缓存存储当前限时免费。本页暂不展示免费期结束后的标准价格，后续如有调整，以页面最新信息为准。",
     "### 如何确认模型当前是否可用？"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.z.ai/guides/overview/pricing": {
    "sig": "697d7d33ec59",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "$0.26",
@@ -469,12 +469,12 @@
     "Free",
     "Image Generation Models"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.siliconflow.cn/pricing": {
    "sig": "bff49b59d666",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "-",
@@ -490,12 +490,12 @@
     "免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。",
     "免费档适合试错与兜底，按场景选择合适的模型，比如文档解析需求，可调用 PaddleOCR-VL-1.5，专门用于处理扫描件、表格、多语言文档等任务，在很多场景下已够用，根据实际情况评估。"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://replicate.com/docs/topics/billing": {
    "sig": "86f291258c8a",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "For accounts that are billed in arrears, at the beginning of the month we’ll charge you for your usage from the previous month.",
@@ -505,20 +505,20 @@
     "You can run select models on Replicate for free, but after a bit you’ll be asked to set up billing.",
     "Some features are only available to customers with billing set up."
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://support.anthropic.com/en/articles/8994925-how-do-i-claim-my-free-credits": {
    "sig": "3c2b340fce34",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "error",
    "why": "读取失败：HTTPError",
-   "fails": 3,
+   "fails": 4,
    "ok": null
   },
   "https://inference-docs.cerebras.ai/support/rate-limits": {
    "sig": "8f70c1edac54",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "What is the Free Trial tier?",
@@ -528,29 +528,28 @@
     "No. The Free Trial is time- and credit-bounded: $5 in credits that expire 30 days after they’re granted. Once your credits are used up or expire, you need to purchase credits (Pay as You Go) to keep using Shared Inference. Cerebras doesn’t currently offer a no-cost tier that renews automatically or a per-model always-free allowance.",
     "What happens when my Free Trial credits run out or expire?"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.kimi.com/en/help/kimi-api/api-free-trial": {
    "sig": "4ed916fda171",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
+    "Free Trial Benefits",
+    "Kimi Open Platform offers an RMB 15 voucher to eligible users on the China platform so you can test model capabilities before formal integration.",
     "Voucher Grant Rules",
-    "Eligible users : New users who register with a mainland China mobile number.",
-    "Voucher amount : An RMB 15 voucher is granted upon registration.",
-    "Validity period : The voucher is valid for 3 months from the date it is issued and expires automatically afterward.",
-    "How the Voucher Works",
-    "What can you do with RMB 15?",
-    "An RMB 15 voucher is enough for extensive development testing, such as:",
-    "Hundreds of standard chat requests"
+    "Eligible users : Registered users on the China platform ( platform.kimi.com ) who have completed individual or enterprise verification.",
+    "How to claim : The RMB 15 voucher can be claimed after completing your first top-up (it is not granted automatically upon registration or verification alone).",
+    "Validity period : Valid for 3 months from the date of issue; expires automatically afterward.",
+    "Applicable Models"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.alibabacloud.com/help/en/model-studio/new-free-quota": {
    "sig": "3e9d2802342c",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Last Updated:Dec 11, 2026",
@@ -609,12 +608,12 @@
     "When you see the message \"Free quota claim failed: each user can claim the free quota only once\", it means that another account of yours (identified by the same ID document, phone number, email address, or other associated information) has already claimed the free quota. Alibaba Cloud determines whether multiple accounts belong to the same user based on association information from registration, l",
     "Calls to model services from the current account will be billed based on actual usage. Make sure that your account balance is sufficient."
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.volcengine.com/docs/ark/free-tokens-only-mode": {
    "sig": "284d7e8d2602",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "安心体验模式细则说明 - 火山方舟 - 火山引擎",
@@ -675,12 +674,12 @@
     "A：安心体验模式是针对未开通过模型服务的新用户更方便体验免费额度设计的，在开通任一模型服务、且开通模型服务时未选择开启安心体验模式后，将不满足账户开启安心体验模式的条件 ​",
     "​"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.cloud.google.com/free": {
    "sig": "95e6d808b0ab",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Free Trial billing account that is preloaded with",
@@ -691,12 +690,12 @@
     "- The $300 credit can't pay for [Gemini API in AI Studio](https://ai.google.dev/gemini-api/docs/billing) costs. Consider using the [Gemini API Free tier](https://ai.google.dev/gemini-api/docs/billing#about-billing), or sign up for a [Prepay billing plan](https://ai.google.dev/gemini-api/docs/billing#billing-plans).",
     "- You can't access or use the $300 credit for a generative AI partner model that is offered as a managed API, which is also known as [model as a service](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/maas/overview)."
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://aws.amazon.com/free": {
    "sig": "b232937cba09",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "## Get up to $200 in credits for new customers",
@@ -706,12 +705,12 @@
     "![Teal line icon of a code document with a gear and a cloud](https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/developer/approved/images/….….png) Start building on AWS with up to $200 in credits. Get access to over 90 services for up to 6 months as you build and experiment with no charges and no surprise o",
     "### Paid plan"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://azure.microsoft.com/en-us/pricing/free-trial/": {
    "sig": "b511373a80af",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Best for proof of concept and exploring capabilities.",
@@ -750,12 +749,12 @@
     "Azure is commercially available in 140 countries and regions, including those listed below. Azure free account, free services, and $200 credit don’t include sovereign cloud products in US Government, Azure China, and Azure Germany regions.",
     "Afghanistan"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://help.openai.com/en/articles/10306912-sharing-api-traffic-with-openai": {
    "sig": "43a7a92aed07",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "How do I know if I am eligible for the free tokens or if I am enrolled for the free tokens?",
@@ -768,12 +767,12 @@
     "In this example, the first seven requests are free. The eighth request would take the total past 1 million tokens, so it is charged in full. The free‑token counter resets at 00:00 UTC each day.",
     "As of March 6, 2025, tokens refresh daily at 00:00 UTC time. We made this change to allow for improved predictability and observability."
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://docs.github.com/en/copilot/get-started/plans": {
    "sig": "0bd6991d4d38",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Copilot Fusion",
@@ -809,12 +808,12 @@
     "Copilot Student",
     "Copilot Pro"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://blog.google/intl/ja-jp/company-news/technology/gemini-student-offer-google-ai/": {
    "sig": "ccda0e6a8217",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "8 月 20 日より、大学生の皆様が Gemini をさらに活用できるよう、新しい Google AI プランの新しい特典を提供しています。",
@@ -827,12 +826,12 @@
     "Google AI Plus が利用可能な 140 以上の国と地域（米国、ボリビア、アルバニア、カナダ、マカオ、香港、チュニジアを除く）の対象となる学生のみが対象です。 特典利用規約 が適用されます。有効期限は 2026 年 12 月 31 日までです。お申し込み時に有効なお支払い方法の登録が必要です。早期解約しない限り、無料体験期間終了後に Google AI Plus の通常料金（月額 725 円、または現地通貨の相当額）が自動的に請求されます。解約はいつでも可能です。",
     "2"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://gemini.google/students/": {
    "sig": "59b9f2e6e28d",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Ready to level up your learning?",
@@ -845,12 +844,12 @@
     "Eligible students only. Offer Terms apply. Redeem until December 31, 2026. Valid form of payment required at sign-up. Unless cancelled earlier, Google AI Pro will automatically charge $19.99/month after the trial ends. Cancel anytime.",
     "What Gemini Can Do"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://developers.openai.com/community/students": {
    "sig": "0745572947ea",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Codex for Students",
@@ -878,12 +877,12 @@
     "Once verification succeeds, OpenAI applies $100 in ChatGPT credits",
     "to that account for use in Codex."
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://azure.microsoft.com/en-us/free/students": {
    "sig": "da926bcd8cdf",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Azure for Students | Microsoft Azure",
@@ -919,20 +918,20 @@
     "Free (no credit card required) with a $100 credit, which can be used within 12 months on most Azure products.",
     "08/"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.perplexity.ai/students": {
    "sig": "67f20db48781",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "error",
    "why": "读取失败：HTTPError",
-   "fails": 3,
+   "fails": 4,
    "ok": null
   },
   "https://cloud.google.com/startup/ai": {
    "sig": "dd835fa8313c",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Our AI program is built to accelerate AI Startups",
@@ -957,12 +956,12 @@
     "For AI-first startups: 100% up to $250,000 USD in Google Cloud credits [1]",
     "Year 2: 20% up to an additional $100,000 USD in Google Cloud credits [1]"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://cloud.google.com/startup/benefits": {
    "sig": "9d8f19efca4e",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Technology startup planning to seek venture funding soon",
@@ -978,12 +977,12 @@
     "Up to $2,000 USD in Google Cloud credits, valid for one year [1]",
     "Training"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://aws.amazon.com/startups/credits/": {
    "sig": "344a23a1f414",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Find the right tier for you",
@@ -1003,12 +1002,12 @@
     "Self-funded? Apply for Activate Founders. Backed by a VC or accelerator? Check if they're an Activate Provider and use their Org ID to apply for the Activate Portfolio.",
     "3"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.microsoft.com/en-us/startups": {
    "sig": "5b2061317578",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Apply today",
@@ -1023,12 +1022,12 @@
     "After you're approved for Microsoft for Startups, you can start building right away with Startup credits for early development and testing, and unlock up to $5,000 in Startup credits through business verification. As your product evolves and you adopt more Azure services with sustained usage, additional Startup credits unlock, supporting your path from MVP to production. Startups can unlock up to ",
     "06"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://openai.com/business/why-openai/startups/": {
    "sig": "4796dd24749a",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "Scale",
@@ -1041,12 +1040,12 @@
     "A unique referral code from your VC",
     "A description of your product and how you plan to use the API"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.nvidia.com/en-us/startups/": {
    "sig": "88404906c00c",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "For Startups Building What’s Next in AI",
@@ -1079,12 +1078,12 @@
     "Do NVIDIA Inception members receive special access to GPUs that aren't currently available on the market?",
     "No. NVIDIA can provide contact information for GPU suppliers that may have cards, but we can’t guarantee access to specific products."
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   },
   "https://www.cloudflare.com/startups/": {
    "sig": "c9b5a1bd0672",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "ok",
    "lines": [
     "title: Startup Program | Cloudflare",
@@ -1100,7 +1099,7 @@
     "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Startup Program | Cloudflare\",\"description\":\"Up to $350k in credits and everything you need to build, deploy, and scale your applications with Cloudflare for Startups.\",\"url\":\"https://www.cloudflare.com/startups/\",\"inLanguage\":\"en\"}",
     "```"
    ],
-   "ok": "2026-12-18",
+   "ok": "2026-12-21",
    "fails": 0
   }
  }
