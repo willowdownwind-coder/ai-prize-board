@@ -6,7 +6,105 @@
 <description>AI models newly listed on OpenRouter and API price changes</description>
 <language>en</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-en.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 22:15:38 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:17:02 +0000</lastBuildDate>
+<item>
+<title>Price rise: Kimi K3.1 Pro</title>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
+<guid isPermaLink="false">price-moonshotai/kimi-k3.1-pro-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;moonshotai · Intelligence Index 43&lt;/p&gt;&lt;p&gt;$0.2298 / $8.99 per million tokens, input / output (USD) (was $0.207 / $8.1)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: DeepSeek V4.1 Flash</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.13 / $0.59 per million tokens, input / output (USD) (was $0.05 / $0.48)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: GLM 5.3</title>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">price-z-ai/glm-5.3-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.0774 / $1.55 per million tokens, input / output (USD) (was $0.0697 / $1.4)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price cut: Qwen3.8 27B (TEE)</title>
+<link>https://openrouter.ai/qwen/qwen3.8-27b:tee</link>
+<guid isPermaLink="false">price-qwen/qwen3.8-27b:tee-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.04 / $1.25 per million tokens, input / output (USD) (was $0.075 / $1.56)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Nemotron 3.5 Lightning</title>
+<link>https://openrouter.ai/nvidia/nemotron-3.5-lightning</link>
+<guid isPermaLink="false">price-nvidia/nemotron-3.5-lightning-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;nvidia&lt;/p&gt;&lt;p&gt;$0.025 / $0.1 per million tokens, input / output (USD) (was $0.02 / $0.096)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Qwen3.6 35B A3B</title>
+<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
+<guid isPermaLink="false">price-qwen/qwen3.6-35b-a3b-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.12 / $0.9 per million tokens, input / output (USD) (was $0.111 / $0.835)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: DeepSeek V4 Pro 0423</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.7454 / $1.51 per million tokens, input / output (USD) (was $0.8812 / $1.51)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Gemma 4 26B A4B </title>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-26b-a4b-it-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.0638 / $0.1913 per million tokens, input / output (USD) (was $0.0562 / $0.1688)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price cut: Qwen3.5-9B</title>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">price-qwen/qwen3.5-9b-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.081 / $0.119 per million tokens, input / output (USD) (was $0.085 / $0.125)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Kimi K2.5</title>
+<link>https://openrouter.ai/moonshotai/kimi-k2.5</link>
+<guid isPermaLink="false">price-moonshotai/kimi-k2.5-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;moonshotai&lt;/p&gt;&lt;p&gt;$0.6 / $3 per million tokens, input / output (USD) (was $0.5 / $2.5)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Qwen3 235B A22B Instruct 2507</title>
+<link>https://openrouter.ai/qwen/qwen3-235b-a22b-2507</link>
+<guid isPermaLink="false">price-qwen/qwen3-235b-a22b-2507-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.14 / $0.8 per million tokens, input / output (USD) (was $0.09 / $0.55)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price cut: Uncensored</title>
+<link>https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition</link>
+<guid isPermaLink="false">price-cognitivecomputations/dolphin-mistral-24b-venice-edition-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;cognitivecomputations&lt;/p&gt;&lt;p&gt;$0.1 / $0.45 per million tokens, input / output (USD) (was $0.2 / $0.9)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Gemma 3 4B</title>
+<link>https://openrouter.ai/google/gemma-3-4b-it</link>
+<guid isPermaLink="false">price-google/gemma-3-4b-it-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.05 / $0.1 per million tokens, input / output (USD) (was $0.04 / $0.05)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price cut: Gemma 3 27B</title>
+<link>https://openrouter.ai/google/gemma-3-27b-it</link>
+<guid isPermaLink="false">price-google/gemma-3-27b-it-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.08 / $0.16 per million tokens, input / output (USD) (was $0.08 / $0.45)&lt;/p&gt;</description>
+</item>
 <item>
 <title>Price rise: Amazon Ergo</title>
 <link>https://openrouter.ai/amazon/ergo-1.0</link>
@@ -62,6 +160,34 @@
 <guid isPermaLink="false">price-google/gemma-3-27b-it-2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.08 / $0.45 per million tokens, input / output (USD) (was $0.08 / $0.16)&lt;/p&gt;</description>
+</item>
+<item>
+<title>New model: GPT-6.2 Cyber</title>
+<link>https://openrouter.ai/openai/gpt-6.2-cyber</link>
+<guid isPermaLink="false">model-openai/gpt-6.2-cyber</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$40 / $200 per million tokens, input / output (USD)&lt;/p&gt;</description>
+</item>
+<item>
+<title>New model: Claude Opus 5.6</title>
+<link>https://openrouter.ai/anthropic/claude-opus-5.6</link>
+<guid isPermaLink="false">model-anthropic/claude-opus-5.6</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;anthropic&lt;/p&gt;&lt;p&gt;$4 / $20 per million tokens, input / output (USD)&lt;/p&gt;</description>
+</item>
+<item>
+<title>New model: Claude Sonnet 5.6</title>
+<link>https://openrouter.ai/anthropic/claude-sonnet-5.6</link>
+<guid isPermaLink="false">model-anthropic/claude-sonnet-5.6</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;anthropic&lt;/p&gt;&lt;p&gt;$2 / $10 per million tokens, input / output (USD)&lt;/p&gt;</description>
+</item>
+<item>
+<title>New model: SubQ Savant 1.5</title>
+<link>https://openrouter.ai/subquadratic/subq-savant-1.5</link>
+<guid isPermaLink="false">model-subquadratic/subq-savant-1.5</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;subquadratic&lt;/p&gt;&lt;p&gt;$0.05 / $0.25 per million tokens, input / output (USD)&lt;/p&gt;</description>
 </item>
 <item>
 <title>Price cut: Qwen4 35B A3B</title>
@@ -580,132 +706,6 @@
 <guid isPermaLink="false">model-openai/gpt-6.2-sol-pro</guid>
 <pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$2 / $10 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: GPT-6.2 Sol</title>
-<link>https://openrouter.ai/openai/gpt-6.2-sol</link>
-<guid isPermaLink="false">model-openai/gpt-6.2-sol</guid>
-<pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;openai · Intelligence Index 54&lt;/p&gt;&lt;p&gt;$2 / $10 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Hy4 flash</title>
-<link>https://openrouter.ai/tencent/hy4-flash</link>
-<guid isPermaLink="false">model-tencent/hy4-flash</guid>
-<pubDate>Mon, 16 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;tencent · Intelligence Index 22&lt;/p&gt;&lt;p&gt;$0.07 / $0.281 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Qwen4 Max</title>
-<link>https://openrouter.ai/qwen/qwen4-max</link>
-<guid isPermaLink="false">model-qwen/qwen4-max</guid>
-<pubDate>Mon, 16 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen · Intelligence Index 39&lt;/p&gt;&lt;p&gt;$1.43 / $4.28 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Ling 3.2 Flash</title>
-<link>https://openrouter.ai/inclusionai/ling-3.2-flash</link>
-<guid isPermaLink="false">model-inclusionai/ling-3.2-flash</guid>
-<pubDate>Fri, 13 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;inclusionai · Intelligence Index 29&lt;/p&gt;&lt;p&gt;$0.3 / $0.9 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Gemini 4 Hydrogen</title>
-<link>https://openrouter.ai/google/gemini-4-hydrogen</link>
-<guid isPermaLink="false">model-google/gemini-4-hydrogen</guid>
-<pubDate>Thu, 12 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google · Intelligence Index 50&lt;/p&gt;&lt;p&gt;$1.5 / $7.5 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: ERNIE-5.5-Flash-Preview</title>
-<link>https://openrouter.ai/baidu/ernie-5.5-flash-preview</link>
-<guid isPermaLink="false">model-baidu/ernie-5.5-flash-preview</guid>
-<pubDate>Tue, 10 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;baidu · Intelligence Index 29&lt;/p&gt;&lt;p&gt;$0.28 / $1.13 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: ERNIE-Light-DT-1.0</title>
-<link>https://openrouter.ai/baidu/ernie-light-dt-1.0-intl</link>
-<guid isPermaLink="false">model-baidu/ernie-light-dt-1.0-intl</guid>
-<pubDate>Tue, 10 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;baidu&lt;/p&gt;&lt;p&gt;$1.13 / $3.94 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Gemini 4 Carbon</title>
-<link>https://openrouter.ai/google/gemini-4-carbon</link>
-<guid isPermaLink="false">model-google/gemini-4-carbon</guid>
-<pubDate>Tue, 10 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google · Intelligence Index 55&lt;/p&gt;&lt;p&gt;$4 / $20 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Inkling 2 Small</title>
-<link>https://openrouter.ai/thinkingmachines/inkling-2-small</link>
-<guid isPermaLink="false">model-thinkingmachines/inkling-2-small</guid>
-<pubDate>Mon, 09 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;thinkingmachines · Intelligence Index 28&lt;/p&gt;&lt;p&gt;$0.15 / $0.5 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Claude Fable 5.2</title>
-<link>https://openrouter.ai/anthropic/claude-fable-5.2</link>
-<guid isPermaLink="false">model-anthropic/claude-fable-5.2</guid>
-<pubDate>Mon, 09 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;anthropic · Intelligence Index 62&lt;/p&gt;&lt;p&gt;$8 / $40 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Muse Ember</title>
-<link>https://openrouter.ai/meta/muse-ember</link>
-<guid isPermaLink="false">model-meta/muse-ember</guid>
-<pubDate>Mon, 09 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;meta&lt;/p&gt;&lt;p&gt;$0.1 / $0.5 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Claude Mythos 5.2</title>
-<link>https://openrouter.ai/anthropic/claude-mythos-5.2</link>
-<guid isPermaLink="false">model-anthropic/claude-mythos-5.2</guid>
-<pubDate>Mon, 09 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;anthropic&lt;/p&gt;&lt;p&gt;$8 / $40 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: LFM3-1.7B</title>
-<link>https://openrouter.ai/liquid/lfm-3-1.7b</link>
-<guid isPermaLink="false">model-liquid/lfm-3-1.7b</guid>
-<pubDate>Fri, 06 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;liquid&lt;/p&gt;&lt;p&gt;$0.08 / $0.2 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Gemini Omni 1.2 Flash</title>
-<link>https://openrouter.ai/google/gemini-omni-1.2-flash</link>
-<guid isPermaLink="false">model-google/gemini-omni-1.2-flash</guid>
-<pubDate>Thu, 05 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$1.5 / $9 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Mi:dm K 3.0 Pro</title>
-<link>https://openrouter.ai/kt/midm-k-3.0-pro</link>
-<guid isPermaLink="false">model-kt/midm-k-3.0-pro</guid>
-<pubDate>Thu, 05 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;kt&lt;/p&gt;&lt;p&gt;$0.2 / $0.8 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Gemini Omni 1.1 Flash</title>
-<link>https://openrouter.ai/google/gemini-omni-1.1-flash</link>
-<guid isPermaLink="false">model-google/gemini-omni-1.1-flash</guid>
-<pubDate>Wed, 04 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$1.5 / $9 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Ripple 65B Preview</title>
-<link>https://openrouter.ai/ricursiveai/ripple-65b-preview</link>
-<guid isPermaLink="false">model-ricursiveai/ripple-65b-preview</guid>
-<pubDate>Wed, 04 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;ricursiveai&lt;/p&gt;&lt;p&gt;$0.2 / $0.6 per million tokens, input / output (USD)&lt;/p&gt;</description>
-</item>
-<item>
-<title>New model: Hy4</title>
-<link>https://openrouter.ai/tencent/hy4</link>
-<guid isPermaLink="false">model-tencent/hy4</guid>
-<pubDate>Wed, 04 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;tencent · Intelligence Index 32&lt;/p&gt;&lt;p&gt;$0.417 / $1.25 per million tokens, input / output (USD)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
