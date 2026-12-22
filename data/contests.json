@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:17+09:00",
- "count": 110,
+ "updated": "2026-12-23T07:07+09:00",
+ "count": 109,
  "contests": [
   {
    "src": "aibetas",
@@ -411,30 +411,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/ai-film-ads-awards-india-2026",
-   "region": "global",
-   "name": "AI Film & Ads Awards India",
-   "organizer": "KM Universe",
-   "url": "https://filmfreeway.com/aifilmawardsIndia",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Crystal Brain Award + category prizes Crystal Brain Award for the top winner 5 competitive categories: Best Short Hybrid (0-5 min), Best Feature Hybrid (6-30 min), Best Impact (0-5 min), Best Concept…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open globally, films 0-30 minutes",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "India's international AI film + ads awards from KM Universe — five competitive categories all eligible for the Crystal Brain Award. Currently offering a 50% discount with code AIFILMAWARDSMUMBAI. One of the few AI awards specifically welcoming both narrative…",
-   "online": false,
-   "event": "2026-12-31",
-   "id": "4dd62dfdcc"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/ai-film-awards-las-vegas-2026",
    "region": "global",
    "name": "AI Film Awards Las Vegas",
@@ -456,6 +432,30 @@
    "online": false,
    "event": "2026-12-31",
    "id": "e916e0841e"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/ai-film-ads-awards-india-2026",
+   "region": "global",
+   "name": "AI Film & Ads Awards India",
+   "organizer": "KM Universe",
+   "url": "https://filmfreeway.com/aifilmawardsIndia",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Crystal Brain Award + category prizes Crystal Brain Award for the top winner 5 competitive categories: Best Short Hybrid (0-5 min), Best Feature Hybrid (6-30 min), Best Impact (0-5 min), Best Concept…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open globally, films 0-30 minutes",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "India's international AI film + ads awards from KM Universe — five competitive categories all eligible for the Crystal Brain Award. Currently offering a 50% discount with code AIFILMAWARDSMUMBAI. One of the few AI awards specifically welcoming both narrative…",
+   "online": false,
+   "event": "2026-12-31",
+   "id": "4dd62dfdcc"
   },
   {
    "src": "aifilmcontests",
@@ -1645,29 +1645,6 @@
    "online": false,
    "event": "2027-04-22",
    "id": "51727ce80d"
-  },
-  {
-   "src": "koubo",
-   "src_url": "https://koubo.jp/contest/410158",
-   "region": "jp",
-   "name": "第3回 RECERQA AI Agent Tournament（大学生・大学院生向けAIエージェント開発トーナメント）",
-   "organizer": "株式会社リチェルカ",
-   "url": "https://ai-agent-tournament.recerqa.com/2027-winter/?utm_source=k_koubo_nanako#notify",
-   "deadline": "2027-02-19",
-   "time": null,
-   "cat": [
-    "idea"
-   ],
-   "lang": "ja",
-   "prize_text": "賞金100万円（Grand Champion 1名）",
-   "prize_amt": 1000000,
-   "prize_cur": "JPY",
-   "elig": "大学生・大学院生（学部・学年・専攻は問いません）。地域予選（東京・大阪）とFINAL（千葉県木更津市）に参加できる方。",
-   "tools": null,
-   "free": null,
-   "summary": null,
-   "ai_focus": true,
-   "id": "5639a83b09"
   },
   {
    "src": "aibetas",

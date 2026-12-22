@@ -6,7 +6,56 @@
 <description>OpenRouter 新收录的 AI 模型和 API 价格变动</description>
 <language>zh-cn</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-zh.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 22:17:02 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 22:07:00 +0000</lastBuildDate>
+<item>
+<title>涨价：DeepSeek V4.1 Flash 1214</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek · 智能指数 38&lt;/p&gt;&lt;p&gt;$0.15 / $0.6 每百万 tokens 输入 / 输出（美元） (原价 $0.034 / $0.6)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：GLM 5.3 Flash</title>
+<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
+<guid isPermaLink="false">price-z-ai/glm-5.3-flash-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;z-ai · 智能指数 26&lt;/p&gt;&lt;p&gt;$0.11 / $0.6 每百万 tokens 输入 / 输出（美元） (原价 $0.042 / $0.184)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：DeepSeek V4 Pro 0423</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.7116 / $1.52 每百万 tokens 输入 / 输出（美元） (原价 $0.7454 / $1.51)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：GLM 5.1</title>
+<link>https://openrouter.ai/z-ai/glm-5.1</link>
+<guid isPermaLink="false">price-z-ai/glm-5.1-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$1.25 / $4 每百万 tokens 输入 / 输出（美元） (原价 $0.966 / $3.04)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：Qwen3.5-9B</title>
+<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
+<guid isPermaLink="false">price-qwen/qwen3.5-9b-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.085 / $0.125 每百万 tokens 输入 / 输出（美元） (原价 $0.081 / $0.119)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：gpt-oss-120b</title>
+<link>https://openrouter.ai/openai/gpt-oss-120b</link>
+<guid isPermaLink="false">price-openai/gpt-oss-120b-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$0.09 / $0.36 每百万 tokens 输入 / 输出（美元） (原价 $0.037 / $0.17)&lt;/p&gt;</description>
+</item>
+<item>
+<title>降价：Gemma 3 4B</title>
+<link>https://openrouter.ai/google/gemma-3-4b-it</link>
+<guid isPermaLink="false">price-google/gemma-3-4b-it-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.04 / $0.05 每百万 tokens 输入 / 输出（美元） (原价 $0.05 / $0.1)&lt;/p&gt;</description>
+</item>
 <item>
 <title>涨价：Kimi K3.1 Pro</title>
 <link>https://openrouter.ai/moonshotai/kimi-k3.1-pro</link>
@@ -173,21 +222,21 @@
 <link>https://openrouter.ai/anthropic/claude-opus-5.6</link>
 <guid isPermaLink="false">model-anthropic/claude-opus-5.6</guid>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;anthropic&lt;/p&gt;&lt;p&gt;$4 / $20 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
+<description>&lt;p&gt;anthropic · 智能指数 65&lt;/p&gt;&lt;p&gt;$4 / $20 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 <item>
 <title>新模型：Claude Sonnet 5.6</title>
 <link>https://openrouter.ai/anthropic/claude-sonnet-5.6</link>
 <guid isPermaLink="false">model-anthropic/claude-sonnet-5.6</guid>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;anthropic&lt;/p&gt;&lt;p&gt;$2 / $10 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
+<description>&lt;p&gt;anthropic · 智能指数 59&lt;/p&gt;&lt;p&gt;$2 / $10 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 <item>
 <title>新模型：SubQ Savant 1.5</title>
 <link>https://openrouter.ai/subquadratic/subq-savant-1.5</link>
 <guid isPermaLink="false">model-subquadratic/subq-savant-1.5</guid>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;subquadratic&lt;/p&gt;&lt;p&gt;$0.05 / $0.25 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
+<description>&lt;p&gt;subquadratic · 智能指数 37&lt;/p&gt;&lt;p&gt;$0.05 / $0.25 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 <item>
 <title>降价：Qwen4 35B A3B</title>
@@ -488,7 +537,7 @@
 <link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
 <guid isPermaLink="false">model-meta/muse-glimmer-1.5</guid>
 <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;meta&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
+<description>&lt;p&gt;meta · 智能指数 31&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 <item>
 <title>新模型：Gemini Helium</title>
@@ -533,11 +582,18 @@
 <description>&lt;p&gt;juice&lt;/p&gt;&lt;p&gt;$3.2 / $17.6 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 <item>
+<title>新模型：Toolcall Fast</title>
+<link>https://openrouter.ai/scaledown/toolcall-fast</link>
+<guid isPermaLink="false">model-scaledown/toolcall-fast</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;scaledown&lt;/p&gt;&lt;p&gt;$0.04 / $0 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
+</item>
+<item>
 <title>新模型：DeepSeek V4.1 Flash 1214</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
 <guid isPermaLink="false">model-deepseek/deepseek-v4.1-flash-1214</guid>
 <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 智能指数 38&lt;/p&gt;&lt;p&gt;$0.034 / $0.6 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
+<description>&lt;p&gt;deepseek · 智能指数 38&lt;/p&gt;&lt;p&gt;$0.15 / $0.6 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 <item>
 <title>新模型：DeepSeek V4.1 Flash 1214 (TEE)</title>
@@ -650,62 +706,6 @@
 <guid isPermaLink="false">model-xiaomi/mimo-v2.6-flash-mopd</guid>
 <pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;xiaomi&lt;/p&gt;&lt;p&gt;$0.5 / $1 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：Inkling 2 Mini</title>
-<link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
-<guid isPermaLink="false">model-thinkingmachines/inkling-2-mini</guid>
-<pubDate>Sat, 21 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;thinkingmachines · 智能指数 19&lt;/p&gt;&lt;p&gt;$0.0248 / $0.099 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：Inkling 2 Mini (TEE)</title>
-<link>https://openrouter.ai/thinkingmachines/inkling-2-mini:tee</link>
-<guid isPermaLink="false">model-thinkingmachines/inkling-2-mini:tee</guid>
-<pubDate>Sat, 21 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;thinkingmachines · 智能指数 19&lt;/p&gt;&lt;p&gt;$0.06 / $0.24 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：DaisyRose 27B</title>
-<link>https://openrouter.ai/radixark/daisyrose-27b</link>
-<guid isPermaLink="false">model-radixark/daisyrose-27b</guid>
-<pubDate>Sat, 21 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;radixark&lt;/p&gt;&lt;p&gt;$0.2 / $2.5 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：Pixtral Large 2502</title>
-<link>https://openrouter.ai/mistralai/pixtral-large-2502</link>
-<guid isPermaLink="false">model-mistralai/pixtral-large-2502</guid>
-<pubDate>Fri, 20 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;mistralai&lt;/p&gt;&lt;p&gt;$2 / $6 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：Gemini 4 Neon</title>
-<link>https://openrouter.ai/google/gemini-4-neon</link>
-<guid isPermaLink="false">model-google/gemini-4-neon</guid>
-<pubDate>Wed, 18 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google · 智能指数 59&lt;/p&gt;&lt;p&gt;$3 / $15 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：GPT-6.2 Astra Pro</title>
-<link>https://openrouter.ai/openai/gpt-6.2-astra-pro</link>
-<guid isPermaLink="false">model-openai/gpt-6.2-astra-pro</guid>
-<pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$8 / $40 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：GPT-6.2 Astra</title>
-<link>https://openrouter.ai/openai/gpt-6.2-astra</link>
-<guid isPermaLink="false">model-openai/gpt-6.2-astra</guid>
-<pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$8 / $40 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新模型：GPT-6.2 Sol Pro</title>
-<link>https://openrouter.ai/openai/gpt-6.2-sol-pro</link>
-<guid isPermaLink="false">model-openai/gpt-6.2-sol-pro</guid>
-<pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$2 / $10 每百万 tokens 输入 / 输出（美元）&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
