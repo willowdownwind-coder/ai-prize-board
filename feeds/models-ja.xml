@@ -6,7 +6,70 @@
 <description>OpenRouter に新しく登録されたAIモデルと API 価格の変更</description>
 <language>ja</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-ja.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 22:08:15 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:21:35 +0000</lastBuildDate>
+<item>
+<title>値上げ：DeepSeek V4.1 Flash 1214</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.02 / $0.1 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.01 / $0.12)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Inkling 2 Mini</title>
+<link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
+<guid isPermaLink="false">price-thinkingmachines/inkling-2-mini-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;thinkingmachines · 知能指数 19&lt;/p&gt;&lt;p&gt;$0.0248 / $0.099 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.06 / $0.24)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Hy4 flash</title>
+<link>https://openrouter.ai/tencent/hy4-flash</link>
+<guid isPermaLink="false">price-tencent/hy4-flash-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;tencent · 知能指数 22&lt;/p&gt;&lt;p&gt;$0.035 / $0.1405 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.07 / $0.281)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：GLM 5.3</title>
+<link>https://openrouter.ai/z-ai/glm-5.3</link>
+<guid isPermaLink="false">price-z-ai/glm-5.3-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.45 / $2 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.0774 / $1.55)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：Kimi K3 (TEE)</title>
+<link>https://openrouter.ai/moonshotai/kimi-k3:tee</link>
+<guid isPermaLink="false">price-moonshotai/kimi-k3:tee-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;moonshotai&lt;/p&gt;&lt;p&gt;$2.3 / $12 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $1.85 / $9.5)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：DeepSeek V4 Pro 0423</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.8789 / $1.51 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.6947 / $1.55)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：GLM 5.1</title>
+<link>https://openrouter.ai/z-ai/glm-5.1</link>
+<guid isPermaLink="false">price-z-ai/glm-5.1-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.966 / $3.04 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $1.25 / $4)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Qwen3.5-35B-A3B</title>
+<link>https://openrouter.ai/qwen/qwen3.5-35b-a3b</link>
+<guid isPermaLink="false">price-qwen/qwen3.5-35b-a3b-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.14 / $1 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.15 / $1)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Llama 3.1 8B Instruct</title>
+<link>https://openrouter.ai/meta-llama/llama-3.1-8b-instruct</link>
+<guid isPermaLink="false">price-meta-llama/llama-3.1-8b-instruct-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;meta-llama&lt;/p&gt;&lt;p&gt;$0.02 / $0.04 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.05 / $0.08)&lt;/p&gt;</description>
+</item>
 <item>
 <title>値上げ：Juice 1</title>
 <link>https://openrouter.ai/juice/juice-1</link>
@@ -19,14 +82,14 @@
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
 <guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214-2026-12-24</guid>
 <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.01 / $0.12 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.15 / $0.6)&lt;/p&gt;</description>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.01 / $0.12 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.15 / $0.6)&lt;/p&gt;</description>
 </item>
 <item>
 <title>値下げ：DeepSeek V4.1 Flash 1214 (TEE)</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
 <guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214:tee-2026-12-24</guid>
 <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.21 / $1.1 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.55 / $1.4)&lt;/p&gt;</description>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.21 / $1.1 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.55 / $1.4)&lt;/p&gt;</description>
 </item>
 <item>
 <title>値上げ：Inkling 2 Mini</title>
@@ -92,11 +155,18 @@
 <description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.05 / $0.1 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.04 / $0.05)&lt;/p&gt;</description>
 </item>
 <item>
+<title>新モデル：Hy4.1 flash</title>
+<link>https://openrouter.ai/tencent/hy4.1-flash</link>
+<guid isPermaLink="false">model-tencent/hy4.1-flash</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;tencent&lt;/p&gt;&lt;p&gt;$0.035 / $0.1405 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
+</item>
+<item>
 <title>値上げ：DeepSeek V4.1 Flash 1214</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
 <guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214-2026-12-23</guid>
 <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.15 / $0.6 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.034 / $0.6)&lt;/p&gt;</description>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.15 / $0.6 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.034 / $0.6)&lt;/p&gt;</description>
 </item>
 <item>
 <title>値上げ：GLM 5.3 Flash</title>
@@ -320,7 +390,7 @@
 <link>https://openrouter.ai/subquadratic/subq-savant-1.5</link>
 <guid isPermaLink="false">model-subquadratic/subq-savant-1.5</guid>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;subquadratic · 知能指数 37&lt;/p&gt;&lt;p&gt;$0.05 / $0.25 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
+<description>&lt;p&gt;subquadratic · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.05 / $0.25 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
 </item>
 <item>
 <title>値下げ：Qwen4 35B A3B</title>
@@ -397,14 +467,14 @@
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
 <guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214-2026-12-19</guid>
 <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.034 / $0.6 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.034 / $0.46)&lt;/p&gt;</description>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.034 / $0.6 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.034 / $0.46)&lt;/p&gt;</description>
 </item>
 <item>
 <title>値下げ：DeepSeek V4.1 Flash 1214 (TEE)</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
 <guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214:tee-2026-12-19</guid>
 <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.55 / $1.4 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.6 / $1.45)&lt;/p&gt;</description>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.55 / $1.4 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.6 / $1.45)&lt;/p&gt;</description>
 </item>
 <item>
 <title>値下げ：MiniMax M3.1 Flash</title>
@@ -488,7 +558,7 @@
 <link>https://openrouter.ai/mistralai/mistral-5-nano</link>
 <guid isPermaLink="false">price-mistralai/mistral-5-nano-2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;mistralai · 知能指数 33&lt;/p&gt;&lt;p&gt;$0.042 / $0.12 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.0525 / $0.15)&lt;/p&gt;</description>
+<description>&lt;p&gt;mistralai · 知能指数 34&lt;/p&gt;&lt;p&gt;$0.042 / $0.12 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.0525 / $0.15)&lt;/p&gt;</description>
 </item>
 <item>
 <title>値上げ：Qwen4 35B A3B</title>
@@ -636,76 +706,6 @@
 <guid isPermaLink="false">model-mistralai/mistral-5-flash</guid>
 <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;mistralai · 知能指数 37&lt;/p&gt;&lt;p&gt;$0.084 / $0.24 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Mistral 5 Nano</title>
-<link>https://openrouter.ai/mistralai/mistral-5-nano</link>
-<guid isPermaLink="false">model-mistralai/mistral-5-nano</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;mistralai · 知能指数 33&lt;/p&gt;&lt;p&gt;$0.042 / $0.12 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Nex-IC</title>
-<link>https://openrouter.ai/nex-agi/nex-ic</link>
-<guid isPermaLink="false">model-nex-agi/nex-ic</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;nex-agi&lt;/p&gt;&lt;p&gt;$0.6 / $2.4 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Lyria 4</title>
-<link>https://openrouter.ai/google/lyria-4</link>
-<guid isPermaLink="false">model-google/lyria-4</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0 / $0 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Juice 1</title>
-<link>https://openrouter.ai/juice/juice-1</link>
-<guid isPermaLink="false">model-juice/juice-1</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;juice&lt;/p&gt;&lt;p&gt;$4 / $22 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Toolcall Fast</title>
-<link>https://openrouter.ai/scaledown/toolcall-fast</link>
-<guid isPermaLink="false">model-scaledown/toolcall-fast</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;scaledown&lt;/p&gt;&lt;p&gt;$0.04 / $0 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：DeepSeek V4.1 Flash 1214</title>
-<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-<guid isPermaLink="false">model-deepseek/deepseek-v4.1-flash-1214</guid>
-<pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.01 / $0.12 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：DeepSeek V4.1 Flash 1214 (TEE)</title>
-<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
-<guid isPermaLink="false">model-deepseek/deepseek-v4.1-flash-1214:tee</guid>
-<pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 38&lt;/p&gt;&lt;p&gt;$0.21 / $1.1 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：GPT-6.3 Astra</title>
-<link>https://openrouter.ai/openai/gpt-6.3-astra</link>
-<guid isPermaLink="false">model-openai/gpt-6.3-astra</guid>
-<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;openai · 知能指数 61&lt;/p&gt;&lt;p&gt;$8 / $40 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Nano Banana 3</title>
-<link>https://openrouter.ai/google/gemini-nano-banana-3</link>
-<guid isPermaLink="false">model-google/gemini-nano-banana-3</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$1.5 / $7.5 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Muse Ember 1.1</title>
-<link>https://openrouter.ai/meta/muse-ember-1.1</link>
-<guid isPermaLink="false">model-meta/muse-ember-1.1</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;meta · 知能指数 37&lt;/p&gt;&lt;p&gt;$0.07 / $0.35 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
