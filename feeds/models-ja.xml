@@ -6,7 +6,49 @@
 <description>OpenRouter に新しく登録されたAIモデルと API 価格の変更</description>
 <language>ja</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-ja.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 22:21:35 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 22:06:12 +0000</lastBuildDate>
+<item>
+<title>値上げ：DeepSeek V4.1 Flash 1017</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1017-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek · 知能指数 31&lt;/p&gt;&lt;p&gt;$0.04 / $0.3 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.098 / $0.294)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：DeepSeek V4.1 Flash</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.05 / $0.24 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.13 / $0.59)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：DeepSeek V4 Pro 0813</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-0813-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$1.32 / $3.96 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.66 / $1.98)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：DeepSeek V4 Pro 0423</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.89 / $1.51 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.8789 / $1.51)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Gemma 4 26B A4B </title>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-26b-a4b-it-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.0562 / $0.1688 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.0638 / $0.1913)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Gemma 4 31B</title>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-31b-it-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.089 / $0.148 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.2 / $0.4)&lt;/p&gt;</description>
+</item>
 <item>
 <title>値上げ：DeepSeek V4.1 Flash 1214</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
@@ -69,6 +111,13 @@
 <guid isPermaLink="false">price-meta-llama/llama-3.1-8b-instruct-2026-12-25</guid>
 <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;meta-llama&lt;/p&gt;&lt;p&gt;$0.02 / $0.04 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.05 / $0.08)&lt;/p&gt;</description>
+</item>
+<item>
+<title>新モデル：Kimi K3.2 Flash</title>
+<link>https://openrouter.ai/moonshotai/kimi-k3.2-flash</link>
+<guid isPermaLink="false">model-moonshotai/kimi-k3.2-flash</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;moonshotai&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
 </item>
 <item>
 <title>値上げ：Juice 1</title>
@@ -657,55 +706,6 @@
 <guid isPermaLink="false">price-google/gemma-4-31b-it:tee-2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.12 / $0.37 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.096 / $0.296)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値上げ：Qwen3.5-9B</title>
-<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
-<guid isPermaLink="false">price-qwen/qwen3.5-9b-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.085 / $0.125 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.076 / $0.112)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：Qwen3.5-9B</title>
-<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
-<guid isPermaLink="false">price-qwen/qwen3.5-9b-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.063 / $0.092 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.085 / $0.125)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値上げ：Qwen3.5-9B</title>
-<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
-<guid isPermaLink="false">price-qwen/qwen3.5-9b-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.085 / $0.125 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.063 / $0.092)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値上げ：Qwen3.5-27B (TEE)</title>
-<link>https://openrouter.ai/qwen/qwen3.5-27b:tee</link>
-<guid isPermaLink="false">price-qwen/qwen3.5-27b:tee-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.225 / $1.88 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.18 / $1.5)&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Muse Glimmer 1.5</title>
-<link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
-<guid isPermaLink="false">model-meta/muse-glimmer-1.5</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;meta · 知能指数 31&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Gemini Helium</title>
-<link>https://openrouter.ai/google/gemini-helium</link>
-<guid isPermaLink="false">model-google/gemini-helium</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;google · 知能指数 55&lt;/p&gt;&lt;p&gt;$1.5 / $7.5 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
-</item>
-<item>
-<title>新モデル：Mistral 5 Flash</title>
-<link>https://openrouter.ai/mistralai/mistral-5-flash</link>
-<guid isPermaLink="false">model-mistralai/mistral-5-flash</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;mistralai · 知能指数 37&lt;/p&gt;&lt;p&gt;$0.084 / $0.24 100万トークンあたり 入力 / 出力（米ドル）&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

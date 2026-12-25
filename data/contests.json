@@ -1,129 +1,7 @@
 {
- "updated": "2026-12-25T07:21+09:00",
- "count": 115,
+ "updated": "2026-12-26T07:06+09:00",
+ "count": 113,
  "contests": [
-  {
-   "src": "manual",
-   "src_url": "https://prtimes.jp/main/html/rd/p/000000056.000131648.html",
-   "region": "jp",
-   "name": "Pollo AI クリスマス動画チャレンジ",
-   "organizer": "Pollo AI（COCOSOFT TECHNOLOGY PTE. LTD）",
-   "url": "https://prtimes.jp/main/html/rd/p/000000056.000131648.html",
-   "deadline": "2026-12-25",
-   "time": "23:59",
-   "cat": [
-    "video"
-   ],
-   "lang": "ja",
-   "prize_text": "賞金総額123,000円＋10,000 Pollo AIクレジット",
-   "prize_amt": 123000,
-   "prize_cur": "JPY",
-   "elig": "公式Xの告知投稿を引用リポストし、動画を添付して応募",
-   "tools": "Pollo MCP 2.0",
-   "free": true,
-   "summary": "テーマ「あなたのクリスマスを、動画に。」。Pollo MCP 2.0で作る20〜40秒のオリジナル動画。",
-   "ai_focus": true,
-   "id": "b0bc8b1cb6"
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/santa-auditions-2026",
-   "region": "global",
-   "name": "Santa Auditions (Magnific x Kling)",
-   "organizer": "Magnific & Kling (Kuaishou)",
-   "url": "https://www.magnific.com/santa-auditions",
-   "deadline": "2026-12-25",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "$50,000 total ( $25,000 / $15,000 / $10,000 for 1st-3rd) First place $25,000 Second place $15,000 Third place $10,000",
-   "prize_amt": 50000,
-   "prize_cur": "USD",
-   "elig": "Individuals 18+ (age of majority where they live) and companies, in any country where entering and paying the prize is legal. Staff of the organizer or judging companies, and their families, cannot e…",
-   "tools": "Kling 4.0 (required, via Magnific)",
-   "free": true,
-   "summary": "A branded $50,000 AI film contest: make a 15-60 second audition film casting your best fictional Santa candidate, generated with Kling 4.0 inside Magnific, then post it publicly to enter.",
-   "online": true,
-   "event": "2027-01-14",
-   "id": "1b1d92491e"
-  },
-  {
-   "src": "aibetas",
-   "src_url": "https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026",
-   "region": "cn",
-   "name": "周深《生如歌》AIMV创作大赛",
-   "organizer": "可灵AI（官方主办）；WaytoAGI（深度AI合作伙伴、社区联合发起）",
-   "url": "https://hackathon.waytoagi.com/c/kling-aimv",
-   "deadline": "2026-12-25",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "zh",
-   "prize_text": "官方最高现金奖18,888元＋12,000灵感值；WaytoAGI另设2万元社区专项奖池，可叠加",
-   "prize_amt": 20000,
-   "prize_cur": "CNY",
-   "elig": null,
-   "tools": null,
-   "free": null,
-   "summary": "周深《生如歌》AIMV创作大赛征集不少于60秒、1080P及以上的AI音乐影像，至少70%内容须由可灵AI生成。官方最高现金奖18,888元，WaytoAGI另设2万元社区专项奖池，作品征集于2026年12月25日截止。",
-   "ctype": "AI视频",
-   "id": "252900960b"
-  },
-  {
-   "src": "aibetas",
-   "src_url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026",
-   "region": "cn",
-   "name": "TRAE AI全国大学生创造力大赛",
-   "organizer": "TRAE",
-   "url": "https://bytedance.larkoffice.com/share/base/form/shrcn539jr8IZzvnPwMQbMTXYlb",
-   "deadline": "2026-12-25",
-   "time": null,
-   "cat": [
-    "dev"
-   ],
-   "lang": "zh",
-   "prize_text": "近20万元奖池（含现金与京东卡），个人最高3万元税前比赛奖金",
-   "prize_amt": 200000,
-   "prize_cur": "CNY",
-   "elig": null,
-   "tools": null,
-   "free": null,
-   "summary": "TRAE AI全国大学生创造力大赛面向全日制高校在校生，仅限个人参赛，须使用TRAE从零完成作品。设学习科研、校园生活、社会公益、AI硬件四赛道，近20万元奖池（含现金和京东卡），个人最高3万元税前奖金，2026年12月25日截止。",
-   "ctype": "AI应用",
-   "id": "f21e5be5ad"
-  },
-  {
-   "src": "koubo",
-   "src_url": "https://koubo.jp/contest/388048",
-   "region": "jp",
-   "name": "第6回 BrainBrunn ART AWARD2027",
-   "organizer": "BrainBrunnGALLERY",
-   "url": "https://www.brain-brunn.com/bbaa2027/",
-   "deadline": "2026-12-25",
-   "time": null,
-   "cat": [
-    "image"
-   ],
-   "lang": "ja",
-   "prize_text": "最優秀賞（Brunn大賞）｜個展開催",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "資格不問",
-   "tools": null,
-   "free": null,
-   "summary": "BrainBrunn ART AWARDは、東京・八王子を拠点とするBrainBrunnGALLERYが主催する、 現代美術の公募展です。",
-   "ai_focus": false,
-   "id": "042aa0d55e",
-   "also": [
-    {
-     "src": "compenavi",
-     "src_url": "https://compe.sterfield.jp/brainbrunn-art-award-2027/"
-    }
-   ]
-  },
   {
    "src": "aibetas",
    "src_url": "https://www.aibetas.com/aigc_events/kling-45-action-2026",
@@ -267,30 +145,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/csfcca-intl-ai-film-festival-2026",
-   "region": "global",
-   "name": "CSFCCA International AI Film Festival 2026",
-   "organizer": "CSFCCA",
-   "url": "https://filmfreeway.com/CSFCCAAIFilmFestival",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Golden Mars Grand Prize statuette + Taipei screening and industry exchange Golden Mars Grand Prize — statuette awarded to the annual winner Quarterly competition rounds feeding an annual shortlist Ce…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open worldwide to creators using AI technologies in narrative shorts, animation, music videos, experimental films, concept trailers, commercials and visual projects.",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "The Golden Mars Grand Prize is up for grabs in Taipei — quarterly rounds mean your film can qualify all year. The Fall 2026 round closed Sept 30; the Winter 2026 round is open now, with a Dec 10 regular deadline and Dec 31 final deadline. In-person screening…",
-   "online": false,
-   "event": "2027-02-26",
-   "id": "fa89340f90"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/ai-film-awards-las-vegas-2026",
    "region": "global",
    "name": "AI Film Awards Las Vegas",
@@ -312,54 +166,6 @@
    "online": false,
    "event": "2026-12-31",
    "id": "e916e0841e"
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/neocinema-ai-film-festival-2026",
-   "region": "global",
-   "name": "NeoCinema AI Film Festival — The Statuette for Algorithmic Art",
-   "organizer": "NeoCinema",
-   "url": "https://filmfreeway.com/NeoCinemaAIFilmFestival",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "NeoCinema AI Statuette Official NeoCinema AI Statuette (custom-fabricated) Featured Winner Profile + Interview Full festival-season promotion across social",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Original AI work under 3 min. English subtitles required for non-English films. Filmmaker must own all rights",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "A new statuette enters the AI film circuit. NeoCinema awards a custom-fabricated trophy plus dedicated winner profiles across festival channels — three categories cover AI music videos, microshorts under 3 min, and hybrid live-action/AI films. Built for filmm…",
-   "online": false,
-   "event": "2026-12-31",
-   "id": "7cc8ff6a64"
-  },
-  {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/waiff-africa-abidjan-2027",
-   "region": "global",
-   "name": "WAIFF Africa — Abidjan 2027",
-   "organizer": "World AI Film Festival (WAIFF) / Institut EuropIA",
-   "url": "https://worldaifilmfestival.com/abidjan/",
-   "deadline": "2026-12-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Festival selection; top 5 films advance to WAIFF Cannes 2027 Road to Cannes Selection (no cash prize published)",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open only to creators of, or legally residing in: Benin, Burkina Faso, Cote d'Ivoire, Guinea, Mali, Mauritania, Nigeria, Senegal, Chad, Togo. Fully AI-generated or hybrid (AI + live-action) works eli…",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "Pan-African regional edition of the World AI Film Festival based in Abidjan, open to creators from ten Francophone West/Central African countries; the five jury-selected films advance to the WAIFF Cannes 2027 Road to Cannes Selection.",
-   "online": false,
-   "event": "2027-02-06",
-   "id": "cb3813730b"
   },
   {
    "src": "aifilmcontests",
@@ -411,27 +217,75 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/reel-sessions-black-ai-film-festival-2026",
+   "src_url": "https://aifilmcontests.com/contests/neocinema-ai-film-festival-2026",
    "region": "global",
-   "name": "Reel Sessions: The Black AI Film Festival",
-   "organizer": "Playground Pastime & The Referral Store, LLC (Founder/Curator: Kimberly Offord)",
-   "url": "https://filmfreeway.com/ReelSessionsBlackAIFilmFest",
+   "name": "NeoCinema AI Film Festival — The Statuette for Algorithmic Art",
+   "organizer": "NeoCinema",
+   "url": "https://filmfreeway.com/NeoCinemaAIFilmFestival",
    "deadline": "2026-12-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "Official Selection laurels; annual Film of the Year, Visionary of the Year, and Audience Choice awards Quarterly: Best Film, Best Afro-Futures Film, Best Micro-Series Pilot, Curator's Choice Annual:…",
+   "prize_text": "NeoCinema AI Statuette Official NeoCinema AI Statuette (custom-fabricated) Featured Winner Profile + Interview Full festival-season promotion across social",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Open to filmmakers worldwide; fully online.",
-   "tools": "AI-assisted",
+   "elig": "Original AI work under 3 min. English subtitles required for non-English films. Filmmaker must own all rights",
+   "tools": "Any AI tool",
    "free": null,
-   "summary": "A quarterly showcase built specifically for Black creators working with AI — one of the few recurring AI film programs centered on Afro-Futurism and Black storytelling. Reel Sessions welcomes AI-assisted, AI-generated, and AI-themed short films where AI serve…",
+   "summary": "A new statuette enters the AI film circuit. NeoCinema awards a custom-fabricated trophy plus dedicated winner profiles across festival channels — three categories cover AI music videos, microshorts under 3 min, and hybrid live-action/AI films. Built for filmm…",
    "online": false,
    "event": "2026-12-31",
-   "id": "c535d83874"
+   "id": "7cc8ff6a64"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/waiff-africa-abidjan-2027",
+   "region": "global",
+   "name": "WAIFF Africa — Abidjan 2027",
+   "organizer": "World AI Film Festival (WAIFF) / Institut EuropIA",
+   "url": "https://worldaifilmfestival.com/abidjan/",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Festival selection; top 5 films advance to WAIFF Cannes 2027 Road to Cannes Selection (no cash prize published)",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open only to creators of, or legally residing in: Benin, Burkina Faso, Cote d'Ivoire, Guinea, Mali, Mauritania, Nigeria, Senegal, Chad, Togo. Fully AI-generated or hybrid (AI + live-action) works eli…",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "Pan-African regional edition of the World AI Film Festival based in Abidjan, open to creators from ten Francophone West/Central African countries; the five jury-selected films advance to the WAIFF Cannes 2027 Road to Cannes Selection.",
+   "online": false,
+   "event": "2027-02-06",
+   "id": "cb3813730b"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/csfcca-intl-ai-film-festival-2026",
+   "region": "global",
+   "name": "CSFCCA International AI Film Festival 2026",
+   "organizer": "CSFCCA",
+   "url": "https://filmfreeway.com/CSFCCAAIFilmFestival",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Golden Mars Grand Prize statuette + Taipei screening and industry exchange Golden Mars Grand Prize — statuette awarded to the annual winner Quarterly competition rounds feeding an annual shortlist Ce…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open worldwide to creators using AI technologies in narrative shorts, animation, music videos, experimental films, concept trailers, commercials and visual projects.",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "The Golden Mars Grand Prize is up for grabs in Taipei — quarterly rounds mean your film can qualify all year. The Fall 2026 round closed Sept 30; the Winter 2026 round is open now, with a Dec 10 regular deadline and Dec 31 final deadline. In-person screening…",
+   "online": false,
+   "event": "2027-02-26",
+   "id": "fa89340f90"
   },
   {
    "src": "aifilmcontests",
@@ -456,6 +310,30 @@
    "online": true,
    "event": "2026-12-31",
    "id": "92f751d797"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/reel-sessions-black-ai-film-festival-2026",
+   "region": "global",
+   "name": "Reel Sessions: The Black AI Film Festival",
+   "organizer": "Playground Pastime & The Referral Store, LLC (Founder/Curator: Kimberly Offord)",
+   "url": "https://filmfreeway.com/ReelSessionsBlackAIFilmFest",
+   "deadline": "2026-12-31",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Official Selection laurels; annual Film of the Year, Visionary of the Year, and Audience Choice awards Quarterly: Best Film, Best Afro-Futures Film, Best Micro-Series Pilot, Curator's Choice Annual:…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open to filmmakers worldwide; fully online.",
+   "tools": "AI-assisted",
+   "free": null,
+   "summary": "A quarterly showcase built specifically for Black creators working with AI — one of the few recurring AI film programs centered on Afro-Futurism and Black storytelling. Reel Sessions welcomes AI-assisted, AI-generated, and AI-themed short films where AI serve…",
+   "online": false,
+   "event": "2026-12-31",
+   "id": "c535d83874"
   },
   {
    "src": "aifilmcontests",
@@ -1067,30 +945,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/5-minute-ai-shorts-2027",
-   "region": "global",
-   "name": "5-Minute AI Shorts 2027",
-   "organizer": "Green Screen Studios",
-   "url": "https://filmfreeway.com/5-MinuteAIShorts",
-   "deadline": "2027-01-14",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "9 category awards including Best 5-Minute Film and Best Use of AI Best 5-Minute Film Best Story Best Visual Storytelling Best Animation Best Experimental Film Best Documentary Best Comedy Best Sound…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Films must be 5:00 or shorter including credits, with AI used in a genuine part of production.",
-   "tools": "Any AI tool used in a real part of production (picture, voice, music, script, a…",
-   "free": null,
-   "summary": "A tight, low-fee format built for fast AI shorts: 5 minutes or under, judged across 9 categories including a dedicated Best Use of AI award. Screens at Green Screen Studios in Saint Paul, Minnesota on January 31, 2027 — one of the cheapest entry fees on the c…",
-   "online": false,
-   "event": "2027-01-31",
-   "id": "afe34bb960"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/ai-action-alibaba-cloud-ai-film-competition",
    "region": "global",
    "name": "AI Action | Alibaba Cloud AI Film Competition",
@@ -1112,6 +966,30 @@
    "online": false,
    "event": "2027-02-15",
    "id": "5aa56bd7db"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/5-minute-ai-shorts-2027",
+   "region": "global",
+   "name": "5-Minute AI Shorts 2027",
+   "organizer": "Green Screen Studios",
+   "url": "https://filmfreeway.com/5-MinuteAIShorts",
+   "deadline": "2027-01-14",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "9 category awards including Best 5-Minute Film and Best Use of AI Best 5-Minute Film Best Story Best Visual Storytelling Best Animation Best Experimental Film Best Documentary Best Comedy Best Sound…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Films must be 5:00 or shorter including credits, with AI used in a genuine part of production.",
+   "tools": "Any AI tool used in a real part of production (picture, voice, music, script, a…",
+   "free": null,
+   "summary": "A tight, low-fee format built for fast AI shorts: 5 minutes or under, judged across 9 categories including a dedicated Best Use of AI award. Screens at Green Screen Studios in Saint Paul, Minnesota on January 31, 2027 — one of the cheapest entry fees on the c…",
+   "online": false,
+   "event": "2027-01-31",
+   "id": "afe34bb960"
   },
   {
    "src": "aifilmcontests",
@@ -1184,6 +1062,30 @@
    "online": false,
    "event": "2027-02-20",
    "id": "679d0ea202"
+  },
+  {
+   "src": "koubo",
+   "src_url": "https://koubo.jp/contest/428275",
+   "region": "jp",
+   "name": "第3回 My Style vintage 生成AIコンテスト 2026",
+   "organizer": "株式会社セレコーポレーション",
+   "url": "https://cel-co.com/ai-contest_win/",
+   "deadline": "2027-01-17",
+   "time": null,
+   "cat": [
+    "image",
+    "video"
+   ],
+   "lang": "ja",
+   "prize_text": "デジタルギフト 80,000円分",
+   "prize_amt": 80000,
+   "prize_cur": "JPY",
+   "elig": "一般区分",
+   "tools": null,
+   "free": null,
+   "summary": null,
+   "ai_focus": true,
+   "id": "a224725cc2"
   },
   {
    "src": "manual",
@@ -1264,30 +1166,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/cannes-film-awards-ai-2027",
-   "region": "global",
-   "name": "Cannes Film Awards 2027 — New AI Category",
-   "organizer": "Cannes Film Awards",
-   "url": "https://filmfreeway.com/CannesFilmAwards",
-   "deadline": "2027-01-21",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "$1K+ cash, $25K+ partner & promotional awards New AI Film category VR / Games / 360° video categories Cannes laurel + promotional package Event June 25–27, 2027",
-   "prize_amt": 25000,
-   "prize_cur": "USD",
-   "elig": "Open internationally. Films using AI in a meaningful capacity may enter the AI category.",
-   "tools": "All AI tools",
-   "free": null,
-   "summary": "Cannes Film Awards just opened dedicated categories for AI films, VR, games, and 360° video for the very first time. Event date: June 25–27, 2027 on the Riviera. $1K+ cash and $25K+ in promotional/partner awards on the line. If you want a Cannes credit on an…",
-   "online": false,
-   "event": "2027-06-25",
-   "id": "a77a65a2dd"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/expo-ai-film-festival-dubai-2027",
    "region": "global",
    "name": "Expo AI Film Festival Dubai 2027",
@@ -1309,6 +1187,30 @@
    "online": false,
    "event": "2027-03-18",
    "id": "18700eb90e"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/cannes-film-awards-ai-2027",
+   "region": "global",
+   "name": "Cannes Film Awards 2027 — New AI Category",
+   "organizer": "Cannes Film Awards",
+   "url": "https://filmfreeway.com/CannesFilmAwards",
+   "deadline": "2027-01-21",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "$1K+ cash, $25K+ partner & promotional awards New AI Film category VR / Games / 360° video categories Cannes laurel + promotional package Event June 25–27, 2027",
+   "prize_amt": 25000,
+   "prize_cur": "USD",
+   "elig": "Open internationally. Films using AI in a meaningful capacity may enter the AI category.",
+   "tools": "All AI tools",
+   "free": null,
+   "summary": "Cannes Film Awards just opened dedicated categories for AI films, VR, games, and 360° video for the very first time. Event date: June 25–27, 2027 on the Riviera. $1K+ cash and $25K+ in promotional/partner awards on the line. If you want a Cannes credit on an…",
+   "online": false,
+   "event": "2027-06-25",
+   "id": "a77a65a2dd"
   },
   {
    "src": "aifilmcontests",
@@ -1408,30 +1310,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/chicago-ai-film-festival-2027",
-   "region": "global",
-   "name": "Chicago AI Film Festival 2027 (Playground Pastime)",
-   "organizer": "Playground Pastime / The Referral Store, LLC",
-   "url": "https://filmfreeway.com/PlaygroundPastime_Chicago",
-   "deadline": "2027-01-31",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Festival screening in Chicago + filmmaker spotlight (no cash prize stated) Festival screening in Chicago and filmmaker spotlight Industry visibility with film/entertainment professionals Festival rec…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open to creators worldwide, 18+. Films must be created using AI tools; traditional filmmaking techniques may be incorporated.",
-   "tools": "Any AI tool",
-   "free": true,
-   "summary": "A Chicago-based AI film festival welcoming short AI films, long-form AI films, trailers, music videos and micro-series made with AI tools, with a strong focus on underrepresented voices. Final deadline Jan 31, 2027.",
-   "online": false,
-   "event": "2027-01-31",
-   "id": "f4983c34ef"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/hapeel-greenlight-challenge-2027",
    "region": "global",
    "name": "Hapeel Greenlight Challenge",
@@ -1504,27 +1382,51 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/botflix-ai-film-festival-2027",
+   "src_url": "https://aifilmcontests.com/contests/chicago-ai-film-festival-2027",
    "region": "global",
-   "name": "Botflix AI Film Festival",
-   "organizer": "Botflix TV (JS Films LLC)",
-   "url": "https://botflix.tv/festival/",
-   "deadline": "2027-02-01",
+   "name": "Chicago AI Film Festival 2027 (Playground Pastime)",
+   "organizer": "Playground Pastime / The Referral Store, LLC",
+   "url": "https://filmfreeway.com/PlaygroundPastime_Chicago",
+   "deadline": "2027-01-31",
    "time": null,
    "cat": [
     "video"
    ],
    "lang": "en",
-   "prize_text": "10 Official Selections and 1 Best Film Winner — festival laurels, TV broadcast on Botflix TV, and 30 days of featured rotation for the winner; no cash prize 10 Official Selections receive laurels, ar…",
+   "prize_text": "Festival screening in Chicago + filmmaker spotlight (no cash prize stated) Festival screening in Chicago and filmmaker spotlight Industry visibility with film/entertainment professionals Festival rec…",
    "prize_amt": null,
    "prize_cur": null,
-   "elig": "Open internationally, entrants must be 18+. Films must feature, star, or center on robots, androids, sentient machines or robot worlds. AI-generated or meaningfully AI-assisted. Max 60 minutes. Engli…",
-   "tools": "Any AI tool.",
-   "free": null,
-   "summary": "International skill-based competition for robot-themed AI-generated and AI-assisted films up to 60 minutes, judged on creative merit. Ten Official Selections and one Best Film Winner premiere in a dedicated broadcast block on Botflix TV.",
+   "elig": "Open to creators worldwide, 18+. Films must be created using AI tools; traditional filmmaking techniques may be incorporated.",
+   "tools": "Any AI tool",
+   "free": true,
+   "summary": "A Chicago-based AI film festival welcoming short AI films, long-form AI films, trailers, music videos and micro-series made with AI tools, with a strong focus on underrepresented voices. Final deadline Jan 31, 2027.",
    "online": false,
-   "event": "2027-03-06",
-   "id": "c38e881d4d"
+   "event": "2027-01-31",
+   "id": "f4983c34ef"
+  },
+  {
+   "src": "koubo",
+   "src_url": "https://koubo.jp/contest/429199",
+   "region": "jp",
+   "name": "第1回「U25 AIイマジネーションコンテスト」",
+   "organizer": "日本工学院",
+   "url": "https://www.neec.ac.jp/project/contest/ai/2026/",
+   "deadline": "2027-01-31",
+   "time": null,
+   "cat": [
+    "image",
+    "video"
+   ],
+   "lang": "ja",
+   "prize_text": "Amazonギ フト券20万円分 など",
+   "prize_amt": 200000,
+   "prize_cur": "JPY",
+   "elig": "2027年1⽉31⽇時点で25歳未満の⽅",
+   "tools": null,
+   "free": null,
+   "summary": null,
+   "ai_focus": true,
+   "id": "a25b99c5c9"
   },
   {
    "src": "aifilmcontests",
@@ -1549,6 +1451,30 @@
    "online": false,
    "event": "2027-04-24",
    "id": "6b81eb0c28"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/botflix-ai-film-festival-2027",
+   "region": "global",
+   "name": "Botflix AI Film Festival",
+   "organizer": "Botflix TV (JS Films LLC)",
+   "url": "https://botflix.tv/festival/",
+   "deadline": "2027-02-01",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "10 Official Selections and 1 Best Film Winner — festival laurels, TV broadcast on Botflix TV, and 30 days of featured rotation for the winner; no cash prize 10 Official Selections receive laurels, ar…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open internationally, entrants must be 18+. Films must feature, star, or center on robots, androids, sentient machines or robot worlds. AI-generated or meaningfully AI-assisted. Max 60 minutes. Engli…",
+   "tools": "Any AI tool.",
+   "free": null,
+   "summary": "International skill-based competition for robot-themed AI-generated and AI-assisted films up to 60 minutes, judged on creative merit. Ten Official Selections and one Best Film Winner premiere in a dedicated broadcast block on Botflix TV.",
+   "online": false,
+   "event": "2027-03-06",
+   "id": "c38e881d4d"
   },
   {
    "src": "aifilmcontests",
@@ -1646,30 +1572,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/rain-film-festival-barcelona-2027",
-   "region": "global",
-   "name": "+RAIN Film Festival 2027 — Barcelona",
-   "organizer": "Universitat Pompeu Fabra (UPF)",
-   "url": "https://www.upf.edu/web/rainfilmfest",
-   "deadline": "2027-02-15",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Not yet published for 2027; the prior (4th) edition awarded a €3,000 Jury Prize and €2,000 Audience Award",
-   "prize_amt": 3000,
-   "prize_cur": "EUR",
-   "elig": "Open worldwide to any nationality; entrants must be 18 or older and hold all rights needed for review, reproduction and public screening.",
-   "tools": "Any AI model or tool; the work must show meaningful creative use of AI",
-   "free": true,
-   "summary": "Europe's first university-run international AI film festival, from UPF's communication and engineering departments with the Generalitat de Catalunya, Barcelona City Council and the CCCB. International call for films generated wholly or partially with AI, with…",
-   "online": false,
-   "event": "2027-02-15",
-   "id": "cac995ad26"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/milan-ai-festival-2027",
    "region": "global",
    "name": "Milan AI Festival — First Edition",
@@ -1691,6 +1593,30 @@
    "online": false,
    "event": "2027-04-15",
    "id": "a739880d53"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/rain-film-festival-barcelona-2027",
+   "region": "global",
+   "name": "+RAIN Film Festival 2027 — Barcelona",
+   "organizer": "Universitat Pompeu Fabra (UPF)",
+   "url": "https://www.upf.edu/web/rainfilmfest",
+   "deadline": "2027-02-15",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Not yet published for 2027; the prior (4th) edition awarded a €3,000 Jury Prize and €2,000 Audience Award",
+   "prize_amt": 3000,
+   "prize_cur": "EUR",
+   "elig": "Open worldwide to any nationality; entrants must be 18 or older and hold all rights needed for review, reproduction and public screening.",
+   "tools": "Any AI model or tool; the work must show meaningful creative use of AI",
+   "free": true,
+   "summary": "Europe's first university-run international AI film festival, from UPF's communication and engineering departments with the Generalitat de Catalunya, Barcelona City Council and the CCCB. International call for films generated wholly or partially with AI, with…",
+   "online": false,
+   "event": "2027-02-15",
+   "id": "cac995ad26"
   },
   {
    "src": "aifilmcontests",
@@ -1836,6 +1762,30 @@
   },
   {
    "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/jciaff-ai-film-festival-2027",
+   "region": "global",
+   "name": "2nd Japan-China International Animation AI Film Festival (JCIAFF2027)",
+   "organizer": "Kadokawa Culture Promotion Foundation",
+   "url": "https://www.jciaff.net/en/",
+   "deadline": "2027-02-28",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "JPY 1,000,000 Grand Prix (Feature and Short-Short categories); JPY 500,000 Grand Prix (Short); JPY 300,000 Grand Prix (Under 1 Minute), plus second-prize money in each category Feature Animation: Gra…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open internationally. Works completed in or after May 2025. Four runtime categories (60+ min feature, 10-60 min short, 1-10 min short-short, under 1 min). AI and other new production technologies exp…",
+   "tools": "Any AI tool",
+   "free": true,
+   "summary": "Second edition of the Japan-China animation festival; \"AI\" was added to its name for this edition as AI becomes a core theme. Four runtime categories (Feature, Short, Short-Short, Under 1 Minute) are all explicitly open to works made with AI and other new pro…",
+   "online": false,
+   "event": "2027-05-28",
+   "id": "853c019709"
+  },
+  {
+   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/hkust-ai-film-festival-2027",
    "region": "global",
    "name": "3rd HKUST AI Film Festival 2027",
@@ -1883,54 +1833,6 @@
    "id": "8bc2428c87"
   },
   {
-   "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/jciaff-ai-film-festival-2027",
-   "region": "global",
-   "name": "2nd Japan-China International Animation AI Film Festival (JCIAFF2027)",
-   "organizer": "Kadokawa Culture Promotion Foundation",
-   "url": "https://www.jciaff.net/en/",
-   "deadline": "2027-02-28",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "JPY 1,000,000 Grand Prix (Feature and Short-Short categories); JPY 500,000 Grand Prix (Short); JPY 300,000 Grand Prix (Under 1 Minute), plus second-prize money in each category Feature Animation: Gra…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open internationally. Works completed in or after May 2025. Four runtime categories (60+ min feature, 10-60 min short, 1-10 min short-short, under 1 min). AI and other new production technologies exp…",
-   "tools": "Any AI tool",
-   "free": true,
-   "summary": "Second edition of the Japan-China animation festival; \"AI\" was added to its name for this edition as AI becomes a core theme. Four runtime categories (Feature, Short, Short-Short, Under 1 Minute) are all explicitly open to works made with AI and other new pro…",
-   "online": false,
-   "event": "2027-05-28",
-   "id": "853c019709"
-  },
-  {
-   "src": "koubo",
-   "src_url": "https://koubo.jp/contest/428384",
-   "region": "jp",
-   "name": "第2回 日中国際アニメAI映画祭",
-   "organizer": "東映エージエンシー",
-   "url": "https://www.jciaff.net/",
-   "deadline": "2027-02-28",
-   "time": null,
-   "cat": [
-    "image",
-    "video"
-   ],
-   "lang": "ja",
-   "prize_text": "グランプリ：賞金1,000,000円",
-   "prize_amt": 1000000,
-   "prize_cur": "JPY",
-   "elig": "資格不問",
-   "tools": null,
-   "free": null,
-   "summary": null,
-   "ai_focus": true,
-   "id": "c16a0eecaf"
-  },
-  {
    "src": "koubo",
    "src_url": "https://koubo.jp/contest/404335",
    "region": "jp",
@@ -1976,6 +1878,29 @@
    "online": false,
    "event": "2027-03-01",
    "id": "12fc4202aa"
+  },
+  {
+   "src": "koubo",
+   "src_url": "https://koubo.jp/contest/430882",
+   "region": "jp",
+   "name": "KOBE ART MARCHÉ 2027 公募展 第2回『AI ART meets Art Fair』",
+   "organizer": "一般社団法人神戸芸術振興協会",
+   "url": "https://art-marche.jp/award/",
+   "deadline": "2027-03-01",
+   "time": null,
+   "cat": [
+    "image"
+   ],
+   "lang": "ja",
+   "prize_text": "「KOBE ART MARCHÉ 2027」での作品展示・販売",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "・年齢、ギャラリー所属の有無は不問",
+   "tools": null,
+   "free": null,
+   "summary": null,
+   "ai_focus": true,
+   "id": "5d3b48d623"
   },
   {
    "src": "aifilmcontests",
@@ -2051,30 +1976,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/quince-international-15-second-film-festival-2027",
-   "region": "global",
-   "name": "QUINCE – International 15-Second Film Festival",
-   "organizer": "QUINCE Festival",
-   "url": "https://sites.google.com/view/quincefestival",
-   "deadline": "2027-03-15",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "QUINCE Grand Prize, AI mentions (Best Idea, Visuals, Sound), and Audience Award Diploma, laurels, and a spot in the online gala; no cash prize Verdict and written critiques: Apr 15, 2027 Online gala…",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Open to any country, any language. Entrants must declare which AI tools they used.",
-   "tools": "Any AI tool.",
-   "free": true,
-   "summary": "An online festival for films of 15 seconds or less (plus up to 3 seconds of credits) made with AI imagery. Entries are judged blind by an AI against a public rubric, and every eligible film gets a written critique.",
-   "online": false,
-   "event": "2027-05-15",
-   "id": "3d7fca418d"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/metamorph-tapnow-spring-2027",
    "region": "global",
    "name": "MetaMorph x TapNow — Spring Activation",
@@ -2096,6 +1997,30 @@
    "online": false,
    "event": "2027-03-30",
    "id": "be6285788c"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/quince-international-15-second-film-festival-2027",
+   "region": "global",
+   "name": "QUINCE – International 15-Second Film Festival",
+   "organizer": "QUINCE Festival",
+   "url": "https://sites.google.com/view/quincefestival",
+   "deadline": "2027-03-15",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "QUINCE Grand Prize, AI mentions (Best Idea, Visuals, Sound), and Audience Award Diploma, laurels, and a spot in the online gala; no cash prize Verdict and written critiques: Apr 15, 2027 Online gala…",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Open to any country, any language. Entrants must declare which AI tools they used.",
+   "tools": "Any AI tool.",
+   "free": true,
+   "summary": "An online festival for films of 15 seconds or less (plus up to 3 seconds of credits) made with AI imagery. Entries are judged blind by an AI against a public rubric, and every eligible film gets a written critique.",
+   "online": false,
+   "event": "2027-05-15",
+   "id": "3d7fca418d"
   },
   {
    "src": "aibetas",
@@ -2241,6 +2166,30 @@
   },
   {
    "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/runway-ai-festival-2027",
+   "region": "global",
+   "name": "Runway AI Festival 2027",
+   "organizer": "Runway",
+   "url": "https://aif.runwayml.com",
+   "deadline": "2027-04-05",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "$100,000 film cash: Grand Prix $50,000 + 1,000,000 Runway credits Grand Prix: $50,000 cash + 1,000,000 Runway credits Gold: $25,000 + 500,000 credits Silver: $10,000 + 500,000 credits Honoree x2: $5,…",
+   "prize_amt": 100000,
+   "prize_cur": "USD",
+   "elig": "18+ (or local age of majority). Open worldwide except residents of Cuba, Iran, North Korea, Russia, Syria, Crimea, Donetsk and Luhansk. Teams allowed with one captain. Film track: 3-10 minute complet…",
+   "tools": "Any generative video tool",
+   "free": true,
+   "summary": "The 5th annual Runway AI Festival. Free to enter, 18+, open worldwide except sanctioned regions. Film track: complete narrative shorts of 3-10 minutes (down from 15 in 2026) that include AI-generated video; upload to a Runway account or submit a YouTube or Vi…",
+   "online": false,
+   "event": "2027-06-10",
+   "id": "9f46f6dc48"
+  },
+  {
+   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/kcaif-2027",
    "region": "global",
    "name": "K-Culture AI International Film Festival (KCAIF) 2027",
@@ -2288,30 +2237,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/cut-prize-2027",
-   "region": "global",
-   "name": "CUT Prize 2027",
-   "organizer": "CUT Prize (founder William Villalobos)",
-   "url": "https://cutprize.com/",
-   "deadline": "2027-04-16",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Up to $4,500 in prizes plus a screening at CUT Night in Mallorca (June 2027) Track 1 - Arta Brief: design an installation for the main square of Arta, Mallorca Track 2: tell a story around a building…",
-   "prize_amt": 4500,
-   "prize_cur": "USD",
-   "elig": "Open worldwide to students, professionals and filmmakers; entrants do not need to be architects.",
-   "tools": "Any AI tool.",
-   "free": null,
-   "summary": "The international AI architecture film prize: short films (30 seconds to 3 minutes) about architecture and cities, made entirely with AI. Open to students, professionals and filmmakers worldwide, no architecture background required.",
-   "online": false,
-   "event": "2027-04-16",
-   "id": "331b07dceb"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/prompt-festival-toronto-2027",
    "region": "global",
    "name": "PROMPT Festival 2027 — Toronto",
@@ -2333,6 +2258,30 @@
    "online": false,
    "event": "2027-05-16",
    "id": "e740853e42"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/cut-prize-2027",
+   "region": "global",
+   "name": "CUT Prize 2027",
+   "organizer": "CUT Prize (founder William Villalobos)",
+   "url": "https://cutprize.com/",
+   "deadline": "2027-04-16",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Up to $4,500 in prizes plus a screening at CUT Night in Mallorca (June 2027) Track 1 - Arta Brief: design an installation for the main square of Arta, Mallorca Track 2: tell a story around a building…",
+   "prize_amt": 4500,
+   "prize_cur": "USD",
+   "elig": "Open worldwide to students, professionals and filmmakers; entrants do not need to be architects.",
+   "tools": "Any AI tool.",
+   "free": null,
+   "summary": "The international AI architecture film prize: short films (30 seconds to 3 minutes) about architecture and cities, made entirely with AI. Open to students, professionals and filmmakers worldwide, no architecture background required.",
+   "online": false,
+   "event": "2027-04-16",
+   "id": "331b07dceb"
   },
   {
    "src": "aifilmcontests",
@@ -2576,30 +2525,6 @@
   },
   {
    "src": "aifilmcontests",
-   "src_url": "https://aifilmcontests.com/contests/nyc-indie-cinema-and-ai-2027",
-   "region": "global",
-   "name": "NYC Indie Cinema and AI 2027",
-   "organizer": "NYC Indie Cinema and AI",
-   "url": "https://filmfreeway.com/NYCIndieCinemaandAI",
-   "deadline": "2027-06-02",
-   "time": null,
-   "cat": [
-    "video"
-   ],
-   "lang": "en",
-   "prize_text": "Laurels and a live screening at The Tiger Room Best Film Best Director Best Screenplay Best Use of AI Best Visual Craft Best Editing Audience Choice",
-   "prize_amt": null,
-   "prize_cur": null,
-   "elig": "Independent films (no studio financing), 40 minutes or under, any genre; AI must have done real work somewhere in the making of the film. Non-English films need English subtitles.",
-   "tools": "Any AI tool",
-   "free": null,
-   "summary": "A Brooklyn festival for independent filmmakers who use AI tools anywhere in production, judged as films first and tech demos never.",
-   "online": false,
-   "event": "2027-06-16",
-   "id": "d344b3a651"
-  },
-  {
-   "src": "aifilmcontests",
    "src_url": "https://aifilmcontests.com/contests/london-ai-independent-2027",
    "region": "global",
    "name": "London AI Independent",
@@ -2621,6 +2546,30 @@
    "online": false,
    "event": "2027-06-19",
    "id": "2e0036d8b8"
+  },
+  {
+   "src": "aifilmcontests",
+   "src_url": "https://aifilmcontests.com/contests/nyc-indie-cinema-and-ai-2027",
+   "region": "global",
+   "name": "NYC Indie Cinema and AI 2027",
+   "organizer": "NYC Indie Cinema and AI",
+   "url": "https://filmfreeway.com/NYCIndieCinemaandAI",
+   "deadline": "2027-06-02",
+   "time": null,
+   "cat": [
+    "video"
+   ],
+   "lang": "en",
+   "prize_text": "Laurels and a live screening at The Tiger Room Best Film Best Director Best Screenplay Best Use of AI Best Visual Craft Best Editing Audience Choice",
+   "prize_amt": null,
+   "prize_cur": null,
+   "elig": "Independent films (no studio financing), 40 minutes or under, any genre; AI must have done real work somewhere in the making of the film. Non-English films need English subtitles.",
+   "tools": "Any AI tool",
+   "free": null,
+   "summary": "A Brooklyn festival for independent filmmakers who use AI tools anywhere in production, judged as films first and tech demos never.",
+   "online": false,
+   "event": "2027-06-16",
+   "id": "d344b3a651"
   },
   {
    "src": "aifilmcontests",
