@@ -15,11 +15,11 @@
     "Weichu Xie"
    ],
    "nau": 62,
-   "up": 100,
-   "cm": 1,
+   "up": 180,
+   "cm": 5,
    "pub": "2026-12-24",
    "gh": "https://github.com/AgentExams/RSIBench",
-   "ghs": 9,
+   "ghs": 32,
    "proj": "https://rsigym.org/",
    "kw": [
     "recursive self-improvement",
@@ -49,16 +49,69 @@
     "Dongming Zhang"
    ],
    "nau": 93,
-   "up": 95,
-   "cm": 1,
+   "up": 142,
+   "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/suyoumo/3DGameAgentBench",
-   "ghs": 16,
+   "ghs": 26,
    "proj": "https://3dgameagentbench.github.io/",
    "kw": [],
    "cats": [
     "3d",
     "agent",
+    "code"
+   ]
+  },
+  {
+   "id": "2612.32186",
+   "day": "2026-12-25",
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "sum": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving.",
+   "aisum": false,
+   "abs": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks tha…",
+   "au": [
+    "Mingfei Lu",
+    "Xixuan Hao",
+    "Zinuo Li",
+    "Xichong Zhang"
+   ],
+   "nau": 5,
+   "up": 76,
+   "cm": 2,
+   "pub": "2026-12-19",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "chat",
+    "infra"
+   ]
+  },
+  {
+   "id": "2612.35524",
+   "day": "2026-12-25",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "sum": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations.",
+   "aisum": false,
+   "abs": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a…",
+   "au": [
+    "Hao Fei",
+    "Mingyang Hao",
+    "Tianjie Ju",
+    "Bobo Li"
+   ],
+   "nau": 5,
+   "up": 65,
+   "cm": 1,
+   "pub": "2026-12-21",
+   "gh": "https://github.com/Omni-Verses/Omni-Agent",
+   "ghs": 16,
+   "proj": "https://omni-verses.github.io/Omni-Agent",
+   "kw": [],
+   "cats": [
+    "agent",
+    "data",
     "code"
    ]
   },
@@ -76,11 +129,11 @@
     "Haiyuan Wan"
    ],
    "nau": 12,
-   "up": 77,
-   "cm": 1,
+   "up": 59,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/NoetixAI/awesome-org-agi",
-   "ghs": 36,
+   "ghs": 63,
    "proj": "",
    "kw": [
     "foundation models",
@@ -97,32 +150,6 @@
    ]
   },
   {
-   "id": "2612.32186",
-   "day": "2026-12-25",
-   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-   "sum": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving.",
-   "aisum": false,
-   "abs": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks tha…",
-   "au": [
-    "Mingfei Lu",
-    "Xixuan Hao",
-    "Zinuo Li",
-    "Xichong Zhang"
-   ],
-   "nau": 5,
-   "up": 71,
-   "cm": 1,
-   "pub": "2026-12-19",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "chat",
-    "infra"
-   ]
-  },
-  {
    "id": "2612.39353",
    "day": "2026-12-25",
    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
@@ -136,11 +163,11 @@
     "Xiaoya Lu"
    ],
    "nau": 9,
-   "up": 47,
-   "cm": 1,
+   "up": 48,
+   "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/biuboomc/Multivac-RSI",
-   "ghs": 37,
+   "ghs": 41,
    "proj": "https://biuboomc.github.io/multivac-rsi-site",
    "kw": [],
    "cats": [
@@ -161,44 +188,17 @@
     "Xuhui Zuo"
    ],
    "nau": 10,
-   "up": 36,
-   "cm": 1,
+   "up": 37,
+   "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/YuxueYang1204/WorldVerse",
-   "ghs": 22,
+   "ghs": 31,
    "proj": "https://world-verse.github.io",
    "kw": [],
    "cats": [
     "video",
     "vision",
     "3d"
-   ]
-  },
-  {
-   "id": "2612.35524",
-   "day": "2026-12-25",
-   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-   "sum": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations.",
-   "aisum": false,
-   "abs": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a…",
-   "au": [
-    "Hao Fei",
-    "Mingyang Hao",
-    "Tianjie Ju",
-    "Bobo Li"
-   ],
-   "nau": 5,
-   "up": 31,
-   "cm": 1,
-   "pub": "2026-12-21",
-   "gh": "https://github.com/Omni-Verses/Omni-Agent",
-   "ghs": 9,
-   "proj": "https://omni-verses.github.io/Omni-Agent",
-   "kw": [],
-   "cats": [
-    "agent",
-    "data",
-    "code"
    ]
   },
   {
@@ -215,8 +215,8 @@
     "Yiyang Fan"
    ],
    "nau": 11,
-   "up": 30,
-   "cm": 1,
+   "up": 34,
+   "cm": 4,
    "pub": "2026-12-24",
    "gh": "",
    "ghs": null,
@@ -225,40 +225,6 @@
    "cats": [
     "agent",
     "chat"
-   ]
-  },
-  {
-   "id": "2612.38897",
-   "day": "2026-12-25",
-   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-   "sum": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
-   "aisum": true,
-   "abs": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial…",
-   "au": [
-    "Yin Xie",
-    "Yunyao Yan",
-    "Weisong Liu",
-    "Feilong Tang"
-   ],
-   "nau": 36,
-   "up": 29,
-   "cm": 1,
-   "pub": "2026-12-23",
-   "gh": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-   "ghs": 1314,
-   "proj": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
-   "kw": [
-    "multimodal models",
-    "offline video understanding",
-    "streaming video understanding",
-    "shared weights",
-    "full-frame-rate streaming",
-    "codec-based tokenization"
-   ],
-   "cats": [
-    "video",
-    "agent",
-    "vision"
    ]
   },
   {
@@ -275,11 +241,11 @@
     "Hanlin Chen"
    ],
    "nau": 10,
-   "up": 24,
-   "cm": 1,
+   "up": 32,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/Enderfga/PixRenderer",
-   "ghs": 55,
+   "ghs": 124,
    "proj": "https://enderfga.cn/PixRenderer/",
    "kw": [
     "generative reference renderers",
@@ -296,6 +262,40 @@
    ]
   },
   {
+   "id": "2612.38897",
+   "day": "2026-12-25",
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "sum": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
+   "aisum": true,
+   "abs": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial…",
+   "au": [
+    "Yin Xie",
+    "Yunyao Yan",
+    "Weisong Liu",
+    "Feilong Tang"
+   ],
+   "nau": 36,
+   "up": 32,
+   "cm": 2,
+   "pub": "2026-12-23",
+   "gh": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+   "ghs": 1334,
+   "proj": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+   "kw": [
+    "multimodal models",
+    "offline video understanding",
+    "streaming video understanding",
+    "shared weights",
+    "full-frame-rate streaming",
+    "codec-based tokenization"
+   ],
+   "cats": [
+    "video",
+    "agent",
+    "vision"
+   ]
+  },
+  {
    "id": "2612.40964",
    "day": "2026-12-25",
    "title": "MoRA-World: A World Robots Can Practice In",
@@ -309,11 +309,11 @@
     "Yixuan Li"
    ],
    "nau": 28,
-   "up": 15,
-   "cm": 1,
+   "up": 20,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/morphi-ai/MoRA-World",
-   "ghs": 15,
+   "ghs": 21,
    "proj": "https://morphi-ai.github.io/world-engine/",
    "kw": [
     "hybrid neural simulator",
@@ -343,11 +343,11 @@
     "Yuxuan Xue"
    ],
    "nau": 8,
-   "up": 14,
-   "cm": 1,
+   "up": 15,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/VVeiCao/RetakeBench",
-   "ghs": 16,
+   "ghs": 18,
    "proj": "https://retakebench.cvmlgroup.web.illinois.edu/",
    "kw": [],
    "cats": [
@@ -369,17 +369,41 @@
     "Xuanchen Liu"
    ],
    "nau": 9,
-   "up": 12,
-   "cm": 2,
+   "up": 14,
+   "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/iPPLab/WAM-vs-VLA",
-   "ghs": 15,
+   "ghs": 20,
    "proj": "",
    "kw": [],
    "cats": [
     "infra",
     "vision",
     "3d"
+   ]
+  },
+  {
+   "id": "2612.40502",
+   "day": "2026-12-25",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "sum": "Long-context LLM inference is bottlenecked by the KV cache.",
+   "aisum": false,
+   "abs": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-dist…",
+   "au": [
+    "Lucian Bicsi"
+   ],
+   "nau": 1,
+   "up": 13,
+   "cm": 4,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/hashgrid-labs/kvbits",
+   "ghs": 27,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "infra",
+    "chat",
+    "code"
    ]
   },
   {
@@ -396,11 +420,11 @@
     "Xun Wu"
    ],
    "nau": 11,
-   "up": 10,
-   "cm": 1,
+   "up": 13,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/callsys/NPO",
-   "ghs": 8,
+   "ghs": 11,
    "proj": "",
    "kw": [
     "reinforcement learning",
@@ -412,6 +436,126 @@
    ],
    "cats": [
     "infra",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.38130",
+   "day": "2026-12-25",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "sum": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization.",
+   "aisum": false,
+   "abs": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursi…",
+   "au": [
+    "Maxim Divilkovskiy"
+   ],
+   "nau": 1,
+   "up": 10,
+   "cm": 2,
+   "pub": "2026-12-23",
+   "gh": "https://github.com/sizzziy/adaptive-gd-break-silver",
+   "ghs": 0,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "other"
+   ]
+  },
+  {
+   "id": "2612.41432",
+   "day": "2026-12-25",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "sum": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradient descent on the same architecture fails.",
+   "aisum": true,
+   "abs": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they we…",
+   "au": [
+    "Abdelrahman Elsayed",
+    "Ahmed Heakl",
+    "Abdelrahman Shaker",
+    "Fahad Khan"
+   ],
+   "nau": 5,
+   "up": 10,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/mbzuai-oryx/LoopedWSP",
+   "ghs": 171,
+   "proj": "https://mbzuai-oryx.github.io/LoopedWSP/",
+   "kw": [
+    "large language models",
+    "looped transformer",
+    "weight-space programming",
+    "written transformer",
+    "weights",
+    "gradient descent"
+   ],
+   "cats": [
+    "chat",
+    "code"
+   ]
+  },
+  {
+   "id": "2612.41332",
+   "day": "2026-12-25",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "sum": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
+   "aisum": true,
+   "abs": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignment…",
+   "au": [
+    "Yuchi Wang",
+    "Xinyu Fang",
+    "Rongyao Fang",
+    "Tiancheng Gu"
+   ],
+   "nau": 10,
+   "up": 10,
+   "cm": 3,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/wangyuchi369/CADFlow_Bench",
+   "ghs": 13,
+   "proj": "https://cadflowbench.github.io/",
+   "kw": [
+    "multimodal large language models",
+    "visual-spatial reasoning",
+    "long-horizon tool use",
+    "frontier (M)LLMs"
+   ],
+   "cats": [
+    "agent",
+    "3d",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.40097",
+   "day": "2026-12-25",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "sum": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
+   "aisum": true,
+   "abs": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requir…",
+   "au": [
+    "Yiheng Sun",
+    "Huifei Wang",
+    "Yancheng Zhu",
+    "Zhenyu Li"
+   ],
+   "nau": 6,
+   "up": 10,
+   "cm": 4,
+   "pub": "2026-12-24",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [
+    "LLM agents",
+    "handoffs",
+    "single-step handoffs",
+    "full-record decisions",
+    "structured handoffs",
+    "natural-language interaction"
+   ],
+   "cats": [
+    "agent",
     "chat"
    ]
   },
@@ -430,7 +574,7 @@
    ],
    "nau": 19,
    "up": 10,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-23",
    "gh": "",
    "ghs": null,
@@ -450,85 +594,6 @@
    ]
   },
   {
-   "id": "2612.38130",
-   "day": "2026-12-25",
-   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-   "sum": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization.",
-   "aisum": false,
-   "abs": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursi…",
-   "au": [
-    "Maxim Divilkovskiy"
-   ],
-   "nau": 1,
-   "up": 9,
-   "cm": 1,
-   "pub": "2026-12-23",
-   "gh": "https://github.com/sizzziy/adaptive-gd-break-silver",
-   "ghs": 0,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "other"
-   ]
-  },
-  {
-   "id": "2612.40502",
-   "day": "2026-12-25",
-   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "sum": "Long-context LLM inference is bottlenecked by the KV cache.",
-   "aisum": false,
-   "abs": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-dist…",
-   "au": [
-    "Lucian Bicsi"
-   ],
-   "nau": 1,
-   "up": 9,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/hashgrid-labs/kvbits",
-   "ghs": 12,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "infra",
-    "chat",
-    "code"
-   ]
-  },
-  {
-   "id": "2612.40097",
-   "day": "2026-12-25",
-   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-   "sum": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
-   "aisum": true,
-   "abs": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requir…",
-   "au": [
-    "Yiheng Sun",
-    "Huifei Wang",
-    "Yancheng Zhu",
-    "Zhenyu Li"
-   ],
-   "nau": 6,
-   "up": 9,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [
-    "LLM agents",
-    "handoffs",
-    "single-step handoffs",
-    "full-record decisions",
-    "structured handoffs",
-    "natural-language interaction"
-   ],
-   "cats": [
-    "agent",
-    "chat"
-   ]
-  },
-  {
    "id": "2612.32047",
    "day": "2026-12-25",
    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
@@ -543,7 +608,7 @@
    ],
    "nau": 8,
    "up": 9,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-19",
    "gh": "",
    "ghs": null,
@@ -570,7 +635,7 @@
    ],
    "nau": 14,
    "up": 9,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-23",
    "gh": "",
    "ghs": null,
@@ -588,38 +653,6 @@
    ]
   },
   {
-   "id": "2612.41332",
-   "day": "2026-12-25",
-   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-   "sum": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
-   "aisum": true,
-   "abs": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignment…",
-   "au": [
-    "Yuchi Wang",
-    "Xinyu Fang",
-    "Rongyao Fang",
-    "Tiancheng Gu"
-   ],
-   "nau": 10,
-   "up": 8,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/wangyuchi369/CADFlow_Bench",
-   "ghs": 8,
-   "proj": "https://cadflowbench.github.io/",
-   "kw": [
-    "multimodal large language models",
-    "visual-spatial reasoning",
-    "long-horizon tool use",
-    "frontier (M)LLMs"
-   ],
-   "cats": [
-    "agent",
-    "3d",
-    "chat"
-   ]
-  },
-  {
    "id": "2612.31909",
    "day": "2026-12-25",
    "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
@@ -633,11 +666,11 @@
     "Chencheng Han"
    ],
    "nau": 12,
-   "up": 7,
-   "cm": 1,
+   "up": 8,
+   "cm": 2,
    "pub": "2026-12-19",
    "gh": "https://github.com/SeanDF333/BambooSR",
-   "ghs": 0,
+   "ghs": 2,
    "proj": "https://seandf333.github.io/BambooSR",
    "kw": [],
    "cats": [
@@ -658,8 +691,8 @@
     "Jaewon Lee"
    ],
    "nau": 8,
-   "up": 7,
-   "cm": 1,
+   "up": 8,
+   "cm": 2,
    "pub": "2026-12-22",
    "gh": "",
    "ghs": null,
@@ -679,36 +712,29 @@
    ]
   },
   {
-   "id": "2612.41432",
+   "id": "2612.40749",
    "day": "2026-12-25",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "sum": "Writing a single algorithmic step into the weights of a looped transformer enables exact generalization to much larger mazes and strong performance across benchmarks, while gradient descent on the same architecture fails.",
-   "aisum": true,
-   "abs": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they we…",
+   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+   "sum": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback.",
+   "aisum": false,
+   "abs": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows…",
    "au": [
-    "Abdelrahman Elsayed",
-    "Ahmed Heakl",
-    "Abdelrahman Shaker",
-    "Fahad Khan"
+    "Yongkang Yang",
+    "Zhezheng Hao",
+    "Jiarui Yu",
+    "Hong Wang"
    ],
-   "nau": 5,
+   "nau": 8,
    "up": 7,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-24",
-   "gh": "https://github.com/mbzuai-oryx/LoopedWSP",
-   "ghs": 164,
-   "proj": "https://mbzuai-oryx.github.io/LoopedWSP/",
-   "kw": [
-    "large language models",
-    "looped transformer",
-    "weight-space programming",
-    "written transformer",
-    "weights",
-    "gradient descent"
-   ],
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
    "cats": [
-    "chat",
-    "code"
+    "infra",
+    "chat"
    ]
   },
   {
@@ -726,50 +752,16 @@
    ],
    "nau": 31,
    "up": 7,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-20",
    "gh": "https://github.com/inclusionAI/SingVL",
-   "ghs": 10,
+   "ghs": 11,
    "proj": "https://www.inclusion-ai.org/SingVL/",
    "kw": [],
    "cats": [
     "vision",
     "infra",
     "knowledge"
-   ]
-  },
-  {
-   "id": "2612.30876",
-   "day": "2026-12-25",
-   "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
-   "sum": "SpaceNeXt enforces language-geometry consistency by identifying referenced instances and mapping observations into a shared 3D space, improving spatial reasoning across benchmarks with a frozen vision-language model.",
-   "aisum": true,
-   "abs": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the referenced objects that is a key bottleneck for their performance. In this paper, we propose SpaceNeXt, a new framework that explicitly establishes language-geometry consistency by identifying each referenced instance and lifting its observations into a shared 3D space. We show that this strategy can…",
-   "au": [
-    "Yunheng Li",
-    "Hao Li",
-    "Yi Zhang",
-    "Yanqing Sheng"
-   ],
-   "nau": 6,
-   "up": 6,
-   "cm": 1,
-   "pub": "2026-12-18",
-   "gh": "https://github.com/HVision-NKU/SpaceNeXt",
-   "ghs": 0,
-   "proj": "https://spacenext-si.github.io/",
-   "kw": [
-    "vision-language models (VLMs)",
-    "geometric features",
-    "spatial understanding",
-    "language-geometry consistency",
-    "instance identification",
-    "shared 3D space"
-   ],
-   "cats": [
-    "vision",
-    "3d",
-    "chat"
    ]
   },
   {
@@ -786,11 +778,11 @@
     "Zhihao Chen"
    ],
    "nau": 8,
-   "up": 6,
-   "cm": 1,
+   "up": 7,
+   "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/inclusionAI/Uni-merge",
-   "ghs": 26,
+   "ghs": 38,
    "proj": "https://www.inclusion-ai.org/Uni-merge/",
    "kw": [
     "specialist models",
@@ -805,29 +797,35 @@
    ]
   },
   {
-   "id": "2612.40749",
+   "id": "2612.39741",
    "day": "2026-12-25",
-   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-   "sum": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback.",
-   "aisum": false,
-   "abs": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows…",
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+   "sum": "A spectral model-merging method reallocates delivered energy across reinforcement-learning experts to improve accuracy and recovery in language and vision-language tasks.",
+   "aisum": true,
+   "abs": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined al…",
    "au": [
-    "Yongkang Yang",
-    "Zhezheng Hao",
-    "Jiarui Yu",
-    "Hong Wang"
+    "Hongbo Zhao",
+    "Fanhu Zeng",
+    "Mingkun Yang",
+    "Fei Zhu"
    ],
    "nau": 8,
-   "up": 5,
-   "cm": 1,
-   "pub": "2026-12-24",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [],
+   "up": 7,
+   "cm": 2,
+   "pub": "2026-12-23",
+   "gh": "https://github.com/bjzhb666/DESA",
+   "ghs": 2,
+   "proj": "https://bjzhb666.github.io/DESA/",
+   "kw": [
+    "model merging",
+    "reinforcement learning with verifiable rewards",
+    "RLVR",
+    "task vectors",
+    "low-precision representation",
+    "sparsification-based heuristics"
+   ],
    "cats": [
-    "infra",
-    "chat"
+    "infra"
    ]
   },
   {
@@ -844,8 +842,8 @@
     "Soo-Yon Kim"
    ],
    "nau": 8,
-   "up": 5,
-   "cm": 1,
+   "up": 6,
+   "cm": 2,
    "pub": "2026-12-22",
    "gh": "",
    "ghs": null,
@@ -865,35 +863,37 @@
    ]
   },
   {
-   "id": "2612.39741",
+   "id": "2612.30876",
    "day": "2026-12-25",
-   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-   "sum": "A spectral model-merging method reallocates delivered energy across reinforcement-learning experts to improve accuracy and recovery in language and vision-language tasks.",
+   "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+   "sum": "SpaceNeXt enforces language-geometry consistency by identifying referenced instances and mapping observations into a shared 3D space, improving spatial reasoning across benchmarks with a frozen vision-language model.",
    "aisum": true,
-   "abs": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined al…",
+   "abs": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the referenced objects that is a key bottleneck for their performance. In this paper, we propose SpaceNeXt, a new framework that explicitly establishes language-geometry consistency by identifying each referenced instance and lifting its observations into a shared 3D space. We show that this strategy can…",
    "au": [
-    "Hongbo Zhao",
-    "Fanhu Zeng",
-    "Mingkun Yang",
-    "Fei Zhu"
+    "Yunheng Li",
+    "Hao Li",
+    "Yi Zhang",
+    "Yanqing Sheng"
    ],
-   "nau": 8,
-   "up": 5,
-   "cm": 1,
-   "pub": "2026-12-23",
-   "gh": "https://github.com/bjzhb666/DESA",
-   "ghs": 2,
-   "proj": "https://bjzhb666.github.io/DESA/",
+   "nau": 6,
+   "up": 6,
+   "cm": 2,
+   "pub": "2026-12-18",
+   "gh": "https://github.com/HVision-NKU/SpaceNeXt",
+   "ghs": 0,
+   "proj": "https://spacenext-si.github.io/",
    "kw": [
-    "model merging",
-    "reinforcement learning with verifiable rewards",
-    "RLVR",
-    "task vectors",
-    "low-precision representation",
-    "sparsification-based heuristics"
+    "vision-language models (VLMs)",
+    "geometric features",
+    "spatial understanding",
+    "language-geometry consistency",
+    "instance identification",
+    "shared 3D space"
    ],
    "cats": [
-    "infra"
+    "vision",
+    "3d",
+    "chat"
    ]
   },
   {
@@ -910,8 +910,8 @@
     "ZePeng Lin"
    ],
    "nau": 9,
-   "up": 4,
-   "cm": 1,
+   "up": 5,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "",
    "ghs": null,
@@ -932,8 +932,8 @@
     "Jie Ying"
    ],
    "nau": 1,
-   "up": 3,
-   "cm": 1,
+   "up": 4,
+   "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/12869741/AIRBench",
    "ghs": 1,
@@ -965,8 +965,8 @@
     "Zhezheng Hao"
    ],
    "nau": 12,
-   "up": 3,
-   "cm": 1,
+   "up": 4,
+   "cm": 2,
    "pub": "2026-12-23",
    "gh": "",
    "ghs": null,
@@ -985,39 +985,6 @@
    ]
   },
   {
-   "id": "2612.40954",
-   "day": "2026-12-25",
-   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-   "sum": "EmbodiedPerf provides a standardized, interference-aware benchmark and methodology for measuring task-level latency and energy of embodied AI policies, enabling a performance model and a shared-GPU runtime that improve efficiency and control responsiveness.",
-   "aisum": true,
-   "abs": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation.…",
-   "au": [
-    "Yichong Zhang",
-    "Jiayi Qian",
-    "Yanxiang Zhu",
-    "Zizhuo Wang"
-   ],
-   "nau": 6,
-   "up": 3,
-   "cm": 1,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/wan-research-group/EmbodiedPerf",
-   "ghs": 2,
-   "proj": "https://wan-research-group.github.io/EmbodiedPerf/",
-   "kw": [
-    "embodied AI policies",
-    "high-level policies",
-    "low-level control",
-    "inference metrics",
-    "task-level efficiency",
-    "inference-level latency"
-   ],
-   "cats": [
-    "infra",
-    "3d"
-   ]
-  },
-  {
    "id": "2612.40532",
    "day": "2026-12-25",
    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
@@ -1031,11 +998,11 @@
     "Jieyu Zhao"
    ],
    "nau": 8,
-   "up": 3,
-   "cm": 1,
+   "up": 4,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/worldEngineDev/WEDex-Harness",
-   "ghs": 10,
+   "ghs": 12,
    "proj": "https://worldengine.ai/wedex/",
    "kw": [],
    "cats": [
@@ -1055,8 +1022,8 @@
     "Emilio Ferrara"
    ],
    "nau": 1,
-   "up": 2,
-   "cm": 1,
+   "up": 3,
+   "cm": 2,
    "pub": "2026-12-21",
    "gh": "",
    "ghs": null,
@@ -1075,6 +1042,100 @@
    ]
   },
   {
+   "id": "2612.40954",
+   "day": "2026-12-25",
+   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+   "sum": "EmbodiedPerf provides a standardized, interference-aware benchmark and methodology for measuring task-level latency and energy of embodied AI policies, enabling a performance model and a shared-GPU runtime that improve efficiency and control responsiveness.",
+   "aisum": true,
+   "abs": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation.…",
+   "au": [
+    "Yichong Zhang",
+    "Jiayi Qian",
+    "Yanxiang Zhu",
+    "Zizhuo Wang"
+   ],
+   "nau": 6,
+   "up": 3,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/wan-research-group/EmbodiedPerf",
+   "ghs": 2,
+   "proj": "https://wan-research-group.github.io/EmbodiedPerf/",
+   "kw": [
+    "embodied AI policies",
+    "high-level policies",
+    "low-level control",
+    "inference metrics",
+    "task-level efficiency",
+    "inference-level latency"
+   ],
+   "cats": [
+    "infra",
+    "3d"
+   ]
+  },
+  {
+   "id": "2507.14503",
+   "day": "2026-12-25",
+   "title": "Knowledge Distillation as Conditional Generation",
+   "sum": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency.",
+   "aisum": true,
+   "abs": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the la…",
+   "au": [
+    "Jiequan Cui",
+    "Beier Zhu",
+    "Qingshan Xu",
+    "Pengguang Chen"
+   ],
+   "nau": 7,
+   "up": 2,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
+   "ghs": 7,
+   "proj": "",
+   "kw": [
+    "knowledge distillation",
+    "teacher-student representations",
+    "conditional generative problem",
+    "Conditional Generation for Knowledge Distillation",
+    "CondKD",
+    "conditional distribution"
+   ],
+   "cats": [
+    "knowledge"
+   ]
+  },
+  {
+   "id": "2612.34295",
+   "day": "2026-12-25",
+   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+   "sum": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection.",
+   "aisum": true,
+   "abs": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against m…",
+   "au": [
+    "Emilio Ferrara"
+   ],
+   "nau": 1,
+   "up": 2,
+   "cm": 2,
+   "pub": "2026-12-21",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://huggingface.co/datasets/emilioferrara/defeat-device-introspection",
+   "kw": [
+    "language models",
+    "open-weight models",
+    "chain-of-thought",
+    "chain-of-thought monitoring",
+    "contextual cues",
+    "evaluation-conditional behavior"
+   ],
+   "cats": [
+    "chat"
+   ]
+  },
+  {
    "id": "2612.41084",
    "day": "2026-12-25",
    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
@@ -1089,7 +1150,7 @@
    ],
    "nau": 7,
    "up": 2,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-24",
    "gh": "",
    "ghs": null,
@@ -1123,76 +1184,15 @@
    ],
    "nau": 9,
    "up": 2,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-22",
    "gh": "https://github.com/hahnyuan/MetaEDA-Bench",
-   "ghs": 13,
+   "ghs": 14,
    "proj": "https://metaeda-bench.com",
    "kw": [],
    "cats": [
     "agent",
     "vision",
-    "chat"
-   ]
-  },
-  {
-   "id": "2507.14503",
-   "day": "2026-12-25",
-   "title": "Knowledge Distillation as Conditional Generation",
-   "sum": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency.",
-   "aisum": true,
-   "abs": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the la…",
-   "au": [
-    "Jiequan Cui",
-    "Beier Zhu",
-    "Qingshan Xu",
-    "Pengguang Chen"
-   ],
-   "nau": 7,
-   "up": 1,
-   "cm": 1,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
-   "ghs": 7,
-   "proj": "",
-   "kw": [
-    "knowledge distillation",
-    "teacher-student representations",
-    "conditional generative problem",
-    "Conditional Generation for Knowledge Distillation",
-    "CondKD",
-    "conditional distribution"
-   ],
-   "cats": [
-    "knowledge"
-   ]
-  },
-  {
-   "id": "2612.34295",
-   "day": "2026-12-25",
-   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-   "sum": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection.",
-   "aisum": true,
-   "abs": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against m…",
-   "au": [
-    "Emilio Ferrara"
-   ],
-   "nau": 1,
-   "up": 1,
-   "cm": 1,
-   "pub": "2026-12-21",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://huggingface.co/datasets/emilioferrara/defeat-device-introspection",
-   "kw": [
-    "language models",
-    "open-weight models",
-    "chain-of-thought",
-    "chain-of-thought monitoring",
-    "contextual cues",
-    "evaluation-conditional behavior"
-   ],
-   "cats": [
     "chat"
    ]
   },
@@ -1211,7 +1211,7 @@
    ],
    "nau": 7,
    "up": 1,
-   "cm": 1,
+   "cm": 2,
    "pub": "2026-12-22",
    "gh": "https://github.com/DengH293/R2",
    "ghs": 11,
@@ -1220,7 +1220,31 @@
    "cats": [
     "infra"
    ]
+  },
+  {
+   "id": "2612.41052",
+   "day": "2026-12-25",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "sum": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes.",
+   "aisum": false,
+   "abs": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than t…",
+   "au": [
+    "Lngel Kyo"
+   ],
+   "nau": 1,
+   "up": 0,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "vision",
+    "infra",
+    "security"
+   ]
   }
  ],
- "updated": "2026-12-26T06:50+09:00"
+ "updated": "2026-12-27T06:59+09:00"
 }

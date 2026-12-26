@@ -6,7 +6,42 @@
 <description>AI models newly listed on OpenRouter and API price changes</description>
 <language>en</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-en.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 22:06:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:16:40 +0000</lastBuildDate>
+<item>
+<title>Price cut: Kimi K3.1 Pro (TEE)</title>
+<link>https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee</link>
+<guid isPermaLink="false">price-moonshotai/kimi-k3.1-pro:tee-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;moonshotai · Intelligence Index 43&lt;/p&gt;&lt;p&gt;$2 / $10 per million tokens, input / output (USD) (was $4 / $20)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: DeepSeek V4.1 Flash 1017 (TEE)</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1017:tee-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek · Intelligence Index 31&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 per million tokens, input / output (USD) (was $0.21 / $1.1)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price cut: Gemma 4 31B</title>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-31b-it-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.069 / $0.116 per million tokens, input / output (USD) (was $0.089 / $0.148)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price rise: Qwen3.5 397B A17B</title>
+<link>https://openrouter.ai/qwen/qwen3.5-397b-a17b</link>
+<guid isPermaLink="false">price-qwen/qwen3.5-397b-a17b-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.5 / $3.6 per million tokens, input / output (USD) (was $0.45 / $3)&lt;/p&gt;</description>
+</item>
+<item>
+<title>Price cut: Qwen3 30B A3B Instruct 2507</title>
+<link>https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507</link>
+<guid isPermaLink="false">price-qwen/qwen3-30b-a3b-instruct-2507-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.09 / $0.3 per million tokens, input / output (USD) (was $0.1 / $0.3)&lt;/p&gt;</description>
+</item>
 <item>
 <title>Price rise: DeepSeek V4.1 Flash 1017</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017</link>
@@ -78,13 +113,6 @@
 <description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.45 / $2 per million tokens, input / output (USD) (was $0.0774 / $1.55)&lt;/p&gt;</description>
 </item>
 <item>
-<title>Price rise: Kimi K3 (TEE)</title>
-<link>https://openrouter.ai/moonshotai/kimi-k3:tee</link>
-<guid isPermaLink="false">price-moonshotai/kimi-k3:tee-2026-12-25</guid>
-<pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;moonshotai&lt;/p&gt;&lt;p&gt;$2.3 / $12 per million tokens, input / output (USD) (was $1.85 / $9.5)&lt;/p&gt;</description>
-</item>
-<item>
 <title>Price rise: DeepSeek V4 Pro 0423</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
 <guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2026-12-25</guid>
@@ -117,7 +145,7 @@
 <link>https://openrouter.ai/moonshotai/kimi-k3.2-flash</link>
 <guid isPermaLink="false">model-moonshotai/kimi-k3.2-flash</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;moonshotai&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 per million tokens, input / output (USD)&lt;/p&gt;</description>
+<description>&lt;p&gt;moonshotai · Intelligence Index 44&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 per million tokens, input / output (USD)&lt;/p&gt;</description>
 </item>
 <item>
 <title>Price rise: Juice 1</title>
@@ -209,6 +237,13 @@
 <guid isPermaLink="false">model-tencent/hy4.1-flash</guid>
 <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;tencent&lt;/p&gt;&lt;p&gt;$0.035 / $0.1405 per million tokens, input / output (USD)&lt;/p&gt;</description>
+</item>
+<item>
+<title>New model: Hy4.1 flash (TEE)</title>
+<link>https://openrouter.ai/tencent/hy4.1-flash:tee</link>
+<guid isPermaLink="false">model-tencent/hy4.1-flash:tee</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;tencent&lt;/p&gt;&lt;p&gt;$0.15 / $0.6 per million tokens, input / output (USD)&lt;/p&gt;</description>
 </item>
 <item>
 <title>Price rise: DeepSeek V4.1 Flash 1214</title>
@@ -671,41 +706,6 @@
 <guid isPermaLink="false">price-qwen/qwen3.6-35b-a3b-2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.117 / $0.878 per million tokens, input / output (USD) (was $0.12 / $0.9)&lt;/p&gt;</description>
-</item>
-<item>
-<title>Price rise: Qwen3.6 35B A3B</title>
-<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
-<guid isPermaLink="false">price-qwen/qwen3.6-35b-a3b-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.12 / $0.9 per million tokens, input / output (USD) (was $0.117 / $0.878)&lt;/p&gt;</description>
-</item>
-<item>
-<title>Price rise: Qwen3.6 27B (TEE)</title>
-<link>https://openrouter.ai/qwen/qwen3.6-27b:tee</link>
-<guid isPermaLink="false">price-qwen/qwen3.6-27b:tee-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.31 / $3.04 per million tokens, input / output (USD) (was $0.249 / $2.43)&lt;/p&gt;</description>
-</item>
-<item>
-<title>Price cut: Gemma 4 26B A4B </title>
-<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
-<guid isPermaLink="false">price-google/gemma-4-26b-a4b-it-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.0329 / $0.1206 per million tokens, input / output (USD) (was $0.0765 / $0.2295)&lt;/p&gt;</description>
-</item>
-<item>
-<title>Price rise: Gemma 4 26B A4B  (TEE)</title>
-<link>https://openrouter.ai/google/gemma-4-26b-a4b-it:tee</link>
-<guid isPermaLink="false">price-google/gemma-4-26b-a4b-it:tee-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.04 / $0.146 per million tokens, input / output (USD) (was $0.032 / $0.117)&lt;/p&gt;</description>
-</item>
-<item>
-<title>Price rise: Gemma 4 31B (TEE)</title>
-<link>https://openrouter.ai/google/gemma-4-31b-it:tee</link>
-<guid isPermaLink="false">price-google/gemma-4-31b-it:tee-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.12 / $0.37 per million tokens, input / output (USD) (was $0.096 / $0.296)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
