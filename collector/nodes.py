@@ -83,7 +83,7 @@ SITES = [
      "t": {"zh": "日本筑波大学的学术实验项目，服务器由世界各地志愿者提供，免费、不用注册。用 OpenVPN 或 SoftEther 客户端连接，适合临时用。",
            "ja": "筑波大学の学術実験プロジェクト。世界中のボランティアがサーバーを提供し、無料・登録不要。OpenVPN か SoftEther クライアントで接続。",
            "en": "An academic experiment run from the University of Tsukuba; volunteers worldwide host the servers. Free, no sign-up; connect with OpenVPN or SoftEther."}},
-    {"id": "ipspeed", "name": "IPSpeed.info", "url": "https://ipspeed.info/free-vless-reality.php", "how": "count_page",
+    {"id": "ipspeed", "name": "IPSpeed.info", "url": "https://ipspeed.info/free-vless-reality.php", "how": "manual",  # refuses GitHub Actions (403)
      "proto": "VLESS + Reality · OpenVPN · L2TP · SSTP", "checked": "2026-12-27",
      "t": {"zh": "网页上直接列出免费 VLESS + Reality 服务器，每个都能单独复制；同站还有 OpenVPN、L2TP/IPsec、SSTP 列表。网站没写明谁在运营这些服务器。",
            "ja": "無料の VLESS + Reality サーバーをページに直接並べ、1 台ずつコピーできる。同じサイトに OpenVPN・L2TP/IPsec・SSTP の一覧もある。サーバーの運営者は書かれていない。",
