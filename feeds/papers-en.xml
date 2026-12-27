@@ -6,7 +6,7 @@
 <description>AI papers picked on Hugging Face Daily Papers, with one-line summaries and code links</description>
 <language>en</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/papers-en.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 03:13:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 04:00:49 +0000</lastBuildDate>
 <item>
 <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
 <link>https://huggingface.co/papers/2612.41450</link>
@@ -19,7 +19,7 @@
 <link>https://huggingface.co/papers/2612.41291</link>
 <guid isPermaLink="false">paper-2612.41291</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Coding agents can now turn natural language descriptions into playable 3D games.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41291&quot;&gt;arXiv 2612.41291&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41291&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/suyoumo/3DGameAgentBench&quot;&gt;Code&lt;/a&gt; · ▲ 142&lt;/p&gt;</description>
+<description>&lt;p&gt;Coding agents can now turn natural language descriptions into playable 3D games.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41291&quot;&gt;arXiv 2612.41291&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41291&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/suyoumo/3DGameAgentBench&quot;&gt;Code&lt;/a&gt; · ▲ 147&lt;/p&gt;</description>
 </item>
 <item>
 <title>ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</title>
@@ -33,7 +33,7 @@
 <link>https://huggingface.co/papers/2612.35524</link>
 <guid isPermaLink="false">paper-2612.35524</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.35524&quot;&gt;arXiv 2612.35524&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.35524&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Omni-Verses/Omni-Agent&quot;&gt;Code&lt;/a&gt; · ▲ 65&lt;/p&gt;</description>
+<description>&lt;p&gt;The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.35524&quot;&gt;arXiv 2612.35524&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.35524&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/Omni-Verses/Omni-Agent&quot;&gt;Code&lt;/a&gt; · ▲ 66&lt;/p&gt;</description>
 </item>
 <item>
 <title>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>

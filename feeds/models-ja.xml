@@ -6,7 +6,14 @@
 <description>OpenRouter に新しく登録されたAIモデルと API 価格の変更</description>
 <language>ja</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-ja.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 03:13:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 04:00:49 +0000</lastBuildDate>
+<item>
+<title>値下げ：DeepSeek V4.1 Flash 1214 (TEE)</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214:tee-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.2 / $1.05 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.21 / $1.1)&lt;/p&gt;</description>
+</item>
 <item>
 <title>値下げ：Kimi K3.1 Pro (TEE)</title>
 <link>https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">price-amazon/ergo-1.0:tee-2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;amazon · 知能指数 35&lt;/p&gt;&lt;p&gt;$0.85 / $2.65 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.6375 / $1.99)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：Inkling 2 Mini</title>
-<link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
-<guid isPermaLink="false">price-thinkingmachines/inkling-2-mini-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;thinkingmachines · 知能指数 19&lt;/p&gt;&lt;p&gt;$0.0248 / $0.099 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.06 / $0.24)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
