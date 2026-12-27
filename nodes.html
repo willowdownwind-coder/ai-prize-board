@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>免费节点来源｜GitHub 上公开更新的免费节点订阅</title>
-<meta name="description" content="GitHub 上公开、免费、持续更新的代理节点订阅来源，附订阅链接、节点数和更新时间，每天自动刷新。附安全提示。中文、日本語、English。">
+<meta name="description" content="GitHub 和其他网站上公开、免费、持续更新的代理节点来源，附订阅链接、节点数和更新时间，每天自动刷新。附安全提示。中文、日本語、English。">
 <meta name="claude:search" content="A trilingual list of public GitHub projects that publish free proxy-node subscription files (V2Ray, Clash, sing-box), with links, node counts and update times refreshed daily, and a safety warning. The site links to the sources and does not host the nodes. Part of AI Tech Daily (AI黑科技日榜).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -135,6 +135,7 @@ li.nd{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 28p
 .sl button{min-height:36px;padding:0 12px;border:1px solid var(--line);background:transparent;font-size:14px}
 .sl button.ok{background:var(--ink);color:var(--bg)}
 #sort{max-width:260px}
+li.sh h3{font-size:20px;margin:28px 0 0;padding-bottom:6px}
 </style>
 <!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
 <script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -181,9 +182,10 @@ li.nd{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 28p
 {
 const T={
  zh:{brand:'免费节点来源',tag:'第三方公开的免费订阅，每天刷新',title:'免费节点来源｜GitHub 上公开更新的免费 V2Ray / Clash 节点订阅',nav:['黑科技日榜','开源项目发现','模型排行','AI比赛'],
-  h1:'第三方免费节点来源',lede:'收集 GitHub 上公开、免费、不用注册、持续更新的节点订阅项目。本页只放来源和订阅链接，不保存节点本身；节点数和更新时间每天早上自动刷新一次。',
+  h1:'第三方免费节点来源',lede:'收集 GitHub 和其他网站上公开、免费、不用注册、持续更新的节点来源。本页只放来源和链接，不保存节点本身；节点数和更新时间每天早上自动刷新一次。',
   alertH:'使用前请先读',alert:['这些节点由不明的第三方运营，对方能看到你连了哪些网站，没加密的内容还可能被记录或篡改。','不要用来登录银行、支付、邮箱或其他重要账号，也不要传敏感文件。','免费节点经常失效，速度和可用性都没有保证；来源里也可能混有恶意节点。','使用时请遵守你所在地区的法律。'],
-  kinds:{all:'全部',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box'},
+  kinds:{all:'全部',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box',site:'其他网站'},
+  siteH:'GitHub 以外的网站',auto:d=>`每天自动读取 · 最近读到 ${d}`,manual:d=>`人工核对于 ${d}`,servers:'个服务器',countries:n=>`${n} 个国家和地区`,visit:'打开网站',proto:'协议',noCount:'数量要到网站上看',
   sort:{n:'按节点数',fresh:'按最近更新',stars:'按 GitHub 星数'},fresh:'只看 24 小时内更新过的',
   count:n=>`共 ${n} 个来源`,none:'没有符合条件的来源',nodes:'个节点',src:'个来源',total:'个节点（合计）',upd:'本页刷新 (JST)',
   pushed:h=>h<1?'仓库 1 小时内更新':h<48?`仓库 ${Math.round(h)} 小时前更新`:`仓库 ${Math.round(h/24)} 天前更新`,
@@ -191,12 +193,13 @@ const T={
   copy:'复制链接',copied:'已复制',open:'打开',repo:'看项目',stars:'星',
   warn:'节点数是本页刷新时读到的数量，订阅文件本身更新得更频繁，以客户端里读到的为准。',
   useH:'怎么用',useP:'点「复制链接」，在 Clash Verge、v2rayN、v2rayNG、Shadowrocket 等客户端里选「添加订阅」，粘贴后更新即可。V2Ray/Base64 链接给 v2rayN 一类客户端用，Clash 链接给 Clash 系列用。',
-  srcH:'怎么挑选和更新',srcP:'来源是人工挑的：公开、免费、不用注册，README 里没有付费机场推广、邀请码或返利链接。程序每天读一次每个订阅文件，统计节点数和协议，并重新检查 README；如果某个来源开始放推广或返利链接，会自动从本页隐藏，等人工核对。本站不收任何来源的钱。',
+  srcH:'怎么挑选和更新',srcP:'来源是人工挑的：公开、免费、不用注册、不用下载专门的 App，没有付费机场推广、邀请码或返利链接。其他网站能自动读的每天读一次数量，不能读的写明人工核对日期。程序每天读一次每个订阅文件，统计节点数和协议，并重新检查 README；如果某个来源开始放推广或返利链接，会自动从本页隐藏，等人工核对。本站不收任何来源的钱。',
   load:'正在读取…',failAll:'数据读取失败，请稍后刷新。'},
  ja:{brand:'無料ノードの配布元',tag:'第三者が公開する無料購読、毎日更新',title:'無料ノードの配布元｜GitHub で公開・更新されている無料 V2Ray / Clash 購読',nav:['テック日報','オープンソース発見','モデルランキング','AIコンテスト'],
-  h1:'第三者の無料ノード配布元',lede:'GitHub で公開され、無料・登録不要で更新が続いているノード購読プロジェクトをまとめました。このページには配布元と購読リンクだけを載せ、ノード自体は保存していません。ノード数と更新時刻は毎朝自動で更新します。',
+  h1:'第三者の無料ノード配布元',lede:'GitHub やその他のサイトで公開され、無料・登録不要で更新が続いているノードの配布元をまとめました。このページには配布元と購読リンクだけを載せ、ノード自体は保存していません。ノード数と更新時刻は毎朝自動で更新します。',
   alertH:'使う前に必ずお読みください',alert:['これらのノードは素性の分からない第三者が運営しています。どのサイトに接続したかは相手に見え、暗号化されていない通信は記録・改ざんされるおそれがあります。','銀行、決済、メールなど大事なアカウントへのログインや、機密ファイルの送信には使わないでください。','無料ノードはよく止まり、速度や可用性の保証はありません。悪意のあるノードが混じっている可能性もあります。','お住まいの地域の法律を守って使ってください。'],
-  kinds:{all:'すべて',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box'},
+  kinds:{all:'すべて',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box',site:'その他のサイト'},
+  siteH:'GitHub 以外のサイト',auto:d=>`毎日自動で読み取り · 最終取得 ${d}`,manual:d=>`手動で確認：${d}`,servers:'サーバー',countries:n=>`${n} の国・地域`,visit:'サイトを開く',proto:'プロトコル',noCount:'数はサイトで確認',
   sort:{n:'ノード数順',fresh:'更新が新しい順',stars:'GitHub スター順'},fresh:'24 時間以内に更新されたものだけ',
   count:n=>`${n} 件の配布元`,none:'条件に合う配布元はありません',nodes:'ノード',src:'配布元',total:'ノード（合計）',upd:'ページ更新 (JST)',
   pushed:h=>h<1?'リポジトリ更新：1 時間以内':h<48?`リポジトリ更新：${Math.round(h)} 時間前`:`リポジトリ更新：${Math.round(h/24)} 日前`,
@@ -204,12 +207,13 @@ const T={
   copy:'リンクをコピー',copied:'コピーしました',open:'開く',repo:'プロジェクト',stars:'スター',
   warn:'ノード数はこのページの更新時に読んだ数です。購読ファイル自体はもっと頻繁に変わるので、クライアントで読み込んだ数が正です。',
   useH:'使い方',useP:'「リンクをコピー」を押し、Clash Verge、v2rayN、v2rayNG、Shadowrocket などのクライアントで「購読を追加」に貼り付けて更新します。V2Ray/Base64 リンクは v2rayN 系、Clash リンクは Clash 系向けです。',
-  srcH:'選び方と更新',srcP:'配布元は手で選んでいます：公開・無料・登録不要で、README に有料サービスの宣伝、招待コード、アフィリエイトリンクがないもの。毎日一度、各購読ファイルを読んでノード数とプロトコルを数え、README も確認し直します。宣伝やアフィリエイトリンクが出てきた配布元は自動で非表示にし、人が確認するまで載せません。このサイトはどの配布元からも報酬を受け取っていません。',
+  srcH:'選び方と更新',srcP:'配布元は手で選んでいます：公開・無料・登録不要・専用アプリ不要で、有料サービスの宣伝、招待コード、アフィリエイトリンクがないもの。その他のサイトは、自動で読めるものは毎日数を取り、読めないものは手動の確認日を書いています。毎日一度、各購読ファイルを読んでノード数とプロトコルを数え、README も確認し直します。宣伝やアフィリエイトリンクが出てきた配布元は自動で非表示にし、人が確認するまで載せません。このサイトはどの配布元からも報酬を受け取っていません。',
   load:'読み込み中…',failAll:'読み込みに失敗しました。時間をおいて再読み込みしてください。'},
  en:{brand:'Free proxy-node sources',tag:'Public third-party subscriptions, refreshed daily',title:'Free proxy-node sources — public, regularly updated free V2Ray / Clash subscriptions on GitHub',nav:['Tech Daily','Open-Source Finder','Model Board','AI Contests'],
-  h1:'Third-party free node sources',lede:'Public GitHub projects that publish free, no-sign-up proxy-node subscriptions and keep them updated. This page lists only the sources and their subscription links; it does not store the nodes. Node counts and update times refresh every morning.',
+  h1:'Third-party free node sources',lede:'Public sources on GitHub and other websites that publish free, no-sign-up proxy nodes and keep them updated. This page lists only the sources and their subscription links; it does not store the nodes. Node counts and update times refresh every morning.',
   alertH:'Read this before you use them',alert:['These nodes are run by unknown third parties. They can see which sites you connect to, and unencrypted traffic can be logged or altered.','Do not use them to sign in to banking, payments, email or other important accounts, or to send sensitive files.','Free nodes go down often and come with no speed or uptime promise; some sources may include malicious nodes.','Follow the law where you are.'],
-  kinds:{all:'All',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box'},
+  kinds:{all:'All',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box',site:'Other websites'},
+  siteH:'Websites outside GitHub',auto:d=>`Read automatically every day · last read ${d}`,manual:d=>`Checked by hand ${d}`,servers:'servers',countries:n=>`${n} countries and regions`,visit:'Open site',proto:'Protocols',noCount:'See the site for numbers',
   sort:{n:'Most nodes',fresh:'Recently updated',stars:'GitHub stars'},fresh:'Updated in the last 24 hours',
   count:n=>`${n} sources`,none:'No source matches',nodes:'nodes',src:'sources',total:'nodes in total',upd:'Page refreshed (JST)',
   pushed:h=>h<1?'Repo updated within the hour':h<48?`Repo updated ${Math.round(h)} h ago`:`Repo updated ${Math.round(h/24)} days ago`,
@@ -217,10 +221,10 @@ const T={
   copy:'Copy link',copied:'Copied',open:'Open',repo:'Project',stars:'stars',
   warn:'Node counts are what this page read at its last refresh; the files change more often, so your client\'s count is the current one.',
   useH:'How to use',useP:'Press "Copy link", then add it as a subscription in a client such as Clash Verge, v2rayN, v2rayNG or Shadowrocket and update. V2Ray/Base64 links are for v2rayN-style clients, Clash links for the Clash family.',
-  srcH:'How sources are chosen and updated',srcP:'Sources are picked by hand: public, free, no sign-up, and no paid-provider ads, invite codes or referral links in the README. Once a day a script reads each subscription file, counts nodes and protocols, and re-checks the README; a source that starts showing ads or referral links is hidden from this page until someone reviews it. This site takes no money from any source.',
+  srcH:'How sources are chosen and updated',srcP:'Sources are picked by hand: public, free, no sign-up, no special app, and no paid-provider ads, invite codes or referral links. Other websites are read daily where a script can; the rest show the date they were last checked by hand. Once a day a script reads each subscription file, counts nodes and protocols, and re-checks the README; a source that starts showing ads or referral links is hidden from this page until someone reviews it. This site takes no money from any source.',
   load:'Loading…',failAll:'Could not load the list. Please refresh later.'}
 };
-const KINDS=['all','v2ray','clash','singbox'];
+const KINDS=['all','v2ray','clash','singbox','site'];
 const KLABEL={v2ray:'V2Ray',clash:'Clash',singbox:'sing-box'};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -239,6 +243,7 @@ const hoursAgo=s=>{const t=Date.parse(s||'');return isNaN(t)?null:Math.max(0,(Da
 const nodesOf=s=>Math.max(0,...(s.files||[]).filter(f=>f.ok).map(f=>f.n||0));
 const shown=()=>(D&&D.sources||[]).filter(s=>!s.promo);
 function items(skipKind){
+ if(!skipKind&&st.kind==='site')return[];
  return shown().filter(s=>(skipKind||st.kind==='all'||(s.files||[]).some(f=>f.kind===st.kind))&&(!st.fresh||(hoursAgo(s.pushed)??99)<=24));
 }
 function syncUrl(){const p=new URLSearchParams();if(st.kind!=='all')p.set('k',st.kind);if(st.sort!=='n')p.set('s',st.sort);if(st.fresh)p.set('fresh','1');history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang)}
@@ -257,6 +262,18 @@ function row(s,L){
    ${b.length?`<div class="badges">${b.join('')}</div>`:''}
    <div class="subs">${files}</div></div></li>`;
 }
+const sitesOf=()=>(D&&D.sites||[]).filter(x=>!st.fresh||(x.auto&&x.ok));
+function siteRow(x,L){
+ const t=T[L],note=(x.t&&(x.t[L]||x.t.en))||'',b=[];
+ b.push(x.auto?(x.ok?`<span>${esc(t.auto(x.read||''))}</span>`:`<span class="warnb">${esc(t.fail)}</span>`):`<span>${esc(t.manual(x.checked||''))}</span>`);
+ if(x.extra&&x.extra.countries)b.push(`<span>${esc(t.countries(x.extra.countries))}</span>`);
+ const unit=x.id==='vpngate'?t.servers:t.nodes;
+ return`<li class="nd"><div>${x.n!=null?`<div class="n">${Number(x.n).toLocaleString()}</div><div class="u">${esc(unit)}</div>`:`<div class="u">${esc(t.noCount)}</div>`}</div>
+  <div><h2><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener nofollow" data-go="nodes/${esc(x.id)}">${esc(x.name)}</a></h2>
+   <p>${esc(note)}</p><p class="sub">${esc(t.proto)}：${esc(x.proto)}</p>
+   <div class="badges">${b.join('')}</div>
+   <div class="subs"><div class="sl"><a class="sub" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener nofollow">${esc(t.visit)} ↗</a></div></div></div></li>`;
+}
 function render(){
  const L=st.lang,t=T[L];
  document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
@@ -270,13 +287,15 @@ function render(){
  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
  if(FAILED){$('list').innerHTML=`<li class="empty">${esc(t.failAll)}</li>`;return}
  if(!D){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
- const all=shown(),tot=all.reduce((a,s)=>a+nodesOf(s),0),upd=(D.updated||'').replace('T',' ').slice(0,16);
- $('stats').innerHTML=`<div><b>${all.length}</b>${esc(t.src)}</div><div><b>${tot.toLocaleString()}</b>${esc(t.total)}</div><div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)}</div>`;
+ const all=shown(),SI=D.sites||[],tot=all.reduce((a,s)=>a+nodesOf(s),0)+SI.reduce((a,x)=>a+(x.auto&&x.ok&&x.n?x.n:0),0),upd=(D.updated||'').replace('T',' ').slice(0,16);
+ $('stats').innerHTML=`<div><b>${all.length+SI.length}</b>${esc(t.src)}</div><div><b>${tot.toLocaleString()}</b>${esc(t.total)}</div><div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)}</div>`;
  const base=items(true),cnt={};for(const s of base)for(const k of new Set((s.files||[]).map(f=>f.kind)))cnt[k]=(cnt[k]||0)+1;
- $('kinds').innerHTML=KINDS.filter(k=>k==='all'||cnt[k]).map(k=>`<button data-k="${k}" aria-pressed="${st.kind===k}">${esc(t.kinds[k])} <small>${k==='all'?base.length:cnt[k]||0}</small></button>`).join('');
+ cnt.site=sitesOf().length;
+ $('kinds').innerHTML=KINDS.filter(k=>k==='all'||cnt[k]).map(k=>`<button data-k="${k}" aria-pressed="${st.kind===k}">${esc(t.kinds[k])} <small>${k==='all'?base.length+cnt.site:cnt[k]||0}</small></button>`).join('');
  const r=items().sort(st.sort==='fresh'?(a,b)=>(hoursAgo(a.pushed)??1e9)-(hoursAgo(b.pushed)??1e9):st.sort==='stars'?(a,b)=>(b.stars||0)-(a.stars||0):(a,b)=>nodesOf(b)-nodesOf(a));
- $('count').textContent=t.count(r.length);
- $('list').innerHTML=r.length?r.map(s=>row(s,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
+ const ss=(st.kind==='all'||st.kind==='site')?sitesOf():[];
+ $('count').textContent=t.count(r.length+ss.length);
+ $('list').innerHTML=(r.length||ss.length)?r.map(s=>row(s,L)).join('')+(ss.length?`<li class="sh"><h3>${esc(t.siteH)}</h3></li>`+ss.map(x=>siteRow(x,L)).join(''):''):`<li class="empty">${esc(t.none)}</li>`;
 }
 function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
 document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});

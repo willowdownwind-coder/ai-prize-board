@@ -75,6 +75,31 @@ SOURCES = [
            "en": "Gathers configs from 180+ Telegram channels every 15 minutes; large and very mixed."}},
 ]
 
+# Websites outside GitHub. "auto" ones are read every day (only to count what they offer: their
+# rotating links are not copied); "manual" ones are listed with the day someone last checked the page.
+SITES = [
+    {"id": "vpngate", "name": "VPN Gate", "url": "https://www.vpngate.net/en/", "how": "vpngate",
+     "api": "https://www.vpngate.net/api/iphone/", "proto": "OpenVPN / L2TP / SSTP / SoftEther", "checked": "2026-12-27",
+     "t": {"zh": "日本筑波大学的学术实验项目，服务器由世界各地志愿者提供，免费、不用注册。用 OpenVPN 或 SoftEther 客户端连接，适合临时用。",
+           "ja": "筑波大学の学術実験プロジェクト。世界中のボランティアがサーバーを提供し、無料・登録不要。OpenVPN か SoftEther クライアントで接続。",
+           "en": "An academic experiment run from the University of Tsukuba; volunteers worldwide host the servers. Free, no sign-up; connect with OpenVPN or SoftEther."}},
+    {"id": "ipspeed", "name": "IPSpeed.info", "url": "https://ipspeed.info/free-vless-reality.php", "how": "count_page",
+     "proto": "VLESS + Reality · OpenVPN · L2TP · SSTP", "checked": "2026-12-27",
+     "t": {"zh": "网页上直接列出免费 VLESS + Reality 服务器，每个都能单独复制；同站还有 OpenVPN、L2TP/IPsec、SSTP 列表。网站没写明谁在运营这些服务器。",
+           "ja": "無料の VLESS + Reality サーバーをページに直接並べ、1 台ずつコピーできる。同じサイトに OpenVPN・L2TP/IPsec・SSTP の一覧もある。サーバーの運営者は書かれていない。",
+           "en": "Lists free VLESS + Reality servers on the page, each with its own copy button; the same site has OpenVPN, L2TP/IPsec and SSTP lists. It does not say who runs the servers."}},
+    {"id": "cfmem", "name": "CFMem", "url": "https://www.cfmem.com/free-subscription/", "how": "cfmem",
+     "proto": "Clash / sing-box / V2Ray", "checked": "2026-12-27",
+     "t": {"zh": "每天在这个页面放一组新的订阅链接（来自 NodeBuf 公共节点池），每组最长有效 24 小时，所以请到网页上复制当天的链接。",
+           "ja": "毎日このページに新しい購読リンク（NodeBuf の公開ノードプール由来）を載せる。リンクの有効期限は最長 24 時間なので、その日のリンクをページからコピーする。",
+           "en": "Posts a fresh set of subscription links (from the NodeBuf public pool) on this page every day; each lasts at most 24 hours, so copy that day's link from the page."}},
+    {"id": "v2rayshare", "name": "V2rayShare", "url": "https://v2rayshare.net/", "how": "manual",
+     "proto": "V2Ray / Clash", "checked": "2026-12-27",
+     "t": {"zh": "每天发一篇节点分享文章，每次约 50 个可用节点，订阅链接在当天的文章里。网站会引导关注它的 Telegram 频道，不关注也能用。",
+           "ja": "毎日ノード共有の記事を出し、1 回あたり約 50 ノード。購読リンクはその日の記事の中。Telegram チャンネルへの誘導があるが、フォローしなくても使える。",
+           "en": "Posts a node-sharing article every day, about 50 working nodes each time; the subscription link is inside that day's post. It nudges you to its Telegram channel, which is optional."}},
+]
+
 PROTO_RE = re.compile(r"^(vmess|vless|trojan|ssr|ss|hysteria2|hy2|hysteria|tuic|wireguard|wg|socks5?|anytls|juicity|http|https)://", re.I | re.M)
 PROTO_NAME = {"hy2": "hysteria2", "wg": "wireguard", "socks5": "socks", "https": "http", "shadowsocks": "ss",
               "shadowsocksr": "ssr", "wg": "wireguard"}
@@ -154,6 +179,38 @@ def count_nodes(raw, kind):
     return sum(by.values()), by
 
 
+def read_site(site, prev):
+    """Count what an "auto" site offers today. Returns (ok, n, extra)."""
+    how = site["how"]
+    if how == "vpngate":
+        raw = fetch(site["api"])
+        if not raw:
+            return False, prev.get("n"), prev.get("extra")
+        rows = [l for l in raw.decode("utf-8", "ignore").splitlines() if l and not l.startswith(("*", "#"))]
+        cc = {}
+        for l in rows:
+            f = l.split(",")
+            if len(f) > 6 and f[6]:
+                cc[f[6]] = cc.get(f[6], 0) + 1
+        return bool(rows), len(rows), {"countries": len(cc), "top": sorted(cc.items(), key=lambda x: -x[1])[:5]}
+    if how == "count_page":
+        raw = fetch(site["url"])
+        if not raw:
+            return False, prev.get("n"), prev.get("extra")
+        n = len(set(re.findall(r"vless://[^\s\"'<>]+", raw.decode("utf-8", "ignore"))))
+        return n > 0, n, None
+    if how == "cfmem":
+        raw = fetch(site["url"])
+        if not raw:
+            return False, prev.get("n"), prev.get("extra")
+        links = re.findall(r"https://nodebuf\.com/node-sub/[0-9a-f]{16,}/(?:v2ray|mihomo|singbox)", raw.decode("utf-8", "ignore"))
+        v2 = next((u for u in links if u.endswith("/v2ray")), None)
+        sub = fetch(v2) if v2 else None
+        n = count_nodes(sub, "v2ray")[0] if sub else None
+        return bool(links), n, {"links": len(set(links))}
+    return None, None, None   # manual: listed with its check date only
+
+
 def raw_url(src, path):
     return path if path.startswith("https://") else f"https://raw.githubusercontent.com/{src['repo']}/{src['branch']}/{path}"
 
@@ -197,10 +254,27 @@ def main():
         out.append({"repo": repo, "url": f"https://github.com/{repo}", **meta, "promo": promo,
                     "t": src["t"], "files": files})
         time.sleep(1)
-    data = {"updated": now.isoformat(timespec="minutes"), "sources": out}
+    sites_out = []
+    oldsites = {}
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            oldsites = {x["id"]: x for x in json.load(f).get("sites", [])}
+    except Exception:  # noqa: BLE001
+        pass
+    for site in SITES:
+        prev = oldsites.get(site["id"]) or {}
+        ok, n, extra = read_site(site, prev)
+        rec = {k: site[k] for k in ("id", "name", "url", "proto", "t")}
+        rec.update({"auto": site["how"] != "manual", "checked": site["checked"]})
+        if site["how"] != "manual":
+            rec.update({"ok": bool(ok), "n": n, "extra": extra,
+                        "read": today if ok else prev.get("read")})
+        print(f"site {site['id']}: ok={ok} n={n} {extra or ''}")
+        sites_out.append(rec)
+    data = {"updated": now.isoformat(timespec="minutes"), "sources": out, "sites": sites_out}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"wrote {OUT}: {len(out)} sources")
+    print(f"wrote {OUT}: {len(out)} sources, {len(sites_out)} sites")
 
 
 if __name__ == "__main__":
