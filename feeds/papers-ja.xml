@@ -6,7 +6,7 @@
 <description>Hugging Face が毎日選ぶAI論文。1行要約とコードへのリンク付き</description>
 <language>ja</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/papers-ja.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 04:06:34 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 05:37:42 +0000</lastBuildDate>
 <item>
 <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
 <link>https://huggingface.co/papers/2612.41450</link>
@@ -19,7 +19,7 @@
 <link>https://huggingface.co/papers/2612.41291</link>
 <guid isPermaLink="false">paper-2612.41291</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Coding agents can now turn natural language descriptions into playable 3D games.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41291&quot;&gt;arXiv 2612.41291&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41291&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/suyoumo/3DGameAgentBench&quot;&gt;コード&lt;/a&gt; · ▲ 147&lt;/p&gt;</description>
+<description>&lt;p&gt;Coding agents can now turn natural language descriptions into playable 3D games.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41291&quot;&gt;arXiv 2612.41291&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41291&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/suyoumo/3DGameAgentBench&quot;&gt;コード&lt;/a&gt; · ▲ 157&lt;/p&gt;</description>
 </item>
 <item>
 <title>ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</title>
@@ -99,18 +99,18 @@
 <description>&lt;p&gt;Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41454&quot;&gt;arXiv 2612.41454&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41454&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/iPPLab/WAM-vs-VLA&quot;&gt;コード&lt;/a&gt; · ▲ 14&lt;/p&gt;</description>
 </item>
 <item>
+<title>Nesterov Policy Optimization</title>
+<link>https://huggingface.co/papers/2612.41057</link>
+<guid isPermaLink="false">paper-2612.41057</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41057&quot;&gt;arXiv 2612.41057&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41057&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/callsys/NPO&quot;&gt;コード&lt;/a&gt; · ▲ 14&lt;/p&gt;</description>
+</item>
+<item>
 <title>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</title>
 <link>https://huggingface.co/papers/2612.40502</link>
 <guid isPermaLink="false">paper-2612.40502</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
 <description>&lt;p&gt;Long-context LLM inference is bottlenecked by the KV cache.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.40502&quot;&gt;arXiv 2612.40502&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.40502&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/hashgrid-labs/kvbits&quot;&gt;コード&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
-</item>
-<item>
-<title>Nesterov Policy Optimization</title>
-<link>https://huggingface.co/papers/2612.41057</link>
-<guid isPermaLink="false">paper-2612.41057</guid>
-<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41057&quot;&gt;arXiv 2612.41057&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41057&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/callsys/NPO&quot;&gt;コード&lt;/a&gt; · ▲ 13&lt;/p&gt;</description>
 </item>
 <item>
 <title>Adaptive Gradient Descent Breaks the Silver Rate</title>

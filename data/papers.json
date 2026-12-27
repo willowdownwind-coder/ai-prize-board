@@ -49,7 +49,7 @@
     "Dongming Zhang"
    ],
    "nau": 93,
-   "up": 147,
+   "up": 157,
    "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/suyoumo/3DGameAgentBench",
@@ -106,7 +106,7 @@
    "cm": 1,
    "pub": "2026-12-21",
    "gh": "https://github.com/Omni-Verses/Omni-Agent",
-   "ghs": 16,
+   "ghs": 19,
    "proj": "https://omni-verses.github.io/Omni-Agent",
    "kw": [],
    "cats": [
@@ -192,7 +192,7 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/YuxueYang1204/WorldVerse",
-   "ghs": 31,
+   "ghs": 32,
    "proj": "https://world-verse.github.io",
    "kw": [],
    "cats": [
@@ -279,7 +279,7 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-   "ghs": 1334,
+   "ghs": 1336,
    "proj": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
    "kw": [
     "multimodal models",
@@ -383,6 +383,39 @@
    ]
   },
   {
+   "id": "2612.41057",
+   "day": "2026-12-25",
+   "title": "Nesterov Policy Optimization",
+   "sum": "Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.",
+   "aisum": true,
+   "abs": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy O…",
+   "au": [
+    "Yuzhong Zhao",
+    "Lingjie Jiang",
+    "Yilin Jia",
+    "Xun Wu"
+   ],
+   "nau": 11,
+   "up": 14,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/callsys/NPO",
+   "ghs": 11,
+   "proj": "",
+   "kw": [
+    "reinforcement learning",
+    "verifiable rewards",
+    "large language models",
+    "off-policy training",
+    "asynchronous rollouts",
+    "policy staleness"
+   ],
+   "cats": [
+    "infra",
+    "chat"
+   ]
+  },
+  {
    "id": "2612.40502",
    "day": "2026-12-25",
    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
@@ -404,39 +437,6 @@
     "infra",
     "chat",
     "code"
-   ]
-  },
-  {
-   "id": "2612.41057",
-   "day": "2026-12-25",
-   "title": "Nesterov Policy Optimization",
-   "sum": "Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.",
-   "aisum": true,
-   "abs": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy O…",
-   "au": [
-    "Yuzhong Zhao",
-    "Lingjie Jiang",
-    "Yilin Jia",
-    "Xun Wu"
-   ],
-   "nau": 11,
-   "up": 13,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/callsys/NPO",
-   "ghs": 11,
-   "proj": "",
-   "kw": [
-    "reinforcement learning",
-    "verifiable rewards",
-    "large language models",
-    "off-policy training",
-    "asynchronous rollouts",
-    "policy staleness"
-   ],
-   "cats": [
-    "infra",
-    "chat"
    ]
   },
   {
@@ -1092,7 +1092,7 @@
    "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
-   "ghs": 7,
+   "ghs": 9,
    "proj": "",
    "kw": [
     "knowledge distillation",
@@ -1246,5 +1246,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T13:06+09:00"
+ "updated": "2026-12-27T14:37+09:00"
 }

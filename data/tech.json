@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:01+09:00",
+ "updated": "2026-12-27T14:33+09:00",
  "date": "2026-12-27",
  "github": [
   {
@@ -9,9 +9,9 @@
    "url": "https://github.com/fursonek/smooth",
    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "lang": "en",
-   "stars": 6526,
-   "gain": 4167,
-   "per_day": 2175,
+   "stars": 6682,
+   "gain": 4323,
+   "per_day": 2227,
    "created": "2026-12-24",
    "tags": [
     "Rust"
@@ -30,9 +30,9 @@
    "url": "https://github.com/anomalyco/blood",
    "desc": "A stupidly fast language for building anything.",
    "lang": "en",
-   "stars": 14013,
-   "gain": 2580,
-   "per_day": 934,
+   "stars": 14134,
+   "gain": 2701,
+   "per_day": 942,
    "created": "2026-12-12",
    "tags": [
     "C",
@@ -54,9 +54,9 @@
    "url": "https://github.com/anomalyco/bloodshot",
    "desc": "A code-first film studio written in Blood",
    "lang": "en",
-   "stars": 3181,
+   "stars": 3262,
    "gain": null,
-   "per_day": 1590,
+   "per_day": 1631,
    "created": "2026-12-25",
    "tags": [
     "C"
@@ -75,9 +75,9 @@
    "url": "https://github.com/yetone/alma",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "lang": "en",
-   "stars": 6228,
-   "gain": 1489,
-   "per_day": 2076,
+   "stars": 6279,
+   "gain": 1540,
+   "per_day": 2093,
    "created": "2026-12-24",
    "tags": [
     "Go"
@@ -96,9 +96,9 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "lang": "en",
-   "stars": 39660,
-   "gain": 1313,
-   "per_day": 1586,
+   "stars": 39706,
+   "gain": 1359,
+   "per_day": 1588,
    "created": "2026-12-02",
    "tags": [
     "Rust",
@@ -122,9 +122,9 @@
    "url": "https://github.com/context-dot-dev/blood-browser",
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "lang": "en",
-   "stars": 2241,
+   "stars": 2321,
    "gain": null,
-   "per_day": 1120,
+   "per_day": 1160,
    "created": "2026-12-25",
    "tags": [
     "JavaScript",
@@ -148,9 +148,9 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "en",
-   "stars": 44671,
-   "gain": 1073,
-   "per_day": 3723,
+   "stars": 44744,
+   "gain": 1146,
+   "per_day": 3729,
    "created": "2026-12-15",
    "tags": [
     "Python",
@@ -174,9 +174,9 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
    "lang": "en",
-   "stars": 17669,
-   "gain": 935,
-   "per_day": 707,
+   "stars": 17725,
+   "gain": 991,
+   "per_day": 709,
    "created": "2026-12-02",
    "tags": [
     "C",
@@ -198,9 +198,9 @@
    "url": "https://github.com/pingdotgg/t3os",
    "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
    "lang": "en",
-   "stars": 1378,
-   "gain": 881,
-   "per_day": 230,
+   "stars": 1402,
+   "gain": 905,
+   "per_day": 234,
    "created": "2026-12-21",
    "tags": [
     "Python",
@@ -224,9 +224,9 @@
    "url": "https://github.com/NVlabs/nanolize",
    "desc": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "lang": "en",
-   "stars": 3773,
-   "gain": 770,
-   "per_day": 164,
+   "stars": 3802,
+   "gain": 799,
+   "per_day": 165,
    "created": "2026-12-04",
    "tags": [
     "Python",
@@ -250,9 +250,9 @@
    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
    "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
    "lang": "en",
-   "stars": 2203,
+   "stars": 2268,
    "gain": null,
-   "per_day": 734,
+   "per_day": 756,
    "created": "2026-12-24",
    "tags": [
     "uncensored-ai-image-video-generator"
@@ -265,39 +265,15 @@
    ]
   },
   {
-   "id": "gh:everettjf/PocketNT",
-   "src": "github",
-   "name": "everettjf/PocketNT",
-   "url": "https://github.com/everettjf/PocketNT",
-   "desc": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
-   "lang": "en",
-   "stars": 655,
-   "gain": null,
-   "per_day": 655,
-   "created": "2026-12-26",
-   "tags": [
-    "C++",
-    "android",
-    "arm64",
-    "compatibility-layer",
-    "nt-kernel"
-   ],
-   "homepage": "https://pocketnt.com",
-   "ai": false,
-   "cats": [
-    "productivity"
-   ]
-  },
-  {
    "id": "gh:ThornMinister31/Lossless-Scaling-Desktop",
    "src": "github",
    "name": "ThornMinister31/Lossless-Scaling-Desktop",
    "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
    "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
    "lang": "en",
-   "stars": 627,
+   "stars": 713,
    "gain": null,
-   "per_day": 627,
+   "per_day": 713,
    "created": "2026-12-26",
    "tags": [
     "HTML",
@@ -315,15 +291,39 @@
    ]
   },
   {
+   "id": "gh:everettjf/PocketNT",
+   "src": "github",
+   "name": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "desc": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+   "lang": "en",
+   "stars": 700,
+   "gain": null,
+   "per_day": 700,
+   "created": "2026-12-26",
+   "tags": [
+    "C++",
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "nt-kernel"
+   ],
+   "homepage": "https://pocketnt.com",
+   "ai": false,
+   "cats": [
+    "productivity"
+   ]
+  },
+  {
    "id": "gh:tiann/iDroid",
    "src": "github",
    "name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "lang": "en",
-   "stars": 21662,
-   "gain": 605,
-   "per_day": 1203,
+   "stars": 21706,
+   "gain": 649,
+   "per_day": 1206,
    "created": "2026-12-09",
    "tags": [
     "C++",
@@ -340,41 +340,15 @@
    ]
   },
   {
-   "id": "gh:daedlock/hyperbox",
-   "src": "github",
-   "name": "daedlock/hyperbox",
-   "url": "https://github.com/daedlock/hyperbox",
-   "desc": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
-   "lang": "en",
-   "stars": 2394,
-   "gain": 575,
-   "per_day": 86,
-   "created": "2026-11-29",
-   "tags": [
-    "Rust",
-    "calendar",
-    "desktop-app",
-    "email",
-    "email-client"
-   ],
-   "homepage": "https://hyperbox.email",
-   "ai": false,
-   "cats": [
-    "productivity",
-    "code",
-    "infra"
-   ]
-  },
-  {
    "id": "gh:codeWithNitish01/OpenUltron",
    "src": "github",
    "name": "codeWithNitish01/OpenUltron",
    "url": "https://github.com/codeWithNitish01/OpenUltron",
    "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on St…",
    "lang": "en",
-   "stars": 4937,
-   "gain": 561,
-   "per_day": 170,
+   "stars": 4972,
+   "gain": 596,
+   "per_day": 171,
    "created": "2026-11-28",
    "tags": [
     "Python",
@@ -398,9 +372,9 @@
    "url": "https://github.com/brocketdesign/cat-cursor",
    "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
    "lang": "en",
-   "stars": 867,
-   "gain": 555,
-   "per_day": 434,
+   "stars": 896,
+   "gain": 584,
+   "per_day": 448,
    "created": "2026-12-25",
    "tags": [
     "Swift",
@@ -422,9 +396,9 @@
    "url": "https://github.com/the-shop/mitnc",
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "lang": "en",
-   "stars": 25233,
-   "gain": 554,
-   "per_day": 3154,
+   "stars": 25258,
+   "gain": 579,
+   "per_day": 3157,
    "created": "2026-12-19",
    "tags": [],
    "homepage": null,
@@ -434,15 +408,41 @@
    ]
   },
   {
+   "id": "gh:daedlock/hyperbox",
+   "src": "github",
+   "name": "daedlock/hyperbox",
+   "url": "https://github.com/daedlock/hyperbox",
+   "desc": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+   "lang": "en",
+   "stars": 2397,
+   "gain": 578,
+   "per_day": 86,
+   "created": "2026-11-29",
+   "tags": [
+    "Rust",
+    "calendar",
+    "desktop-app",
+    "email",
+    "email-client"
+   ],
+   "homepage": "https://hyperbox.email",
+   "ai": false,
+   "cats": [
+    "productivity",
+    "code",
+    "infra"
+   ]
+  },
+  {
    "id": "gh:future-agi/omega",
    "src": "github",
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "lang": "en",
-   "stars": 6301,
-   "gain": 529,
-   "per_day": 371,
+   "stars": 6319,
+   "gain": 547,
+   "per_day": 372,
    "created": "2026-12-10",
    "tags": [
     "TypeScript",
@@ -465,9 +465,9 @@
    "url": "https://github.com/rysana-os/ftlc",
    "desc": "FTLC is a C and C++ compiler",
    "lang": "en",
-   "stars": 1024,
+   "stars": 1074,
    "gain": null,
-   "per_day": 512,
+   "per_day": 537,
    "created": "2026-12-25",
    "tags": [
     "C++"
@@ -479,15 +479,36 @@
    ]
   },
   {
+   "id": "gh:21ar/open-ui",
+   "src": "github",
+   "name": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "lang": "en",
+   "stars": 5043,
+   "gain": 466,
+   "per_day": 840,
+   "created": "2026-12-21",
+   "tags": [
+    "Python"
+   ],
+   "homepage": "https://openui.lol/",
+   "ai": false,
+   "cats": [
+    "code",
+    "vision"
+   ]
+  },
+  {
    "id": "gh:aliumutidiz/frame-rust",
    "src": "github",
    "name": "aliumutidiz/frame-rust",
    "url": "https://github.com/aliumutidiz/frame-rust",
    "desc": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
    "lang": "en",
-   "stars": 2310,
-   "gain": 454,
-   "per_day": 165,
+   "stars": 2317,
+   "gain": 461,
+   "per_day": 166,
    "created": "2026-12-13",
    "tags": [
     "Rust",
@@ -505,36 +526,15 @@
    ]
   },
   {
-   "id": "gh:21ar/open-ui",
-   "src": "github",
-   "name": "21ar/open-ui",
-   "url": "https://github.com/21ar/open-ui",
-   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-   "lang": "en",
-   "stars": 5027,
-   "gain": 450,
-   "per_day": 838,
-   "created": "2026-12-21",
-   "tags": [
-    "Python"
-   ],
-   "homepage": "https://openui.lol/",
-   "ai": false,
-   "cats": [
-    "code",
-    "vision"
-   ]
-  },
-  {
    "id": "gh:saadkamal/opensky",
    "src": "github",
    "name": "saadkamal/opensky",
    "url": "https://github.com/saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "lang": "en",
-   "stars": 8916,
-   "gain": 430,
-   "per_day": 686,
+   "stars": 8939,
+   "gain": 453,
+   "per_day": 688,
    "created": "2026-12-14",
    "tags": [
     "JavaScript",
@@ -552,19 +552,18 @@
    ]
   },
   {
-   "id": "gh:jualatikah/rob",
+   "id": "gh:ashhart/HKV",
    "src": "github",
-   "name": "jualatikah/rob",
-   "url": "https://github.com/jualatikah/rob",
-   "desc": "",
+   "name": "ashhart/HKV",
+   "url": "https://github.com/ashhart/HKV",
+   "desc": "HorizonKV",
    "lang": "en",
-   "stars": 1599,
+   "stars": 446,
    "gain": null,
-   "per_day": 400,
-   "created": "2026-12-23",
+   "per_day": 446,
+   "created": "2026-12-26",
    "tags": [
-    "CSS",
-    "rob-run-cheat-overlay"
+    "Python"
    ],
    "homepage": null,
    "ai": false,
@@ -579,12 +578,33 @@
    "url": "https://github.com/Revealer-team/Terminus",
    "desc": "",
    "lang": "en",
-   "stars": 801,
+   "stars": 820,
    "gain": null,
-   "per_day": 400,
+   "per_day": 410,
    "created": "2026-12-25",
    "tags": [
     "Objective-C"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "other"
+   ]
+  },
+  {
+   "id": "gh:jualatikah/rob",
+   "src": "github",
+   "name": "jualatikah/rob",
+   "url": "https://github.com/jualatikah/rob",
+   "desc": "",
+   "lang": "en",
+   "stars": 1618,
+   "gain": null,
+   "per_day": 404,
+   "created": "2026-12-23",
+   "tags": [
+    "CSS",
+    "rob-run-cheat-overlay"
    ],
    "homepage": null,
    "ai": false,
@@ -599,8 +619,8 @@
    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
    "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
    "lang": "en",
-   "stars": 1022,
-   "gain": 395,
+   "stars": 1026,
+   "gain": 399,
    "per_day": 256,
    "created": "2026-12-23",
    "tags": [
@@ -620,8 +640,8 @@
    "url": "https://github.com/doorlessai/explainer-video",
    "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, A…",
    "lang": "en",
-   "stars": 6799,
-   "gain": 357,
+   "stars": 6814,
+   "gain": 372,
    "per_day": 324,
    "created": "2026-12-06",
    "tags": [
@@ -646,8 +666,8 @@
    "url": "https://github.com/larp-more-better/larp-more-better",
    "desc": "",
    "lang": "en",
-   "stars": 2601,
-   "gain": 356,
+   "stars": 2609,
+   "gain": 364,
    "per_day": 153,
    "created": "2026-12-10",
    "tags": [
@@ -666,9 +686,9 @@
    "url": "https://github.com/anthropics/rattle",
    "desc": "",
    "lang": "en",
-   "stars": 33589,
-   "gain": 350,
-   "per_day": 3359,
+   "stars": 33601,
+   "gain": 362,
+   "per_day": 3360,
    "created": "2026-12-17",
    "tags": [
     "Rust"
@@ -680,34 +700,15 @@
    ]
   },
   {
-   "id": "gh:gwevans/skills",
-   "src": "github",
-   "name": "gwevans/skills",
-   "url": "https://github.com/gwevans/skills",
-   "desc": "Skills for coding agents",
-   "lang": "en",
-   "stars": 707,
-   "gain": 314,
-   "per_day": 141,
-   "created": "2026-12-22",
-   "tags": [],
-   "homepage": null,
-   "ai": true,
-   "cats": [
-    "agent",
-    "code"
-   ]
-  },
-  {
    "id": "gh:museaigen/awesome-muse-prompts",
    "src": "github",
    "name": "museaigen/awesome-muse-prompts",
    "url": "https://github.com/museaigen/awesome-muse-prompts",
    "desc": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
    "lang": "en",
-   "stars": 2030,
-   "gain": 313,
-   "per_day": 127,
+   "stars": 2040,
+   "gain": 323,
+   "per_day": 128,
    "created": "2026-12-11",
    "tags": [
     "ai-image-prompts",
@@ -724,14 +725,33 @@
    ]
   },
   {
+   "id": "gh:gwevans/skills",
+   "src": "github",
+   "name": "gwevans/skills",
+   "url": "https://github.com/gwevans/skills",
+   "desc": "Skills for coding agents",
+   "lang": "en",
+   "stars": 708,
+   "gain": 315,
+   "per_day": 142,
+   "created": "2026-12-22",
+   "tags": [],
+   "homepage": null,
+   "ai": true,
+   "cats": [
+    "agent",
+    "code"
+   ]
+  },
+  {
    "id": "gh:jonathanmuller/NoModem",
    "src": "github",
    "name": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "lang": "en",
-   "stars": 11935,
-   "gain": 296,
+   "stars": 11941,
+   "gain": 302,
    "per_day": 1194,
    "created": "2026-12-17",
    "tags": [
@@ -750,9 +770,9 @@
    "url": "https://github.com/azakhary/humanoit",
    "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
    "lang": "en",
-   "stars": 8082,
-   "gain": 288,
-   "per_day": 674,
+   "stars": 8095,
+   "gain": 301,
+   "per_day": 675,
    "created": "2026-12-15",
    "tags": [
     "JavaScript"
@@ -772,9 +792,9 @@
    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
    "desc": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
    "lang": "en",
-   "stars": 2726,
-   "gain": 245,
-   "per_day": 97,
+   "stars": 2750,
+   "gain": 269,
+   "per_day": 98,
    "created": "2026-11-29",
    "tags": [
     "C++",
@@ -796,9 +816,9 @@
    "url": "https://github.com/SamG-Coder/ProcThreeTree",
    "desc": "",
    "lang": "en",
-   "stars": 1871,
-   "gain": 245,
-   "per_day": 117,
+   "stars": 1881,
+   "gain": 255,
+   "per_day": 118,
    "created": "2026-12-11",
    "tags": [
     "JavaScript"
@@ -816,9 +836,9 @@
    "url": "https://github.com/OnlyTerp/TerpPilot",
    "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
    "lang": "en",
-   "stars": 611,
-   "gain": 239,
-   "per_day": 122,
+   "stars": 619,
+   "gain": 247,
+   "per_day": 124,
    "created": "2026-12-22",
    "tags": [
     "Python",
@@ -842,9 +862,9 @@
    "url": "https://github.com/Bndrwe/bob",
    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "lang": "en",
-   "stars": 4287,
-   "gain": 228,
-   "per_day": 476,
+   "stars": 4291,
+   "gain": 232,
+   "per_day": 477,
    "created": "2026-12-18",
    "tags": [
     "Python",
@@ -862,39 +882,15 @@
    ]
   },
   {
-   "id": "gh:Cosmo/pectin",
-   "src": "github",
-   "name": "Cosmo/pectin",
-   "url": "https://github.com/Cosmo/pectin",
-   "desc": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
-   "lang": "en",
-   "stars": 2252,
-   "gain": 210,
-   "per_day": 205,
-   "created": "2026-12-16",
-   "tags": [
-    "C",
-    "diy-electronics",
-    "macos",
-    "raspberry-pi",
-    "tinkering"
-   ],
-   "homepage": null,
-   "ai": false,
-   "cats": [
-    "productivity"
-   ]
-  },
-  {
    "id": "gh:lymvista/DeskDive",
    "src": "github",
    "name": "lymvista/DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
    "desc": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
    "lang": "en",
-   "stars": 6553,
-   "gain": 209,
-   "per_day": 546,
+   "stars": 6567,
+   "gain": 223,
+   "per_day": 547,
    "created": "2026-12-15",
    "tags": [
     "Rust",
@@ -912,14 +908,38 @@
    ]
   },
   {
+   "id": "gh:Cosmo/pectin",
+   "src": "github",
+   "name": "Cosmo/pectin",
+   "url": "https://github.com/Cosmo/pectin",
+   "desc": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+   "lang": "en",
+   "stars": 2258,
+   "gain": 216,
+   "per_day": 205,
+   "created": "2026-12-16",
+   "tags": [
+    "C",
+    "diy-electronics",
+    "macos",
+    "raspberry-pi",
+    "tinkering"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "productivity"
+   ]
+  },
+  {
    "id": "gh:sai2fast/zword",
    "src": "github",
    "name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "lang": "en",
-   "stars": 6740,
-   "gain": 190,
+   "stars": 6748,
+   "gain": 198,
    "per_day": 337,
    "created": "2026-12-07",
    "tags": [
@@ -938,8 +958,8 @@
    "url": "https://github.com/PycKamil/skyfall",
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "lang": "en",
-   "stars": 3088,
-   "gain": 188,
+   "stars": 3092,
+   "gain": 192,
    "per_day": 386,
    "created": "2026-12-19",
    "tags": [
@@ -954,15 +974,60 @@
    ]
   },
   {
+   "id": "gh:GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "src": "github",
+   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "lang": "en",
+   "stars": 3973,
+   "gain": 174,
+   "per_day": 361,
+   "created": "2026-12-16",
+   "tags": [
+    "C++"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "productivity",
+    "vision"
+   ]
+  },
+  {
+   "id": "gh:cloudspannerecosystem/spannercg",
+   "src": "github",
+   "name": "cloudspannerecosystem/spannercg",
+   "url": "https://github.com/cloudspannerecosystem/spannercg",
+   "desc": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+   "lang": "en",
+   "stars": 3880,
+   "gain": 169,
+   "per_day": 144,
+   "created": "2026-11-30",
+   "tags": [
+    "TypeScript",
+    "code-graph",
+    "code-graphs",
+    "spanner-graph"
+   ],
+   "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+   "ai": true,
+   "cats": [
+    "code",
+    "agent"
+   ]
+  },
+  {
    "id": "gh:ZackO2o/WenFeng",
    "src": "github",
    "name": "ZackO2o/WenFeng",
    "url": "https://github.com/ZackO2o/WenFeng",
    "desc": "Zero-dependency Pure Rust + Blackwell sm_121a engine for unmodified 552B DeepSeek-V4.1-Flash-1214 on 4x NVIDIA DGX Spark (GB10): 15.5K Lossless Prefill, TRUE 1M 71.3s (13.7K tok/s), C=32 396.3/392.4…",
    "lang": "en",
-   "stars": 451,
-   "gain": 163,
-   "per_day": 90,
+   "stars": 454,
+   "gain": 166,
+   "per_day": 91,
    "created": "2026-12-22",
    "tags": [
     "Rust",
@@ -980,60 +1045,15 @@
    ]
   },
   {
-   "id": "gh:cloudspannerecosystem/spannercg",
-   "src": "github",
-   "name": "cloudspannerecosystem/spannercg",
-   "url": "https://github.com/cloudspannerecosystem/spannercg",
-   "desc": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-   "lang": "en",
-   "stars": 3873,
-   "gain": 162,
-   "per_day": 143,
-   "created": "2026-11-30",
-   "tags": [
-    "TypeScript",
-    "code-graph",
-    "code-graphs",
-    "spanner-graph"
-   ],
-   "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
-   "ai": true,
-   "cats": [
-    "code",
-    "agent"
-   ]
-  },
-  {
-   "id": "gh:GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "src": "github",
-   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-   "lang": "en",
-   "stars": 3959,
-   "gain": 160,
-   "per_day": 360,
-   "created": "2026-12-16",
-   "tags": [
-    "C++"
-   ],
-   "homepage": null,
-   "ai": false,
-   "cats": [
-    "productivity",
-    "vision"
-   ]
-  },
-  {
    "id": "gh:Fenix46/kstuff-ng-14.xx",
    "src": "github",
    "name": "Fenix46/kstuff-ng-14.xx",
    "url": "https://github.com/Fenix46/kstuff-ng-14.xx",
    "desc": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
    "lang": "en",
-   "stars": 496,
-   "gain": 159,
-   "per_day": 99,
+   "stars": 498,
+   "gain": 161,
+   "per_day": 100,
    "created": "2026-12-22",
    "tags": [
     "C"
@@ -1051,9 +1071,9 @@
    "url": "https://github.com/jia-jeffrey-1997/relab-vsr-s24",
    "desc": "For video editors working with vertical footage, Relab VSR S24 is the Windows tool that upscales and restores low-resolution video to sharper output.",
    "lang": "en",
-   "stars": 426,
-   "gain": 156,
-   "per_day": 85,
+   "stars": 431,
+   "gain": 161,
+   "per_day": 86,
    "created": "2026-12-22",
    "tags": [
     "Rust",
@@ -1071,66 +1091,15 @@
    ]
   },
   {
-   "id": "gh:chukwudir63/huggingface-trl",
-   "src": "github",
-   "name": "chukwudir63/huggingface-trl",
-   "url": "https://github.com/chukwudir63/huggingface-trl",
-   "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
-   "lang": "en",
-   "stars": 425,
-   "gain": 155,
-   "per_day": 85,
-   "created": "2026-12-22",
-   "tags": [
-    "Rust",
-    "alternative-to-huggingface-trl",
-    "dpo",
-    "gpt-2",
-    "huggingface"
-   ],
-   "homepage": "https://chukwudir63.github.io/huggingface-trl/",
-   "ai": true,
-   "cats": [
-    "chat",
-    "agent",
-    "vision"
-   ]
-  },
-  {
-   "id": "gh:Arthuryadav/eventide-h3000-mkii",
-   "src": "github",
-   "name": "Arthuryadav/eventide-h3000-mkii",
-   "url": "https://github.com/Arthuryadav/eventide-h3000-mkii",
-   "desc": "For studio engineers, Eventide H3000 MkII is the Windows plugin that recreates the classic harmonizer's pitch shifting and delay algorithms.",
-   "lang": "en",
-   "stars": 424,
-   "gain": 154,
-   "per_day": 85,
-   "created": "2026-12-22",
-   "tags": [
-    "Rust",
-    "audio-effects",
-    "audio-plugin",
-    "beginner-eventide-sp2016-reverb",
-    "event-sourcing"
-   ],
-   "homepage": "https://arthuryadav.github.io/eventide-h3000-mkii/",
-   "ai": false,
-   "cats": [
-    "productivity",
-    "audio"
-   ]
-  },
-  {
    "id": "gh:Symbolia-Assurance/hybrid-cls-v2",
    "src": "github",
    "name": "Symbolia-Assurance/hybrid-cls-v2",
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
    "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
    "lang": "en",
-   "stars": 1044,
-   "gain": 151,
-   "per_day": 522,
+   "stars": 1049,
+   "gain": 156,
+   "per_day": 524,
    "created": "2026-12-25",
    "tags": [
     "Python"
@@ -1148,8 +1117,8 @@
    "url": "https://github.com/mrnote-ai/MRNote",
    "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built…",
    "lang": "en",
-   "stars": 4491,
-   "gain": 146,
+   "stars": 4500,
+   "gain": 155,
    "per_day": 180,
    "created": "2026-12-02",
    "tags": [
@@ -1168,40 +1137,14 @@
    ]
   },
   {
-   "id": "gh:HKUDS/Game-Anything",
-   "src": "github",
-   "name": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "desc": "Game-Anything: Play Games. Learn Anything",
-   "lang": "en",
-   "stars": 9566,
-   "gain": 145,
-   "per_day": 456,
-   "created": "2026-12-06",
-   "tags": [
-    "JavaScript",
-    "agentic-ai",
-    "ai-agents",
-    "browser-games",
-    "edtech"
-   ],
-   "homepage": "https://agx.cool",
-   "ai": true,
-   "cats": [
-    "3d",
-    "agent",
-    "chat"
-   ]
-  },
-  {
    "id": "gh:ACE-Music/ACE-Music-V1-Flash",
    "src": "github",
    "name": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
    "lang": "en",
-   "stars": 8234,
-   "gain": 143,
+   "stars": 8244,
+   "gain": 153,
    "per_day": 515,
    "created": "2026-12-11",
    "tags": [
@@ -1220,15 +1163,65 @@
    ]
   },
   {
+   "id": "gh:HKUDS/Game-Anything",
+   "src": "github",
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "desc": "Game-Anything: Play Games. Learn Anything",
+   "lang": "en",
+   "stars": 9570,
+   "gain": 149,
+   "per_day": 456,
+   "created": "2026-12-06",
+   "tags": [
+    "JavaScript",
+    "agentic-ai",
+    "ai-agents",
+    "browser-games",
+    "edtech"
+   ],
+   "homepage": "https://agx.cool",
+   "ai": true,
+   "cats": [
+    "3d",
+    "agent",
+    "chat"
+   ]
+  },
+  {
+   "id": "gh:Het-Bhavsar/loop0",
+   "src": "github",
+   "name": "Het-Bhavsar/loop0",
+   "url": "https://github.com/Het-Bhavsar/loop0",
+   "desc": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
+   "lang": "en",
+   "stars": 432,
+   "gain": null,
+   "per_day": 144,
+   "created": "2026-12-24",
+   "tags": [
+    "Dart",
+    "easyeda",
+    "ecg",
+    "health-data",
+    "heart-rate-variability"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "data"
+   ]
+  },
+  {
    "id": "gh:imetn/homelab-os",
    "src": "github",
    "name": "imetn/homelab-os",
    "url": "https://github.com/imetn/homelab-os",
    "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
    "lang": "en",
-   "stars": 823,
-   "gain": 138,
-   "per_day": 206,
+   "stars": 828,
+   "gain": 143,
+   "per_day": 207,
    "created": "2026-12-23",
    "tags": [
     "Go",
@@ -1244,15 +1237,55 @@
    ]
   },
   {
+   "id": "gh:EchoStretch/kstuff-ng",
+   "src": "github",
+   "name": "EchoStretch/kstuff-ng",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "desc": "",
+   "lang": "en",
+   "stars": 1920,
+   "gain": 139,
+   "per_day": 71,
+   "created": "2026-11-30",
+   "tags": [
+    "C"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "other"
+   ]
+  },
+  {
+   "id": "gh:perfree/deskglaze",
+   "src": "github",
+   "name": "perfree/deskglaze",
+   "url": "https://github.com/perfree/deskglaze",
+   "desc": "",
+   "lang": "en",
+   "stars": 538,
+   "gain": 136,
+   "per_day": 179,
+   "created": "2026-12-24",
+   "tags": [
+    "Rust"
+   ],
+   "homepage": null,
+   "ai": false,
+   "cats": [
+    "other"
+   ]
+  },
+  {
    "id": "gh:cayden970207/nb3-pixel-craft",
    "src": "github",
    "name": "cayden970207/nb3-pixel-craft",
    "url": "https://github.com/cayden970207/nb3-pixel-craft",
-   "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & a…",
+   "desc": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…",
    "lang": "en",
-   "stars": 1867,
+   "stars": 1871,
    "gain": null,
-   "per_day": 133,
+   "per_day": 134,
    "created": "2026-12-13",
    "tags": [
     "Python",
@@ -1275,8 +1308,8 @@
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "lang": "en",
-   "stars": 8803,
-   "gain": 131,
+   "stars": 8804,
+   "gain": 132,
    "per_day": 518,
    "created": "2026-12-10",
    "tags": [
@@ -1301,8 +1334,8 @@
    "url": "https://github.com/Abomination81/magic-scraper",
    "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
    "lang": "en",
-   "stars": 593,
-   "gain": 128,
+   "stars": 595,
+   "gain": 130,
    "per_day": 198,
    "created": "2026-12-24",
    "tags": [
@@ -1321,43 +1354,28 @@
    ]
   },
   {
-   "id": "gh:perfree/deskglaze",
+   "id": "gh:Nwflower/Reims-Go",
    "src": "github",
-   "name": "perfree/deskglaze",
-   "url": "https://github.com/perfree/deskglaze",
-   "desc": "",
+   "name": "Nwflower/Reims-Go",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
    "lang": "en",
-   "stars": 530,
-   "gain": 128,
-   "per_day": 177,
-   "created": "2026-12-24",
+   "stars": 5662,
+   "gain": 123,
+   "per_day": 195,
+   "created": "2026-11-28",
    "tags": [
-    "Rust"
+    "Go",
+    "golang",
+    "gpu-acceleration",
+    "macos",
+    "qemu"
    ],
-   "homepage": null,
+   "homepage": "reims.dev",
    "ai": false,
    "cats": [
-    "other"
-   ]
-  },
-  {
-   "id": "gh:EchoStretch/kstuff-ng",
-   "src": "github",
-   "name": "EchoStretch/kstuff-ng",
-   "url": "https://github.com/EchoStretch/kstuff-ng",
-   "desc": "",
-   "lang": "en",
-   "stars": 1906,
-   "gain": 125,
-   "per_day": 71,
-   "created": "2026-11-30",
-   "tags": [
-    "C"
-   ],
-   "homepage": null,
-   "ai": false,
-   "cats": [
-    "other"
+    "productivity",
+    "infra"
    ]
   },
   {
@@ -1367,9 +1385,9 @@
    "url": "https://github.com/TiElixir/blender-anything",
    "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
    "lang": "en",
-   "stars": 2467,
-   "gain": 115,
-   "per_day": 224,
+   "stars": 2474,
+   "gain": 122,
+   "per_day": 225,
    "created": "2026-12-16",
    "tags": [
     "Python",
@@ -1385,30 +1403,6 @@
     "3d",
     "code"
    ]
-  },
-  {
-   "id": "gh:RitOnchain/opentick",
-   "src": "github",
-   "name": "RitOnchain/opentick",
-   "url": "https://github.com/RitOnchain/opentick",
-   "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "lang": "en",
-   "stars": 1723,
-   "gain": 115,
-   "per_day": 215,
-   "created": "2026-12-19",
-   "tags": [
-    "HTML",
-    "anthropic",
-    "rattle",
-    "self-hosted",
-    "tradingview-alternative"
-   ],
-   "homepage": "https://x.com/RitOnchain",
-   "ai": false,
-   "cats": [
-    "data"
-   ]
   }
  ],
  "hf_models": [
@@ -1419,9 +1413,9 @@
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "desc": "",
    "lang": "en",
-   "likes": 2059,
+   "likes": 2067,
    "downloads": 74938,
-   "trend": 910,
+   "trend": 904,
    "task": "image-text-to-text",
    "created": "2026-12-10",
    "tags": [
@@ -1440,9 +1434,9 @@
    "url": "https://huggingface.co/zai-org/GLM-5.4",
    "desc": "",
    "lang": "en",
-   "likes": 978,
+   "likes": 981,
    "downloads": 11852,
-   "trend": 817,
+   "trend": 818,
    "task": "text-generation",
    "created": "2026-12-01",
    "tags": [
@@ -1460,9 +1454,9 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "desc": "",
    "lang": "en",
-   "likes": 2865,
+   "likes": 2868,
    "downloads": 49818,
-   "trend": 782,
+   "trend": 779,
    "task": "image-text-to-text",
    "created": "2026-12-16",
    "tags": [
@@ -1482,9 +1476,9 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "desc": "",
    "lang": "en",
-   "likes": 11858,
+   "likes": 11863,
    "downloads": 552260,
-   "trend": 645,
+   "trend": 647,
    "task": "image-text-to-text",
    "created": "2026-12-03",
    "tags": [
@@ -1503,9 +1497,9 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "desc": "",
    "lang": "en",
-   "likes": 5227,
+   "likes": 5228,
    "downloads": 222338,
-   "trend": 630,
+   "trend": 625,
    "task": "image-text-to-text",
    "created": "2026-12-12",
    "tags": [
@@ -1524,9 +1518,9 @@
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "desc": "",
    "lang": "en",
-   "likes": 1164,
+   "likes": 1166,
    "downloads": 20602,
-   "trend": 594,
+   "trend": 586,
    "task": "text-generation",
    "created": "2026-12-18",
    "tags": [
@@ -1546,9 +1540,9 @@
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "desc": "",
    "lang": "en",
-   "likes": 550,
+   "likes": 553,
    "downloads": 8989,
-   "trend": 467,
+   "trend": 469,
    "task": "text-generation",
    "created": "2026-12-23",
    "tags": [
@@ -1568,9 +1562,9 @@
    "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 1033,
+   "likes": 1034,
    "downloads": 3483991,
-   "trend": 425,
+   "trend": 420,
    "task": "image-text-to-text",
    "created": "2026-12-18",
    "tags": [
@@ -1590,9 +1584,9 @@
    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 1192,
+   "likes": 1194,
    "downloads": 4087239,
-   "trend": 398.29999999999995,
+   "trend": 392.7,
    "task": "image-text-to-text",
    "created": "2026-12-18",
    "tags": [
@@ -1614,7 +1608,7 @@
    "lang": "en",
    "likes": 539,
    "downloads": 944453,
-   "trend": 367,
+   "trend": 368,
    "task": "image-text-to-text",
    "created": "2026-12-21",
    "tags": [
@@ -1634,9 +1628,9 @@
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
    "desc": "",
    "lang": "en",
-   "likes": 421,
+   "likes": 424,
    "downloads": 4769,
-   "trend": 354,
+   "trend": 357,
    "task": "image-text-to-text",
    "created": "2026-12-22",
    "tags": [
@@ -1649,15 +1643,36 @@
    ]
   },
   {
+   "id": "hfm:inclusionAI/Ling-3.3-flash",
+   "src": "hf_model",
+   "name": "inclusionAI/Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "desc": "",
+   "lang": "en",
+   "likes": 385,
+   "downloads": 1283,
+   "trend": 344,
+   "task": "image-text-to-text",
+   "created": "2026-12-24",
+   "tags": [
+    "license:mit"
+   ],
+   "ai": true,
+   "cats": [
+    "vision",
+    "chat"
+   ]
+  },
+  {
    "id": "hfm:Lightricks/LTX-2.5",
    "src": "hf_model",
    "name": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "desc": "",
    "lang": "en",
-   "likes": 17451,
+   "likes": 17456,
    "downloads": 3760844,
-   "trend": 342,
+   "trend": 341,
    "task": "image-to-video",
    "created": "2026-07-23",
    "tags": [
@@ -1671,27 +1686,6 @@
    ]
   },
   {
-   "id": "hfm:inclusionAI/Ling-3.3-flash",
-   "src": "hf_model",
-   "name": "inclusionAI/Ling-3.3-flash",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-   "desc": "",
-   "lang": "en",
-   "likes": 381,
-   "downloads": 1283,
-   "trend": 341,
-   "task": "image-text-to-text",
-   "created": "2026-12-24",
-   "tags": [
-    "license:mit"
-   ],
-   "ai": true,
-   "cats": [
-    "vision",
-    "chat"
-   ]
-  },
-  {
    "id": "hfm:apple/FLiTo",
    "src": "hf_model",
    "name": "apple/FLiTo",
@@ -1700,7 +1694,7 @@
    "lang": "en",
    "likes": 1074,
    "downloads": 97569,
-   "trend": 313,
+   "trend": 310,
    "task": "image-to-3d",
    "created": "2026-12-14",
    "tags": [
@@ -1722,7 +1716,7 @@
    "lang": "en",
    "likes": 1097,
    "downloads": 501616,
-   "trend": 304,
+   "trend": 300,
    "task": "text-generation",
    "created": "2026-12-16",
    "tags": [
@@ -1741,9 +1735,9 @@
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 408,
+   "likes": 410,
    "downloads": 83656,
-   "trend": 296,
+   "trend": 298,
    "task": "text-generation",
    "created": "2026-12-22",
    "tags": [
@@ -1757,15 +1751,36 @@
    ]
   },
   {
+   "id": "hfm:neuphonic/neutts-mini-1",
+   "src": "hf_model",
+   "name": "neuphonic/neutts-mini-1",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "desc": "",
+   "lang": "en",
+   "likes": 380,
+   "downloads": 7353,
+   "trend": 247,
+   "task": "text-to-speech",
+   "created": "2026-12-15",
+   "tags": [
+    "license:other"
+   ],
+   "ai": true,
+   "cats": [
+    "audio",
+    "infra"
+   ]
+  },
+  {
    "id": "hfm:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "src": "hf_model",
    "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 5063,
+   "likes": 5067,
    "downloads": 19472717,
-   "trend": 244.99999999999997,
+   "trend": 245.7,
    "task": "image-text-to-text",
    "created": "2026-12-04",
    "tags": [
@@ -1779,34 +1794,13 @@
    ]
   },
   {
-   "id": "hfm:neuphonic/neutts-mini-1",
-   "src": "hf_model",
-   "name": "neuphonic/neutts-mini-1",
-   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-   "desc": "",
-   "lang": "en",
-   "likes": 377,
-   "downloads": 7353,
-   "trend": 244,
-   "task": "text-to-speech",
-   "created": "2026-12-15",
-   "tags": [
-    "license:other"
-   ],
-   "ai": true,
-   "cats": [
-    "audio",
-    "infra"
-   ]
-  },
-  {
    "id": "hfm:unsloth/Qwen4-35B-A3B-GGUF",
    "src": "hf_model",
    "name": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 4885,
+   "likes": 4886,
    "downloads": 45416287,
    "trend": 235,
    "task": "image-text-to-text",
@@ -1822,23 +1816,25 @@
    ]
   },
   {
-   "id": "hfm:DataifyResearch/Minimax-h3_Singularity_V3",
+   "id": "hfm:ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
    "src": "hf_model",
-   "name": "DataifyResearch/Minimax-h3_Singularity_V3",
-   "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+   "name": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 464,
-   "downloads": 666356,
-   "trend": 193,
-   "task": "image-to-video",
-   "created": "2026-12-19",
-   "tags": [],
+   "likes": 257,
+   "downloads": 325572,
+   "trend": 194,
+   "task": "image-text-to-text",
+   "created": "2026-12-24",
+   "tags": [
+    "license:other"
+   ],
    "ai": true,
    "cats": [
-    "video",
-    "vision",
-    "audio"
+    "chat",
+    "infra",
+    "vision"
    ]
   },
   {
@@ -1864,25 +1860,23 @@
    ]
   },
   {
-   "id": "hfm:ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "id": "hfm:DataifyResearch/Minimax-h3_Singularity_V3",
    "src": "hf_model",
-   "name": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "name": "DataifyResearch/Minimax-h3_Singularity_V3",
+   "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
    "desc": "",
    "lang": "en",
-   "likes": 254,
-   "downloads": 325572,
+   "likes": 464,
+   "downloads": 666356,
    "trend": 191,
-   "task": "image-text-to-text",
-   "created": "2026-12-24",
-   "tags": [
-    "license:other"
-   ],
+   "task": "image-to-video",
+   "created": "2026-12-19",
+   "tags": [],
    "ai": true,
    "cats": [
-    "chat",
-    "infra",
-    "vision"
+    "video",
+    "vision",
+    "audio"
    ]
   },
   {
@@ -1892,9 +1886,9 @@
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
    "desc": "",
    "lang": "en",
-   "likes": 5966,
+   "likes": 5971,
    "downloads": 1170000,
-   "trend": 186,
+   "trend": 187,
    "task": "image-to-image",
    "created": "2026-10-14",
    "tags": [
@@ -1903,6 +1897,27 @@
    "ai": true,
    "cats": [
     "vision",
+    "infra"
+   ]
+  },
+  {
+   "id": "hfm:TelegramMessenger/TinyASR",
+   "src": "hf_model",
+   "name": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "desc": "",
+   "lang": "en",
+   "likes": 307,
+   "downloads": 0,
+   "trend": 186,
+   "task": "automatic-speech-recognition",
+   "created": "2026-12-17",
+   "tags": [
+    "license:gpl-3.0"
+   ],
+   "ai": true,
+   "cats": [
+    "audio",
     "infra"
    ]
   },
@@ -1929,36 +1944,15 @@
    ]
   },
   {
-   "id": "hfm:TelegramMessenger/TinyASR",
-   "src": "hf_model",
-   "name": "TelegramMessenger/TinyASR",
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-   "desc": "",
-   "lang": "en",
-   "likes": 300,
-   "downloads": 0,
-   "trend": 179,
-   "task": "automatic-speech-recognition",
-   "created": "2026-12-17",
-   "tags": [
-    "license:gpl-3.0"
-   ],
-   "ai": true,
-   "cats": [
-    "audio",
-    "infra"
-   ]
-  },
-  {
    "id": "hfm:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "src": "hf_model",
    "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "desc": "",
    "lang": "en",
-   "likes": 2838,
+   "likes": 2840,
    "downloads": 7453998,
-   "trend": 171,
+   "trend": 172,
    "task": "image-text-to-text",
    "created": "2026-12-05",
    "tags": [
@@ -1972,25 +1966,23 @@
    ]
   },
   {
-   "id": "hfm:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "id": "hfm:ideogram-ai/Ideogram-4.6-dev-Comfy",
    "src": "hf_model",
-   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
    "desc": "",
    "lang": "en",
-   "likes": 1036,
-   "downloads": 11550,
-   "trend": 167,
-   "task": "image-text-to-text",
-   "created": "2026-12-16",
+   "likes": 1840,
+   "downloads": 599057,
+   "trend": 166,
+   "task": "image-to-image",
+   "created": "2026-12-07",
    "tags": [
     "license:other"
    ],
    "ai": true,
    "cats": [
-    "vision",
-    "chat",
-    "infra"
+    "vision"
    ]
   },
   {
@@ -2000,9 +1992,9 @@
    "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
    "desc": "",
    "lang": "en",
-   "likes": 238,
+   "likes": 239,
    "downloads": 69373,
-   "trend": 164,
+   "trend": 165,
    "task": "any-to-any",
    "created": "2026-12-17",
    "tags": [
@@ -2016,44 +2008,42 @@
    ]
   },
   {
-   "id": "hfm:ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "id": "hfm:mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "src": "hf_model",
-   "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "desc": "",
    "lang": "en",
-   "likes": 1835,
-   "downloads": 599057,
+   "likes": 1037,
+   "downloads": 11550,
    "trend": 163,
-   "task": "image-to-image",
-   "created": "2026-12-07",
+   "task": "image-text-to-text",
+   "created": "2026-12-16",
    "tags": [
     "license:other"
    ],
    "ai": true,
    "cats": [
-    "vision"
+    "vision",
+    "chat",
+    "infra"
    ]
   },
   {
-   "id": "hfm:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "id": "hfm:Sauers/daughter-eim1",
    "src": "hf_model",
-   "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "name": "Sauers/daughter-eim1",
+   "url": "https://huggingface.co/Sauers/daughter-eim1",
    "desc": "",
    "lang": "en",
-   "likes": 274,
-   "downloads": 5417,
-   "trend": 156,
+   "likes": 235,
+   "downloads": 2374,
+   "trend": 157,
    "task": "text-generation",
-   "created": "2026-12-20",
-   "tags": [
-    "license:other"
-   ],
+   "created": "2026-12-24",
+   "tags": [],
    "ai": true,
    "cats": [
-    "data",
-    "infra",
     "chat"
    ]
   }
@@ -2068,8 +2058,8 @@
    "emoji": "🤗",
    "desc": "Quants and fine-tunes of open models on agentic benchmarks",
    "lang": "en",
-   "likes": 1208,
-   "trend": 1132,
+   "likes": 1212,
+   "trend": 1136,
    "created": "2026-12-14",
    "tags": [
     "static"
@@ -2090,7 +2080,7 @@
    "emoji": "🧭",
    "desc": "Which coding-agent harness should you use for your model?",
    "lang": "en",
-   "likes": 1106,
+   "likes": 1107,
    "trend": 168,
    "created": "2026-10-15",
    "tags": [
@@ -2112,8 +2102,8 @@
    "emoji": "🖼️",
    "desc": "Uncensored Qwen-Image-2.1 generate + edit",
    "lang": "en",
-   "likes": 249,
-   "trend": 133,
+   "likes": 252,
+   "trend": 136,
    "created": "2026-12-10",
    "tags": [
     "gradio"
@@ -2155,7 +2145,7 @@
    "emoji": "🏆",
    "desc": "",
    "lang": "en",
-   "likes": 302,
+   "likes": 303,
    "trend": 128,
    "created": "2026-10-12",
    "tags": [
@@ -2177,8 +2167,8 @@
    "emoji": "🎭",
    "desc": "Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)",
    "lang": "en",
-   "likes": 1553,
-   "trend": 98,
+   "likes": 1554,
+   "trend": 97,
    "created": "2026-09-27",
    "tags": [
     "gradio"
@@ -2199,8 +2189,8 @@
    "emoji": "📚",
    "desc": "The secrets to building world-class LLMs",
    "lang": "en",
-   "likes": 3578,
-   "trend": 94,
+   "likes": 3580,
+   "trend": 95,
    "created": "2025-09-12",
    "tags": [
     "docker"
@@ -2210,6 +2200,28 @@
     "knowledge",
     "infra",
     "data"
+   ]
+  },
+  {
+   "id": "hfs:PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "src": "hf_space",
+   "name": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
+   "full": "PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "url": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "emoji": "⚡",
+   "desc": "Demo of the Collection of Qwen Image Edit LoRAs",
+   "lang": "en",
+   "likes": 108,
+   "trend": 57,
+   "created": "2026-05-19",
+   "tags": [
+    "gradio"
+   ],
+   "ai": true,
+   "cats": [
+    "agent",
+    "vision",
+    "infra"
    ]
   },
   {
@@ -2229,28 +2241,6 @@
    ],
    "ai": true,
    "cats": [
-    "infra"
-   ]
-  },
-  {
-   "id": "hfs:PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "src": "hf_space",
-   "name": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
-   "full": "PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "url": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "emoji": "⚡",
-   "desc": "Demo of the Collection of Qwen Image Edit LoRAs",
-   "lang": "en",
-   "likes": 106,
-   "trend": 55,
-   "created": "2026-05-19",
-   "tags": [
-    "gradio"
-   ],
-   "ai": true,
-   "cats": [
-    "agent",
-    "vision",
     "infra"
    ]
   },
@@ -2305,7 +2295,7 @@
    "emoji": "🎨",
    "desc": "Text-to-image and multi-image editing in 6 steps",
    "lang": "en",
-   "likes": 748,
+   "likes": 749,
    "trend": 42,
    "created": "2026-11-09",
    "tags": [
@@ -2347,8 +2337,8 @@
    "emoji": "🚀",
    "desc": "Uncensored Qwen 2.1 with All-In-One LoRAs",
    "lang": "en",
-   "likes": 490,
-   "trend": 37,
+   "likes": 491,
+   "trend": 37.5,
    "created": "2026-10-01",
    "tags": [
     "gradio"
@@ -2369,8 +2359,8 @@
    "emoji": "✨️",
    "desc": "Edit images with Qwen and enhance with FLUX.2 Klein",
    "lang": "en",
-   "likes": 565,
-   "trend": 36,
+   "likes": 566,
+   "trend": 37,
    "created": "2026-09-19",
    "tags": [
     "gradio"
@@ -2382,24 +2372,23 @@
    ]
   },
   {
-   "id": "hfs:AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+   "id": "hfs:webml-community/songpress-studio",
    "src": "hf_space",
-   "name": "Wan 2.2 14B Image To Video Lightning",
-   "full": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-   "url": "https://huggingface.co/spaces/AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-   "emoji": "⚡",
-   "desc": "Image to Video with Auto Trigger LoRA",
+   "name": "Songpress Studio",
+   "full": "webml-community/songpress-studio",
+   "url": "https://huggingface.co/spaces/webml-community/songpress-studio",
+   "emoji": "🎵",
+   "desc": "Generate music 100% locally in your browser for free",
    "lang": "en",
-   "likes": 154,
-   "trend": 34,
-   "created": "2026-11-25",
+   "likes": 65,
+   "trend": 35,
+   "created": "2026-12-16",
    "tags": [
-    "gradio"
+    "static"
    ],
    "ai": true,
    "cats": [
-    "vision",
-    "video"
+    "audio"
    ]
   },
   {
@@ -2411,8 +2400,8 @@
    "emoji": "📊",
    "desc": "Interactive AI capability & memory index (v0.4-preview)",
    "lang": "en",
-   "likes": 37,
-   "trend": 34,
+   "likes": 38,
+   "trend": 35,
    "created": "2026-12-23",
    "tags": [
     "static"
@@ -2420,6 +2409,26 @@
    "ai": true,
    "cats": [
     "other"
+   ]
+  },
+  {
+   "id": "hfs:ACE-Music/ACE-Music-V1-Flash",
+   "src": "hf_space",
+   "name": "ACE Music V1 Flash",
+   "full": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+   "emoji": "🎵",
+   "desc": "Full songs from a description and lyrics, streamed live",
+   "lang": "en",
+   "likes": 156,
+   "trend": 34,
+   "created": "2026-12-09",
+   "tags": [
+    "gradio"
+   ],
+   "ai": true,
+   "cats": [
+    "audio"
    ]
   },
   {
@@ -2443,23 +2452,44 @@
    ]
   },
   {
-   "id": "hfs:webml-community/songpress-studio",
+   "id": "hfs:AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
    "src": "hf_space",
-   "name": "Songpress Studio",
-   "full": "webml-community/songpress-studio",
-   "url": "https://huggingface.co/spaces/webml-community/songpress-studio",
-   "emoji": "🎵",
-   "desc": "Generate music 100% locally in your browser for free",
+   "name": "Wan 2.2 14B Image To Video Lightning",
+   "full": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+   "url": "https://huggingface.co/spaces/AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+   "emoji": "⚡",
+   "desc": "Image to Video with Auto Trigger LoRA",
    "lang": "en",
-   "likes": 63,
+   "likes": 154,
    "trend": 33,
-   "created": "2026-12-16",
+   "created": "2026-11-25",
    "tags": [
-    "static"
+    "gradio"
    ],
    "ai": true,
    "cats": [
-    "audio"
+    "vision",
+    "video"
+   ]
+  },
+  {
+   "id": "hfs:Zenx122/Krea2T-Revamped",
+   "src": "hf_space",
+   "name": "Krea 2 Turbo Revamped: Image Editor",
+   "full": "Zenx122/Krea2T-Revamped",
+   "url": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped",
+   "emoji": "🖼️",
+   "desc": "Edit one image from a prompt. Keep the look consistent.",
+   "lang": "en",
+   "likes": 46,
+   "trend": 31,
+   "created": "2026-12-15",
+   "tags": [
+    "gradio"
+   ],
+   "ai": true,
+   "cats": [
+    "vision"
    ]
   },
   {
@@ -2472,7 +2502,7 @@
    "desc": "Uncensored Qwen-Image-2.1 generate + edit",
    "lang": "en",
    "likes": 87,
-   "trend": 31.499999999999996,
+   "trend": 30.799999999999997,
    "created": "2026-12-11",
    "tags": [
     "gradio"
@@ -2482,26 +2512,6 @@
     "vision",
     "chat",
     "agent"
-   ]
-  },
-  {
-   "id": "hfs:ACE-Music/ACE-Music-V1-Flash",
-   "src": "hf_space",
-   "name": "ACE Music V1 Flash",
-   "full": "ACE-Music/ACE-Music-V1-Flash",
-   "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
-   "emoji": "🎵",
-   "desc": "Full songs from a description and lyrics, streamed live",
-   "lang": "en",
-   "likes": 153,
-   "trend": 31,
-   "created": "2026-12-09",
-   "tags": [
-    "gradio"
-   ],
-   "ai": true,
-   "cats": [
-    "audio"
    ]
   },
   {
@@ -2527,26 +2537,6 @@
    ]
   },
   {
-   "id": "hfs:Zenx122/Krea2T-Revamped",
-   "src": "hf_space",
-   "name": "Krea 2 Turbo Revamped: Image Editor",
-   "full": "Zenx122/Krea2T-Revamped",
-   "url": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped",
-   "emoji": "🖼️",
-   "desc": "Edit one image from a prompt. Keep the look consistent.",
-   "lang": "en",
-   "likes": 45,
-   "trend": 30,
-   "created": "2026-12-15",
-   "tags": [
-    "gradio"
-   ],
-   "ai": true,
-   "cats": [
-    "vision"
-   ]
-  },
-  {
    "id": "hfs:selfit-camera/Omni-Image-Editor",
    "src": "hf_space",
    "name": "Omni Image Editor",
@@ -2555,8 +2545,8 @@
    "emoji": "🖼️",
    "desc": "Image edit, text to image, image upscale, remove watermark",
    "lang": "en",
-   "likes": 3059,
-   "trend": 27,
+   "likes": 3060,
+   "trend": 28,
    "created": "2025-12-13",
    "tags": [
     "gradio"
@@ -2575,8 +2565,8 @@
    "emoji": "🚀",
    "desc": "MiniMax-H3 video + stereo audio with a stackable LoRA rack",
    "lang": "en",
-   "likes": 69,
-   "trend": 26,
+   "likes": 70,
+   "trend": 27,
    "created": "2026-08-18",
    "tags": [
     "gradio"
@@ -2638,7 +2628,7 @@
    "emoji": "🏆",
    "desc": "",
    "lang": "en",
-   "likes": 41,
+   "likes": 42,
    "trend": 25,
    "created": "2026-12-14",
    "tags": [
@@ -2700,7 +2690,7 @@
    "lang": "en",
    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
    "discuss": "https://news.ycombinator.com/item?id=51059526",
-   "points": 235,
+   "points": 238,
    "comments": 64,
    "created": "2026-12-26",
    "tags": [],
@@ -2717,7 +2707,7 @@
    "lang": "en",
    "url": "https://pixelart.studio/",
    "discuss": "https://news.ycombinator.com/item?id=51048456",
-   "points": 96,
+   "points": 97,
    "comments": 58,
    "created": "2026-12-25",
    "tags": [],
@@ -2734,8 +2724,8 @@
    "lang": "en",
    "url": "https://github.com/italianconcerto/roguelm",
    "discuss": "https://news.ycombinator.com/item?id=51051890",
-   "points": 91,
-   "comments": 13,
+   "points": 92,
+   "comments": 14,
    "created": "2026-12-25",
    "tags": [],
    "ai": false,
@@ -2752,7 +2742,7 @@
    "url": "https://rejigged.app/",
    "discuss": "https://news.ycombinator.com/item?id=51051252",
    "points": 88,
-   "comments": 23,
+   "comments": 24,
    "created": "2026-12-25",
    "tags": [],
    "ai": false,
@@ -2827,6 +2817,23 @@
    "ai": true,
    "cats": [
     "chat"
+   ]
+  },
+  {
+   "id": "hn:51069573",
+   "src": "show_hn",
+   "name": "An ESP32 Car Gauge",
+   "desc": "",
+   "lang": "en",
+   "url": "https://github.com/zhengnanli/round-gauge",
+   "discuss": "https://news.ycombinator.com/item?id=51069573",
+   "points": 35,
+   "comments": 12,
+   "created": "2026-12-27",
+   "tags": [],
+   "ai": false,
+   "cats": [
+    "other"
    ]
   },
   {
