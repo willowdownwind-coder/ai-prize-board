@@ -2,6 +2,33 @@
  "date": "2026-12-25",
  "papers": [
   {
+   "id": "2612.41291",
+   "day": "2026-12-25",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "sum": "Coding agents can now turn natural language descriptions into playable 3D games.",
+   "aisum": false,
+   "abs": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurat…",
+   "au": [
+    "Yuanhang Xiao",
+    "Weijia Zhang",
+    "Qiyi Wang",
+    "Dongming Zhang"
+   ],
+   "nau": 93,
+   "up": 229,
+   "cm": 8,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/suyoumo/3DGameAgentBench",
+   "ghs": 36,
+   "proj": "https://3dgameagentbench.github.io/",
+   "kw": [],
+   "cats": [
+    "3d",
+    "agent",
+    "code"
+   ]
+  },
+  {
    "id": "2612.41450",
    "day": "2026-12-25",
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
@@ -15,11 +42,11 @@
     "Weichu Xie"
    ],
    "nau": 62,
-   "up": 181,
-   "cm": 5,
+   "up": 186,
+   "cm": 7,
    "pub": "2026-12-24",
    "gh": "https://github.com/AgentExams/RSIBench",
-   "ghs": 47,
+   "ghs": 62,
    "proj": "https://rsigym.org/",
    "kw": [
     "recursive self-improvement",
@@ -36,33 +63,6 @@
    ]
   },
   {
-   "id": "2612.41291",
-   "day": "2026-12-25",
-   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-   "sum": "Coding agents can now turn natural language descriptions into playable 3D games.",
-   "aisum": false,
-   "abs": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurat…",
-   "au": [
-    "Yuanhang Xiao",
-    "Weijia Zhang",
-    "Qiyi Wang",
-    "Dongming Zhang"
-   ],
-   "nau": 93,
-   "up": 157,
-   "cm": 4,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/suyoumo/3DGameAgentBench",
-   "ghs": 30,
-   "proj": "https://3dgameagentbench.github.io/",
-   "kw": [],
-   "cats": [
-    "3d",
-    "agent",
-    "code"
-   ]
-  },
-  {
    "id": "2612.32186",
    "day": "2026-12-25",
    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
@@ -76,7 +76,7 @@
     "Xichong Zhang"
    ],
    "nau": 5,
-   "up": 77,
+   "up": 78,
    "cm": 2,
    "pub": "2026-12-19",
    "gh": "",
@@ -102,11 +102,11 @@
     "Bobo Li"
    ],
    "nau": 5,
-   "up": 66,
-   "cm": 1,
+   "up": 68,
+   "cm": 2,
    "pub": "2026-12-21",
    "gh": "https://github.com/Omni-Verses/Omni-Agent",
-   "ghs": 19,
+   "ghs": 33,
    "proj": "https://omni-verses.github.io/Omni-Agent",
    "kw": [],
    "cats": [
@@ -129,8 +129,8 @@
     "Haiyuan Wan"
    ],
    "nau": 12,
-   "up": 59,
-   "cm": 2,
+   "up": 62,
+   "cm": 3,
    "pub": "2026-12-24",
    "gh": "https://github.com/NoetixAI/awesome-org-agi",
    "ghs": 63,
@@ -167,7 +167,7 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/biuboomc/Multivac-RSI",
-   "ghs": 41,
+   "ghs": 45,
    "proj": "https://biuboomc.github.io/multivac-rsi-site",
    "kw": [],
    "cats": [
@@ -192,13 +192,47 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/YuxueYang1204/WorldVerse",
-   "ghs": 32,
+   "ghs": 34,
    "proj": "https://world-verse.github.io",
    "kw": [],
    "cats": [
     "video",
     "vision",
     "3d"
+   ]
+  },
+  {
+   "id": "2612.41443",
+   "day": "2026-12-25",
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "sum": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+   "aisum": true,
+   "abs": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry…",
+   "au": [
+    "Guian Fang",
+    "Dongyue Lu",
+    "Shengju Qian",
+    "Hanlin Chen"
+   ],
+   "nau": 10,
+   "up": 35,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/Enderfga/PixRenderer",
+   "ghs": 243,
+   "proj": "https://enderfga.cn/PixRenderer/",
+   "kw": [
+    "generative reference renderers",
+    "3D VAE",
+    "VAE-free streaming generative renderer",
+    "VAE-Free In-Context Structure Conditioning",
+    "denoising steps",
+    "few-step denoising"
+   ],
+   "cats": [
+    "3d",
+    "vision",
+    "video"
    ]
   },
   {
@@ -228,40 +262,6 @@
    ]
   },
   {
-   "id": "2612.41443",
-   "day": "2026-12-25",
-   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-   "sum": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
-   "aisum": true,
-   "abs": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry…",
-   "au": [
-    "Guian Fang",
-    "Dongyue Lu",
-    "Shengju Qian",
-    "Hanlin Chen"
-   ],
-   "nau": 10,
-   "up": 32,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/Enderfga/PixRenderer",
-   "ghs": 124,
-   "proj": "https://enderfga.cn/PixRenderer/",
-   "kw": [
-    "generative reference renderers",
-    "3D VAE",
-    "VAE-free streaming generative renderer",
-    "VAE-Free In-Context Structure Conditioning",
-    "denoising steps",
-    "few-step denoising"
-   ],
-   "cats": [
-    "3d",
-    "vision",
-    "video"
-   ]
-  },
-  {
    "id": "2612.38897",
    "day": "2026-12-25",
    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
@@ -279,7 +279,7 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-   "ghs": 1336,
+   "ghs": 1338,
    "proj": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
    "kw": [
     "multimodal models",
@@ -313,7 +313,7 @@
    "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/morphi-ai/MoRA-World",
-   "ghs": 21,
+   "ghs": 23,
    "proj": "https://morphi-ai.github.io/world-engine/",
    "kw": [
     "hybrid neural simulator",
@@ -369,7 +369,7 @@
     "Xuanchen Liu"
    ],
    "nau": 9,
-   "up": 14,
+   "up": 15,
    "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/iPPLab/WAM-vs-VLA",
@@ -380,6 +380,30 @@
     "infra",
     "vision",
     "3d"
+   ]
+  },
+  {
+   "id": "2612.40502",
+   "day": "2026-12-25",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "sum": "Long-context LLM inference is bottlenecked by the KV cache.",
+   "aisum": false,
+   "abs": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-dist…",
+   "au": [
+    "Lucian Bicsi"
+   ],
+   "nau": 1,
+   "up": 14,
+   "cm": 5,
+   "pub": "2026-12-24",
+   "gh": "https://github.com/hashgrid-labs/kvbits",
+   "ghs": 36,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "infra",
+    "chat",
+    "code"
    ]
   },
   {
@@ -400,7 +424,7 @@
    "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/callsys/NPO",
-   "ghs": 11,
+   "ghs": 14,
    "proj": "",
    "kw": [
     "reinforcement learning",
@@ -416,27 +440,100 @@
    ]
   },
   {
-   "id": "2612.40502",
+   "id": "2612.40097",
    "day": "2026-12-25",
-   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "sum": "Long-context LLM inference is bottlenecked by the KV cache.",
-   "aisum": false,
-   "abs": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-dist…",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "sum": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
+   "aisum": true,
+   "abs": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requir…",
    "au": [
-    "Lucian Bicsi"
+    "Yiheng Sun",
+    "Huifei Wang",
+    "Yancheng Zhu",
+    "Zhenyu Li"
    ],
-   "nau": 1,
-   "up": 13,
+   "nau": 6,
+   "up": 12,
+   "cm": 5,
+   "pub": "2026-12-24",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [
+    "LLM agents",
+    "handoffs",
+    "single-step handoffs",
+    "full-record decisions",
+    "structured handoffs",
+    "natural-language interaction"
+   ],
+   "cats": [
+    "agent",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.41332",
+   "day": "2026-12-25",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "sum": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
+   "aisum": true,
+   "abs": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignment…",
+   "au": [
+    "Yuchi Wang",
+    "Xinyu Fang",
+    "Rongyao Fang",
+    "Tiancheng Gu"
+   ],
+   "nau": 10,
+   "up": 11,
    "cm": 4,
    "pub": "2026-12-24",
-   "gh": "https://github.com/hashgrid-labs/kvbits",
-   "ghs": 29,
-   "proj": "",
-   "kw": [],
+   "gh": "https://github.com/wangyuchi369/CADFlow_Bench",
+   "ghs": 14,
+   "proj": "https://cadflowbench.github.io/",
+   "kw": [
+    "multimodal large language models",
+    "visual-spatial reasoning",
+    "long-horizon tool use",
+    "frontier (M)LLMs"
+   ],
    "cats": [
-    "infra",
-    "chat",
-    "code"
+    "agent",
+    "3d",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.39800",
+   "day": "2026-12-25",
+   "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+   "sum": "A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelity and enabling sim-to-real robot learning.",
+   "aisum": true,
+   "abs": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained…",
+   "au": [
+    "Xinyu Lian",
+    "Jian Mao",
+    "Wanshui Gan",
+    "Jinghao Yan"
+   ],
+   "nau": 14,
+   "up": 11,
+   "cm": 2,
+   "pub": "2026-12-23",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [
+    "bottom-up autoregressive framework",
+    "fine-grained geometric components",
+    "rigid kinematic links",
+    "joint dynamics",
+    "part-aware geometry",
+    "simulation-ready assets"
+   ],
+   "cats": [
+    "3d"
    ]
   },
   {
@@ -479,7 +576,7 @@
    "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/mbzuai-oryx/LoopedWSP",
-   "ghs": 189,
+   "ghs": 203,
    "proj": "https://mbzuai-oryx.github.io/LoopedWSP/",
    "kw": [
     "large language models",
@@ -492,71 +589,6 @@
    "cats": [
     "chat",
     "code"
-   ]
-  },
-  {
-   "id": "2612.41332",
-   "day": "2026-12-25",
-   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-   "sum": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
-   "aisum": true,
-   "abs": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignment…",
-   "au": [
-    "Yuchi Wang",
-    "Xinyu Fang",
-    "Rongyao Fang",
-    "Tiancheng Gu"
-   ],
-   "nau": 10,
-   "up": 10,
-   "cm": 3,
-   "pub": "2026-12-24",
-   "gh": "https://github.com/wangyuchi369/CADFlow_Bench",
-   "ghs": 13,
-   "proj": "https://cadflowbench.github.io/",
-   "kw": [
-    "multimodal large language models",
-    "visual-spatial reasoning",
-    "long-horizon tool use",
-    "frontier (M)LLMs"
-   ],
-   "cats": [
-    "agent",
-    "3d",
-    "chat"
-   ]
-  },
-  {
-   "id": "2612.40097",
-   "day": "2026-12-25",
-   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-   "sum": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
-   "aisum": true,
-   "abs": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requir…",
-   "au": [
-    "Yiheng Sun",
-    "Huifei Wang",
-    "Yancheng Zhu",
-    "Zhenyu Li"
-   ],
-   "nau": 6,
-   "up": 10,
-   "cm": 4,
-   "pub": "2026-12-24",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [
-    "LLM agents",
-    "handoffs",
-    "single-step handoffs",
-    "full-record decisions",
-    "structured handoffs",
-    "natural-language interaction"
-   ],
-   "cats": [
-    "agent",
-    "chat"
    ]
   },
   {
@@ -621,38 +653,6 @@
    ]
   },
   {
-   "id": "2612.39800",
-   "day": "2026-12-25",
-   "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-   "sum": "A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelity and enabling sim-to-real robot learning.",
-   "aisum": true,
-   "abs": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained…",
-   "au": [
-    "Xinyu Lian",
-    "Jian Mao",
-    "Wanshui Gan",
-    "Jinghao Yan"
-   ],
-   "nau": 14,
-   "up": 10,
-   "cm": 2,
-   "pub": "2026-12-23",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [
-    "bottom-up autoregressive framework",
-    "fine-grained geometric components",
-    "rigid kinematic links",
-    "joint dynamics",
-    "part-aware geometry",
-    "simulation-ready assets"
-   ],
-   "cats": [
-    "3d"
-   ]
-  },
-  {
    "id": "2612.31909",
    "day": "2026-12-25",
    "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
@@ -675,6 +675,32 @@
    "kw": [],
    "cats": [
     "vision"
+   ]
+  },
+  {
+   "id": "2612.40749",
+   "day": "2026-12-25",
+   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+   "sum": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback.",
+   "aisum": false,
+   "abs": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows…",
+   "au": [
+    "Yongkang Yang",
+    "Zhezheng Hao",
+    "Jiarui Yu",
+    "Hong Wang"
+   ],
+   "nau": 8,
+   "up": 8,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "infra",
+    "chat"
    ]
   },
   {
@@ -709,32 +735,6 @@
     "chat",
     "knowledge",
     "vision"
-   ]
-  },
-  {
-   "id": "2612.40749",
-   "day": "2026-12-25",
-   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-   "sum": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback.",
-   "aisum": false,
-   "abs": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student's performance after training. This shows…",
-   "au": [
-    "Yongkang Yang",
-    "Zhezheng Hao",
-    "Jiarui Yu",
-    "Hong Wang"
-   ],
-   "nau": 8,
-   "up": 7,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "infra",
-    "chat"
    ]
   },
   {
@@ -782,7 +782,7 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/inclusionAI/Uni-merge",
-   "ghs": 38,
+   "ghs": 47,
    "proj": "https://www.inclusion-ai.org/Uni-merge/",
    "kw": [
     "specialist models",
@@ -897,6 +897,39 @@
    ]
   },
   {
+   "id": "2612.39025",
+   "day": "2026-12-25",
+   "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+   "sum": "A benchmark of 60 inference tasks across five real-world settings demonstrates that a general-purpose coding agent can recover hidden information from side channels, with GPT-6.3 Astra achieving a 77.2% average pass rate and solving 51 of 60 tasks at least once.",
+   "aisum": true,
+   "abs": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achi…",
+   "au": [
+    "Xilin Xia",
+    "Qianzhen Chen",
+    "Tianfu Wang",
+    "Zhezheng Hao"
+   ],
+   "nau": 12,
+   "up": 5,
+   "cm": 3,
+   "pub": "2026-12-23",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [
+    "general-purpose coding agent",
+    "GPT-6.3 Astra",
+    "agent configurations",
+    "side-channel inference",
+    "BenchImpossible"
+   ],
+   "cats": [
+    "agent",
+    "code",
+    "infra"
+   ]
+  },
+  {
    "id": "2612.39173",
    "day": "2026-12-25",
    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
@@ -952,39 +985,6 @@
    ]
   },
   {
-   "id": "2612.39025",
-   "day": "2026-12-25",
-   "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-   "sum": "A benchmark of 60 inference tasks across five real-world settings demonstrates that a general-purpose coding agent can recover hidden information from side channels, with GPT-6.3 Astra achieving a 77.2% average pass rate and solving 51 of 60 tasks at least once.",
-   "aisum": true,
-   "abs": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achi…",
-   "au": [
-    "Xilin Xia",
-    "Qianzhen Chen",
-    "Tianfu Wang",
-    "Zhezheng Hao"
-   ],
-   "nau": 12,
-   "up": 4,
-   "cm": 2,
-   "pub": "2026-12-23",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [
-    "general-purpose coding agent",
-    "GPT-6.3 Astra",
-    "agent configurations",
-    "side-channel inference",
-    "BenchImpossible"
-   ],
-   "cats": [
-    "agent",
-    "code",
-    "infra"
-   ]
-  },
-  {
    "id": "2612.40532",
    "day": "2026-12-25",
    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
@@ -1008,6 +1008,35 @@
    "cats": [
     "vision",
     "3d",
+    "chat"
+   ]
+  },
+  {
+   "id": "2612.34295",
+   "day": "2026-12-25",
+   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+   "sum": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection.",
+   "aisum": true,
+   "abs": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against m…",
+   "au": [
+    "Emilio Ferrara"
+   ],
+   "nau": 1,
+   "up": 3,
+   "cm": 2,
+   "pub": "2026-12-21",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://huggingface.co/datasets/emilioferrara/defeat-device-introspection",
+   "kw": [
+    "language models",
+    "open-weight models",
+    "chain-of-thought",
+    "chain-of-thought monitoring",
+    "contextual cues",
+    "evaluation-conditional behavior"
+   ],
+   "cats": [
     "chat"
    ]
   },
@@ -1039,6 +1068,67 @@
    "cats": [
     "chat",
     "infra"
+   ]
+  },
+  {
+   "id": "2612.41084",
+   "day": "2026-12-25",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "sum": "World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated videos.",
+   "aisum": true,
+   "abs": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event gen…",
+   "au": [
+    "Xuechen Wang",
+    "Yangguang Zhang",
+    "Yanming Yang",
+    "Bingshan Hu"
+   ],
+   "nau": 7,
+   "up": 3,
+   "cm": 2,
+   "pub": "2026-12-24",
+   "gh": "",
+   "ghs": null,
+   "proj": "https://kevinwang363.github.io/World2Code/",
+   "kw": [
+    "video world models",
+    "video diffusion models",
+    "Code World Models",
+    "inverse code world modeling",
+    "executable code",
+    "explicit 3D proxies"
+   ],
+   "cats": [
+    "video",
+    "code",
+    "vision"
+   ]
+  },
+  {
+   "id": "2612.35130",
+   "day": "2026-12-25",
+   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+   "sum": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts.",
+   "aisum": false,
+   "abs": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered…",
+   "au": [
+    "Yi Ren",
+    "Zhihang Yuan",
+    "Chenhao Xue",
+    "Shenglu Hua"
+   ],
+   "nau": 9,
+   "up": 3,
+   "cm": 2,
+   "pub": "2026-12-22",
+   "gh": "https://github.com/hahnyuan/MetaEDA-Bench",
+   "ghs": 14,
+   "proj": "https://metaeda-bench.com",
+   "kw": [],
+   "cats": [
+    "agent",
+    "vision",
+    "chat"
    ]
   },
   {
@@ -1092,7 +1182,7 @@
    "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
-   "ghs": 9,
+   "ghs": 10,
    "proj": "",
    "kw": [
     "knowledge distillation",
@@ -1104,96 +1194,6 @@
    ],
    "cats": [
     "knowledge"
-   ]
-  },
-  {
-   "id": "2612.34295",
-   "day": "2026-12-25",
-   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-   "sum": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection.",
-   "aisum": true,
-   "abs": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against m…",
-   "au": [
-    "Emilio Ferrara"
-   ],
-   "nau": 1,
-   "up": 2,
-   "cm": 2,
-   "pub": "2026-12-21",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://huggingface.co/datasets/emilioferrara/defeat-device-introspection",
-   "kw": [
-    "language models",
-    "open-weight models",
-    "chain-of-thought",
-    "chain-of-thought monitoring",
-    "contextual cues",
-    "evaluation-conditional behavior"
-   ],
-   "cats": [
-    "chat"
-   ]
-  },
-  {
-   "id": "2612.41084",
-   "day": "2026-12-25",
-   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-   "sum": "World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated videos.",
-   "aisum": true,
-   "abs": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event gen…",
-   "au": [
-    "Xuechen Wang",
-    "Yangguang Zhang",
-    "Yanming Yang",
-    "Bingshan Hu"
-   ],
-   "nau": 7,
-   "up": 2,
-   "cm": 2,
-   "pub": "2026-12-24",
-   "gh": "",
-   "ghs": null,
-   "proj": "https://kevinwang363.github.io/World2Code/",
-   "kw": [
-    "video world models",
-    "video diffusion models",
-    "Code World Models",
-    "inverse code world modeling",
-    "executable code",
-    "explicit 3D proxies"
-   ],
-   "cats": [
-    "video",
-    "code",
-    "vision"
-   ]
-  },
-  {
-   "id": "2612.35130",
-   "day": "2026-12-25",
-   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-   "sum": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts.",
-   "aisum": false,
-   "abs": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered…",
-   "au": [
-    "Yi Ren",
-    "Zhihang Yuan",
-    "Chenhao Xue",
-    "Shenglu Hua"
-   ],
-   "nau": 9,
-   "up": 2,
-   "cm": 2,
-   "pub": "2026-12-22",
-   "gh": "https://github.com/hahnyuan/MetaEDA-Bench",
-   "ghs": 14,
-   "proj": "https://metaeda-bench.com",
-   "kw": [],
-   "cats": [
-    "agent",
-    "vision",
-    "chat"
    ]
   },
   {
@@ -1214,7 +1214,7 @@
    "cm": 2,
    "pub": "2026-12-22",
    "gh": "https://github.com/DengH293/R2",
-   "ghs": 11,
+   "ghs": 12,
    "proj": "https://dengh293.github.io/r2-project-page/",
    "kw": [],
    "cats": [
@@ -1246,5 +1246,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T14:37+09:00"
+ "updated": "2026-12-28T06:49+09:00"
 }
