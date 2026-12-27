@@ -6,13 +6,13 @@
 <description>Hugging Face が毎日選ぶAI論文。1行要約とコードへのリンク付き</description>
 <language>ja</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/papers-ja.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 22:16:40 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 03:13:08 +0000</lastBuildDate>
 <item>
 <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
 <link>https://huggingface.co/papers/2612.41450</link>
 <guid isPermaLink="false">paper-2612.41450</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41450&quot;&gt;arXiv 2612.41450&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41450&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/AgentExams/RSIBench&quot;&gt;コード&lt;/a&gt; · ▲ 180&lt;/p&gt;</description>
+<description>&lt;p&gt;A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.41450&quot;&gt;arXiv 2612.41450&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.41450&quot;&gt;Hugging Face&lt;/a&gt; · &lt;a href=&quot;https://github.com/AgentExams/RSIBench&quot;&gt;コード&lt;/a&gt; · ▲ 181&lt;/p&gt;</description>
 </item>
 <item>
 <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
@@ -26,7 +26,7 @@
 <link>https://huggingface.co/papers/2612.32186</link>
 <guid isPermaLink="false">paper-2612.32186</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.32186&quot;&gt;arXiv 2612.32186&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.32186&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 76&lt;/p&gt;</description>
+<description>&lt;p&gt;Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.32186&quot;&gt;arXiv 2612.32186&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.32186&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 77&lt;/p&gt;</description>
 </item>
 <item>
 <title>Omni-Agent: Harnessing Agents for Any Modality</title>
@@ -141,6 +141,13 @@
 <description>&lt;p&gt;LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.40097&quot;&gt;arXiv 2612.40097&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.40097&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
 </item>
 <item>
+<title>Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding</title>
+<link>https://huggingface.co/papers/2612.32047</link>
+<guid isPermaLink="false">paper-2612.32047</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+<description>&lt;p&gt;Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.32047&quot;&gt;arXiv 2612.32047&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.32047&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
+</item>
+<item>
 <title>Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space</title>
 <link>https://huggingface.co/papers/2612.39846</link>
 <guid isPermaLink="false">paper-2612.39846</guid>
@@ -148,18 +155,11 @@
 <description>&lt;p&gt;A benchmark evaluates vision-language models&amp;#x27; ability to reconstruct real-world scenes as executable 3D programs in metric space, showing that depth-assisted reconstruction improves geometric accuracy and downstream robotic task transfer.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.39846&quot;&gt;arXiv 2612.39846&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.39846&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
 </item>
 <item>
-<title>Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding</title>
-<link>https://huggingface.co/papers/2612.32047</link>
-<guid isPermaLink="false">paper-2612.32047</guid>
-<pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.32047&quot;&gt;arXiv 2612.32047&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.32047&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 9&lt;/p&gt;</description>
-</item>
-<item>
 <title>From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
 <link>https://huggingface.co/papers/2612.39800</link>
 <guid isPermaLink="false">paper-2612.39800</guid>
 <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
-<description>&lt;p&gt;A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelity and enabling sim-to-real robot learning.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.39800&quot;&gt;arXiv 2612.39800&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.39800&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 9&lt;/p&gt;</description>
+<description>&lt;p&gt;A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelity and enabling sim-to-real robot learning.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.39800&quot;&gt;arXiv 2612.39800&lt;/a&gt; · &lt;a href=&quot;https://huggingface.co/papers/2612.39800&quot;&gt;Hugging Face&lt;/a&gt; · ▲ 10&lt;/p&gt;</description>
 </item>
 <item>
 <title>BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation</title>

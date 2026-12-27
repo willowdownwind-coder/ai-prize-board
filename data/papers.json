@@ -15,11 +15,11 @@
     "Weichu Xie"
    ],
    "nau": 62,
-   "up": 180,
+   "up": 181,
    "cm": 5,
    "pub": "2026-12-24",
    "gh": "https://github.com/AgentExams/RSIBench",
-   "ghs": 32,
+   "ghs": 47,
    "proj": "https://rsigym.org/",
    "kw": [
     "recursive self-improvement",
@@ -53,7 +53,7 @@
    "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/suyoumo/3DGameAgentBench",
-   "ghs": 26,
+   "ghs": 30,
    "proj": "https://3dgameagentbench.github.io/",
    "kw": [],
    "cats": [
@@ -76,7 +76,7 @@
     "Xichong Zhang"
    ],
    "nau": 5,
-   "up": 76,
+   "up": 77,
    "cm": 2,
    "pub": "2026-12-19",
    "gh": "",
@@ -397,7 +397,7 @@
    "cm": 4,
    "pub": "2026-12-24",
    "gh": "https://github.com/hashgrid-labs/kvbits",
-   "ghs": 27,
+   "ghs": 29,
    "proj": "",
    "kw": [],
    "cats": [
@@ -454,7 +454,7 @@
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "https://github.com/sizzziy/adaptive-gd-break-silver",
-   "ghs": 0,
+   "ghs": 1,
    "proj": "",
    "kw": [],
    "cats": [
@@ -479,7 +479,7 @@
    "cm": 2,
    "pub": "2026-12-24",
    "gh": "https://github.com/mbzuai-oryx/LoopedWSP",
-   "ghs": 171,
+   "ghs": 189,
    "proj": "https://mbzuai-oryx.github.io/LoopedWSP/",
    "kw": [
     "large language models",
@@ -560,6 +560,33 @@
    ]
   },
   {
+   "id": "2612.32047",
+   "day": "2026-12-25",
+   "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+   "sum": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.",
+   "aisum": false,
+   "abs": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person's appearance and state at each moment, trace the course of their actions, and describe how they interact with other people and their surroundings. These observ…",
+   "au": [
+    "Xiaoyang Yi",
+    "Wei Zhang",
+    "Qi Guo",
+    "Xiang Zeng"
+   ],
+   "nau": 8,
+   "up": 10,
+   "cm": 2,
+   "pub": "2026-12-19",
+   "gh": "",
+   "ghs": null,
+   "proj": "",
+   "kw": [],
+   "cats": [
+    "vision",
+    "chat",
+    "video"
+   ]
+  },
+  {
    "id": "2612.39846",
    "day": "2026-12-25",
    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
@@ -594,33 +621,6 @@
    ]
   },
   {
-   "id": "2612.32047",
-   "day": "2026-12-25",
-   "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-   "sum": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.",
-   "aisum": false,
-   "abs": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person's appearance and state at each moment, trace the course of their actions, and describe how they interact with other people and their surroundings. These observ…",
-   "au": [
-    "Xiaoyang Yi",
-    "Wei Zhang",
-    "Qi Guo",
-    "Xiang Zeng"
-   ],
-   "nau": 8,
-   "up": 9,
-   "cm": 2,
-   "pub": "2026-12-19",
-   "gh": "",
-   "ghs": null,
-   "proj": "",
-   "kw": [],
-   "cats": [
-    "vision",
-    "chat",
-    "video"
-   ]
-  },
-  {
    "id": "2612.39800",
    "day": "2026-12-25",
    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
@@ -634,7 +634,7 @@
     "Jinghao Yan"
    ],
    "nau": 14,
-   "up": 9,
+   "up": 10,
    "cm": 2,
    "pub": "2026-12-23",
    "gh": "",
@@ -1246,5 +1246,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T06:59+09:00"
+ "updated": "2026-12-27T12:12+09:00"
 }
