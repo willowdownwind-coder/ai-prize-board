@@ -48,6 +48,11 @@ jobs:
           # optional: a free Artificial Analysis API key adds speed, first-token time and test cost
           AA_API_KEY: ${{ secrets.ARTIFICIAL_ANALYSIS_API_KEY }}
         run: python3 collector/models.py
+      - name: Collect free proxy-node sources
+        continue-on-error: true   # same: yesterday's counts stay
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 collector/nodes.py
       - name: Collect daily AI papers
         continue-on-error: true   # same: yesterday's papers stay
         run: python3 collector/papers.py
@@ -84,23 +89,39 @@ jobs:
         run: |
           git config user.name "contest-bot"
           git config user.email "contest-bot@users.noreply.github.com"
-          git add data/contests.json data/pr_cache.json data/i18n.json data/tech.json data/tech_stars.json data/tech data/oss.json data/oss_i18n.json data/models.json data/models_raw.json data/model_history.json data/papers.json data/papers data/papers_i18n.json data/search.json feeds
+          git add data/contests.json data/pr_cache.json data/i18n.json data/tech.json data/tech_stars.json data/tech data/oss.json data/oss_i18n.json data/models.json data/models_raw.json data/model_history.json data/papers.json data/papers data/papers_i18n.json data/search.json data/nodes.json feeds
           git diff --cached --quiet || git commit -m "Update data $(date -u +%F)"
           git pull --rebase --quiet || true   # the weekly deals check may have pushed meanwhile
           git push || true
       - name: Build site
         run: |
           mkdir -p _site/data
-          cp index.html oss.html models.html papers.html deals.html search.html contests.html posts.html site.js _site/
+          cp index.html oss.html models.html papers.html deals.html nodes.html search.html contests.html posts.html site.js _site/
           cp data/contests.json data/i18n.json data/tech.json data/oss.json data/models.json _site/data/
           cp -r data/tech _site/data/
           if [ -f data/papers.json ]; then cp data/papers.json _site/data/; fi
           if [ -d data/papers ]; then cp -r data/papers _site/data/; fi
           if [ -f data/search.json ]; then cp data/search.json _site/data/; fi
           if [ -f data/deals.json ]; then cp data/deals.json _site/data/; fi
+          if [ -f data/nodes.json ]; then cp data/nodes.json _site/data/; fi
           if [ -d feeds ]; then cp -r feeds _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub's Pages service sometimes fails to find the artifact it was just given
+      # ("Fetching artifact metadata failed"); on 2026-12-23 and 12-26 (JST) that left the site a day old.
+      # So try the deployment up to three times before the run fails.
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 180
+      - id: deploy3
+        if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4

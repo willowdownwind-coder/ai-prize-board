@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费节点来源｜GitHub 上公开更新的免费节点订阅</title>
+<meta name="description" content="GitHub 上公开、免费、持续更新的代理节点订阅来源，附订阅链接、节点数和更新时间，每天自动刷新。附安全提示。中文、日本語、English。">
+<meta name="claude:search" content="A trilingual list of public GitHub projects that publish free proxy-node subscription files (V2Ray, Clash, sing-box), with links, node counts and update times refreshed daily, and a safety warning. The site links to the sources and does not host the nodes. Part of AI Tech Daily (AI黑科技日榜).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2ef);--mute:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#d8d8d4,#2c2c2a);--line:light-dark(#111,#5a5a56);--hi:#ffe600;--hiInk:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header.band{padding-block:16px;border-bottom:1px solid var(--line)}
+header .in{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.langs{display:flex;gap:4px}
+button{font:inherit;color:var(--ink);cursor:pointer}
+.langs button{font-size:15px;min-height:44px;min-width:52px;padding:0 12px;border:1px solid var(--line);background:transparent}
+.langs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.hero{background:var(--plane)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
+.lede{margin:0 0 18px;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats b{display:block;font-size:30px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
+.hl{background:var(--hi);color:var(--hiInk);padding:0 .2em}
+.controls{display:grid;gap:10px;padding-block:18px;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);background:transparent;border-radius:22px}
+#q,#sort{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#q{flex:1 1 220px;max-width:380px}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--ink)}
+.count{font-size:14px;color:var(--mute);margin:16px 0 0}
+ol{list-style:none;margin:0;padding:0}
+li.c{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr) minmax(0,14em);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.c{grid-template-columns:minmax(0,1fr)}}
+.d .n{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.d .n.hot{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.d .u{font-size:14px;color:var(--mute)}
+.d .dt{font-size:14px;margin-top:4px}
+.bar{height:6px;background:var(--plane);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.t h2{font-size:19px;line-height:1.3;margin:0 0 2px}
+.t h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.t .org{font-size:14px;color:var(--mute);margin:0 0 6px}
+.t p{margin:3px 0;font-size:15px}
+.t .lbl{color:var(--mute)}
+.t .mt{border:0;background:none;padding:4px 0;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.t .more{font-size:14px;color:var(--mute)}
+.t .more a{color:inherit}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px}
+.p .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.p small{display:block;font-size:14px;color:var(--mute);margin-top:4px;line-height:1.4}
+.empty,.load{padding:40px 0;color:var(--mute)}
+.pager{display:flex;justify-content:center;padding:24px 0}
+.pager button{min-height:44px;padding:0 22px;border:1px solid var(--line);background:transparent;font-size:15px}
+.warn{font-size:14px;color:var(--mute);margin:16px 0 0}
+footer{border-top:1px solid var(--line)}
+footer h3{font-size:17px;margin:0 0 10px}
+footer ul{margin:0;padding-left:1.2em}
+footer li{margin:4px 0}
+footer a{color:inherit}
+
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+.nav a[aria-current=page]{border-bottom-color:var(--hi);font-weight:700}
+.hd-r{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+li.k{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,9em);gap:6px 20px;padding:18px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.k{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}li.k .m{grid-column:2}}
+.rk{font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.rk.top{display:inline-block;background:var(--hi);color:var(--hiInk);padding:0 .12em}
+.k h2{font-size:18px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.k h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.k p{margin:3px 0;font-size:15px}
+.k .sub{font-size:14px;color:var(--mute)}
+.k .sub a{color:inherit}
+.m .a{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.m small{display:block;font-size:14px;color:var(--mute);margin-top:2px;line-height:1.4}
+#day{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#cats button{min-height:40px;font-size:14px;padding:0 12px}
+#cats button small,#tabs button small{opacity:.7}
+</style>
+<style>
+.notice{border:1px solid var(--line);padding:12px 16px;margin:18px 0 0;font-size:15px;max-width:80ch}
+.notice b{background:var(--hi);color:var(--hiInk);padding:0 .2em}
+li.dl{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.dl{grid-template-columns:minmax(0,1fr)}}
+.pv{font-weight:700;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.kd{display:inline-block;font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px;margin-top:6px}
+.dl h2{font-size:19px;line-height:1.3;margin:0 0 6px}
+.dl p{margin:4px 0;font-size:15px}
+.dl .lbl{color:var(--mute);margin-right:.4em}
+.dl .sub{font-size:14px;color:var(--mute)}
+.dl .sub a{color:inherit}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.badges span{font-size:13px;padding:1px 8px;border:1px solid var(--line);border-radius:12px}
+.badges .soon{background:var(--hi);color:var(--hiInk);border-color:var(--hi);font-weight:700}
+.badges .gone{opacity:.6;text-decoration:line-through}
+.src{margin-top:8px;font-size:14px}
+.src a{color:inherit;font-weight:700}
+</style>
+<style>
+.alert{border:3px solid var(--ink);background:var(--bg);padding:14px 18px;margin:18px 0 0;font-size:15px;max-width:86ch}
+.alert h2{font-size:18px;margin:0 0 6px}
+.alert h2::before{content:"⚠ ";}
+.alert ul{margin:6px 0 0;padding-left:1.2em}
+.alert li{margin:3px 0}
+li.nd{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--plane);align-items:start}
+@media(max-width:760px){li.nd{grid-template-columns:minmax(0,1fr)}}
+.nd .n{font-size:36px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.nd .u{font-size:14px;color:var(--mute)}
+.nd h2{font-size:19px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.nd h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.nd p{margin:4px 0;font-size:15px}
+.nd .sub{font-size:14px;color:var(--mute)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.badges span{font-size:13px;padding:1px 8px;border:1px solid var(--line);border-radius:12px}
+.badges .warnb{background:var(--hi);color:var(--hiInk);border-color:var(--hi);font-weight:700}
+.subs{display:grid;gap:6px;margin-top:10px}
+.sl{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px}
+.sl .kd{font-size:13px;border:1px solid var(--line);padding:1px 8px;border-radius:12px;min-width:5.5em;text-align:center}
+.sl code{font-size:12px;color:var(--mute);overflow-wrap:anywhere;flex:1 1 260px}
+.sl button{min-height:36px;padding:0 12px;border:1px solid var(--line);background:transparent;font-size:14px}
+.sl button.ok{background:var(--ink);color:var(--bg)}
+#sort{max-width:260px}
+</style>
+<!-- visit counting: GoatCounter (no cookies, no personal data); account code "aiprizeboard" -->
+<script data-goatcounter="https://aiprizeboard.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="brand" id="brand">免费节点来源<small id="tag"></small></div>
+  <div class="hd-r">
+    <nav class="nav" aria-label="Pages"><a id="navTech" href="./"></a><a id="navOss" href="oss.html"></a><a id="navMod" href="models.html"></a><a data-nav="papers" href="papers.html"></a><a id="navCon" href="contests.html"></a><a data-nav="deals" href="deals.html"></a><a data-nav="nodes" href="nodes.html" aria-current="page"></a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-l="zh">中文</button><button data-l="ja">日本語</button><button data-l="en">EN</button>
+    </div>
+  </div>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <h1 id="h1"></h1>
+  <p class="lede" id="lede"></p>
+  <div class="stats" id="stats"></div>
+  <div class="alert" id="alert" role="note"></div>
+</div></section>
+
+<main class="band" style="padding-top:0"><div class="in">
+  <div class="controls">
+    <div class="chips" id="kinds" role="group"></div>
+    <div class="row">
+      <select id="sort" aria-label="Sort"></select>
+      <label class="tog"><input type="checkbox" id="fresh"><span id="freshL"></span></label>
+    </div>
+  </div>
+  <p class="count" id="count"></p>
+  <ol id="list"><li class="load">…</li></ol>
+  <p class="warn" id="warn"></p>
+</div></main>
+
+<footer class="band"><div class="in">
+  <h3 id="useH"></h3>
+  <p class="warn" id="useP" style="margin-top:0"></p>
+  <h3 id="srcH" style="margin-top:18px"></h3>
+  <p class="warn" id="srcP" style="margin-top:0"></p>
+</div></footer>
+
+<script>
+{
+const T={
+ zh:{brand:'免费节点来源',tag:'第三方公开的免费订阅，每天刷新',title:'免费节点来源｜GitHub 上公开更新的免费 V2Ray / Clash 节点订阅',nav:['黑科技日榜','开源项目发现','模型排行','AI比赛'],
+  h1:'第三方免费节点来源',lede:'收集 GitHub 上公开、免费、不用注册、持续更新的节点订阅项目。本页只放来源和订阅链接，不保存节点本身；节点数和更新时间每天早上自动刷新一次。',
+  alertH:'使用前请先读',alert:['这些节点由不明的第三方运营，对方能看到你连了哪些网站，没加密的内容还可能被记录或篡改。','不要用来登录银行、支付、邮箱或其他重要账号，也不要传敏感文件。','免费节点经常失效，速度和可用性都没有保证；来源里也可能混有恶意节点。','使用时请遵守你所在地区的法律。'],
+  kinds:{all:'全部',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box'},
+  sort:{n:'按节点数',fresh:'按最近更新',stars:'按 GitHub 星数'},fresh:'只看 24 小时内更新过的',
+  count:n=>`共 ${n} 个来源`,none:'没有符合条件的来源',nodes:'个节点',src:'个来源',total:'个节点（合计）',upd:'本页刷新 (JST)',
+  pushed:h=>h<1?'仓库 1 小时内更新':h<48?`仓库 ${Math.round(h)} 小时前更新`:`仓库 ${Math.round(h/24)} 天前更新`,
+  stale:d=>`已 ${d} 天没更新`,fail:'今天没读到这个文件',arch:'仓库已归档',
+  copy:'复制链接',copied:'已复制',open:'打开',repo:'看项目',stars:'星',
+  warn:'节点数是本页刷新时读到的数量，订阅文件本身更新得更频繁，以客户端里读到的为准。',
+  useH:'怎么用',useP:'点「复制链接」，在 Clash Verge、v2rayN、v2rayNG、Shadowrocket 等客户端里选「添加订阅」，粘贴后更新即可。V2Ray/Base64 链接给 v2rayN 一类客户端用，Clash 链接给 Clash 系列用。',
+  srcH:'怎么挑选和更新',srcP:'来源是人工挑的：公开、免费、不用注册，README 里没有付费机场推广、邀请码或返利链接。程序每天读一次每个订阅文件，统计节点数和协议，并重新检查 README；如果某个来源开始放推广或返利链接，会自动从本页隐藏，等人工核对。本站不收任何来源的钱。',
+  load:'正在读取…',failAll:'数据读取失败，请稍后刷新。'},
+ ja:{brand:'無料ノードの配布元',tag:'第三者が公開する無料購読、毎日更新',title:'無料ノードの配布元｜GitHub で公開・更新されている無料 V2Ray / Clash 購読',nav:['テック日報','オープンソース発見','モデルランキング','AIコンテスト'],
+  h1:'第三者の無料ノード配布元',lede:'GitHub で公開され、無料・登録不要で更新が続いているノード購読プロジェクトをまとめました。このページには配布元と購読リンクだけを載せ、ノード自体は保存していません。ノード数と更新時刻は毎朝自動で更新します。',
+  alertH:'使う前に必ずお読みください',alert:['これらのノードは素性の分からない第三者が運営しています。どのサイトに接続したかは相手に見え、暗号化されていない通信は記録・改ざんされるおそれがあります。','銀行、決済、メールなど大事なアカウントへのログインや、機密ファイルの送信には使わないでください。','無料ノードはよく止まり、速度や可用性の保証はありません。悪意のあるノードが混じっている可能性もあります。','お住まいの地域の法律を守って使ってください。'],
+  kinds:{all:'すべて',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box'},
+  sort:{n:'ノード数順',fresh:'更新が新しい順',stars:'GitHub スター順'},fresh:'24 時間以内に更新されたものだけ',
+  count:n=>`${n} 件の配布元`,none:'条件に合う配布元はありません',nodes:'ノード',src:'配布元',total:'ノード（合計）',upd:'ページ更新 (JST)',
+  pushed:h=>h<1?'リポジトリ更新：1 時間以内':h<48?`リポジトリ更新：${Math.round(h)} 時間前`:`リポジトリ更新：${Math.round(h/24)} 日前`,
+  stale:d=>`${d} 日間更新なし`,fail:'今日はこのファイルを読めませんでした',arch:'アーカイブ済み',
+  copy:'リンクをコピー',copied:'コピーしました',open:'開く',repo:'プロジェクト',stars:'スター',
+  warn:'ノード数はこのページの更新時に読んだ数です。購読ファイル自体はもっと頻繁に変わるので、クライアントで読み込んだ数が正です。',
+  useH:'使い方',useP:'「リンクをコピー」を押し、Clash Verge、v2rayN、v2rayNG、Shadowrocket などのクライアントで「購読を追加」に貼り付けて更新します。V2Ray/Base64 リンクは v2rayN 系、Clash リンクは Clash 系向けです。',
+  srcH:'選び方と更新',srcP:'配布元は手で選んでいます：公開・無料・登録不要で、README に有料サービスの宣伝、招待コード、アフィリエイトリンクがないもの。毎日一度、各購読ファイルを読んでノード数とプロトコルを数え、README も確認し直します。宣伝やアフィリエイトリンクが出てきた配布元は自動で非表示にし、人が確認するまで載せません。このサイトはどの配布元からも報酬を受け取っていません。',
+  load:'読み込み中…',failAll:'読み込みに失敗しました。時間をおいて再読み込みしてください。'},
+ en:{brand:'Free proxy-node sources',tag:'Public third-party subscriptions, refreshed daily',title:'Free proxy-node sources — public, regularly updated free V2Ray / Clash subscriptions on GitHub',nav:['Tech Daily','Open-Source Finder','Model Board','AI Contests'],
+  h1:'Third-party free node sources',lede:'Public GitHub projects that publish free, no-sign-up proxy-node subscriptions and keep them updated. This page lists only the sources and their subscription links; it does not store the nodes. Node counts and update times refresh every morning.',
+  alertH:'Read this before you use them',alert:['These nodes are run by unknown third parties. They can see which sites you connect to, and unencrypted traffic can be logged or altered.','Do not use them to sign in to banking, payments, email or other important accounts, or to send sensitive files.','Free nodes go down often and come with no speed or uptime promise; some sources may include malicious nodes.','Follow the law where you are.'],
+  kinds:{all:'All',v2ray:'V2Ray / Base64',clash:'Clash',singbox:'sing-box'},
+  sort:{n:'Most nodes',fresh:'Recently updated',stars:'GitHub stars'},fresh:'Updated in the last 24 hours',
+  count:n=>`${n} sources`,none:'No source matches',nodes:'nodes',src:'sources',total:'nodes in total',upd:'Page refreshed (JST)',
+  pushed:h=>h<1?'Repo updated within the hour':h<48?`Repo updated ${Math.round(h)} h ago`:`Repo updated ${Math.round(h/24)} days ago`,
+  stale:d=>`No update for ${d} days`,fail:'Could not read this file today',arch:'Archived',
+  copy:'Copy link',copied:'Copied',open:'Open',repo:'Project',stars:'stars',
+  warn:'Node counts are what this page read at its last refresh; the files change more often, so your client\'s count is the current one.',
+  useH:'How to use',useP:'Press "Copy link", then add it as a subscription in a client such as Clash Verge, v2rayN, v2rayNG or Shadowrocket and update. V2Ray/Base64 links are for v2rayN-style clients, Clash links for the Clash family.',
+  srcH:'How sources are chosen and updated',srcP:'Sources are picked by hand: public, free, no sign-up, and no paid-provider ads, invite codes or referral links in the README. Once a day a script reads each subscription file, counts nodes and protocols, and re-checks the README; a source that starts showing ads or referral links is hidden from this page until someone reviews it. This site takes no money from any source.',
+  load:'Loading…',failAll:'Could not load the list. Please refresh later.'}
+};
+const KINDS=['all','v2ray','clash','singbox'];
+const KLABEL={v2ray:'V2Ray',clash:'Clash',singbox:'sing-box'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'#';
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const qp=new URLSearchParams(location.search);
+const st={lang:'zh',kind:KINDS.includes(qp.get('k'))?qp.get('k'):'all',sort:['n','fresh','stars'].includes(qp.get('s'))?qp.get('s'):'n',fresh:qp.get('fresh')==='1'};
+let D=null,FAILED=false;
+function pickLang(){
+ const h=location.hash.slice(1);if(T[h])return h;
+ const s=store.get('apb-lang');if(T[s])return s;
+ for(const l of navigator.languages||[navigator.language||'']){const x=String(l).toLowerCase();if(x.startsWith('zh'))return'zh';if(x.startsWith('ja'))return'ja';if(x.startsWith('en'))return'en'}
+ return'en';
+}
+const hoursAgo=s=>{const t=Date.parse(s||'');return isNaN(t)?null:Math.max(0,(Date.now()-t)/36e5)};
+const nodesOf=s=>Math.max(0,...(s.files||[]).filter(f=>f.ok).map(f=>f.n||0));
+const shown=()=>(D&&D.sources||[]).filter(s=>!s.promo);
+function items(skipKind){
+ return shown().filter(s=>(skipKind||st.kind==='all'||(s.files||[]).some(f=>f.kind===st.kind))&&(!st.fresh||(hoursAgo(s.pushed)??99)<=24));
+}
+function syncUrl(){const p=new URLSearchParams();if(st.kind!=='all')p.set('k',st.kind);if(st.sort!=='n')p.set('s',st.sort);if(st.fresh)p.set('fresh','1');history.replaceState(null,'',(p.toString()?'?'+p:location.pathname)+'#'+st.lang)}
+function row(s,L){
+ const t=T[L],x=(s.t&&(s.t[L]||s.t.en))||'',h=hoursAgo(s.pushed),n=nodesOf(s),b=[];
+ if(h!=null)b.push(h>72?`<span class="warnb">${esc(t.stale(Math.floor(h/24)))}</span>`:`<span>${esc(t.pushed(h))}</span>`);
+ if(s.stars!=null)b.push(`<span>★ ${Number(s.stars).toLocaleString(L==='en'?'en':L==='ja'?'ja':'zh')} ${esc(t.stars)}</span>`);
+ if(s.archived)b.push(`<span class="warnb">${esc(t.arch)}</span>`);
+ const by={};for(const f of s.files||[])if(f.ok&&(f.n||0)===n){Object.assign(by,f.by||{});break}
+ const protos=Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${esc(k)} ${v}`).join(' · ');
+ const files=(s.files||[]).filter(f=>st.kind==='all'||f.kind===st.kind).map(f=>`<div class="sl"><span class="kd">${esc(KLABEL[f.kind]||f.kind)}</span>${f.ok?`<span class="sub">${esc(f.n)} ${esc(t.nodes)}</span>`:`<span class="sub">${esc(t.fail)}</span>`}
+   <code>${esc(f.url)}</code><button type="button" data-copy="${esc(safeUrl(f.url))}">${esc(t.copy)}</button><a class="sub" href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener nofollow">${esc(t.open)} ↗</a></div>`).join('');
+ return`<li class="nd"><div><div class="n">${n.toLocaleString()}</div><div class="u">${esc(t.nodes)}</div></div>
+  <div><h2><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener nofollow" data-go="nodes/${esc(s.repo)}">${esc(s.repo)}</a></h2>
+   <p>${esc(x)}</p>${protos?`<p class="sub">${protos}</p>`:''}
+   ${b.length?`<div class="badges">${b.join('')}</div>`:''}
+   <div class="subs">${files}</div></div></li>`;
+}
+function render(){
+ const L=st.lang,t=T[L];
+ document.documentElement.lang=L==='zh'?'zh-CN':L;document.title=t.title;
+ $('brand').firstChild.nodeValue=t.brand;$('tag').textContent=t.tag;
+ [['navTech','./'],['navOss','oss.html'],['navMod','models.html'],['navCon','contests.html']].forEach(([id,h],i)=>{$(id).textContent=t.nav[i];$(id).href=h+'#'+L});
+ $('h1').textContent=t.h1;$('lede').textContent=t.lede;
+ $('alert').innerHTML=`<h2>${esc(t.alertH)}</h2><ul>${t.alert.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`;
+ $('sort').innerHTML=Object.entries(t.sort).map(([k,v])=>`<option value="${k}"${st.sort===k?' selected':''}>${esc(v)}</option>`).join('');
+ $('freshL').textContent=t.fresh;$('fresh').checked=st.fresh;
+ $('warn').textContent=t.warn;$('useH').textContent=t.useH;$('useP').textContent=t.useP;$('srcH').textContent=t.srcH;$('srcP').textContent=t.srcP;
+ for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===L);
+ if(FAILED){$('list').innerHTML=`<li class="empty">${esc(t.failAll)}</li>`;return}
+ if(!D){$('list').innerHTML=`<li class="load">${esc(t.load)}</li>`;return}
+ const all=shown(),tot=all.reduce((a,s)=>a+nodesOf(s),0),upd=(D.updated||'').replace('T',' ').slice(0,16);
+ $('stats').innerHTML=`<div><b>${all.length}</b>${esc(t.src)}</div><div><b>${tot.toLocaleString()}</b>${esc(t.total)}</div><div><b style="font-size:17px;margin-top:13px">${esc(upd)}</b>${esc(t.upd)}</div>`;
+ const base=items(true),cnt={};for(const s of base)for(const k of new Set((s.files||[]).map(f=>f.kind)))cnt[k]=(cnt[k]||0)+1;
+ $('kinds').innerHTML=KINDS.filter(k=>k==='all'||cnt[k]).map(k=>`<button data-k="${k}" aria-pressed="${st.kind===k}">${esc(t.kinds[k])} <small>${k==='all'?base.length:cnt[k]||0}</small></button>`).join('');
+ const r=items().sort(st.sort==='fresh'?(a,b)=>(hoursAgo(a.pushed)??1e9)-(hoursAgo(b.pushed)??1e9):st.sort==='stars'?(a,b)=>(b.stars||0)-(a.stars||0):(a,b)=>nodesOf(b)-nodesOf(a));
+ $('count').textContent=t.count(r.length);
+ $('list').innerHTML=r.length?r.map(s=>row(s,L)).join(''):`<li class="empty">${esc(t.none)}</li>`;
+}
+function setLang(l){st.lang=l;store.set('apb-lang',l);syncUrl();render()}
+document.querySelector('.langs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+$('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.kind=b.dataset.k;syncUrl();render()}});
+$('sort').addEventListener('change',e=>{st.sort=e.target.value;syncUrl();render()});
+$('fresh').addEventListener('change',e=>{st.fresh=e.target.checked;syncUrl();render()});
+function copyText(s){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(s);return new Promise((ok,no)=>{const a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?ok():no()}catch(e){no(e)}a.remove()})}
+$('list').addEventListener('click',e=>{
+ const c=e.target.closest('button[data-copy]');
+ if(c){copyText(c.dataset.copy).then(()=>{c.textContent=T[st.lang].copied;c.classList.add('ok');setTimeout(()=>{c.textContent=T[st.lang].copy;c.classList.remove('ok')},1800)}).catch(()=>{});return}
+ const a=e.target.closest('a[data-go]');if(!a||!window.goatcounter||!goatcounter.count)return;try{goatcounter.count({path:'open/'+a.dataset.go,title:a.textContent.trim(),event:true})}catch(_){}
+});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h]&&h!==st.lang){st.lang=h;store.set('apb-lang',h);render()}});
+st.lang=pickLang();render();
+fetch('data/nodes.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;render()}).catch(()=>{FAILED=true;render()});
+}
+</script>
+<script src="site.js" defer></script>
+</body>
+</html>
