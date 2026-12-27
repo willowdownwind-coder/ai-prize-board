@@ -446,30 +446,30 @@
    "k": "credit",
    "card": "unknown",
    "url": "https://www.kimi.com/en/help/kimi-api/api-free-trial",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "kw": [
     "RMB 15 voucher",
-    "mainland China mobile number",
+    "first top-up",
     "valid for 3 months"
    ],
    "t": {
     "zh": {
-     "o": "注册送 15 元代金券",
-     "who": "用中国大陆手机号注册的新用户",
-     "what": "15 元代金券，自动抵扣 API 费用。",
-     "note": "3 个月内有效。"
+     "o": "首次充值后可领 15 元代金券",
+     "who": "在中国平台（platform.kimi.com）完成个人或企业认证的用户",
+     "what": "完成首次充值后可以领取 15 元代金券，用来抵扣 API 费用。只注册或只认证不会自动发放。",
+     "note": "3 个月内有效。以上按 12 月 21 日自动核对时官网的文字整理，申请前请再看一下官网。"
     },
     "ja": {
-     "o": "登録で 15 元のクーポン",
-     "who": "中国本土の携帯番号で登録した新規ユーザー",
-     "what": "15 元のクーポンが API 利用料に自動で充当される。",
-     "note": "有効期間は 3 か月。"
+     "o": "初回チャージ後に 15 元のクーポン",
+     "who": "中国プラットフォーム（platform.kimi.com）で個人または法人の認証を済ませたユーザー",
+     "what": "初回チャージ後に 15 元のクーポンを受け取れ、API 利用料に充当できる。登録や認証だけでは自動で付与されない。",
+     "note": "有効期間は 3 か月。12 月 21 日の自動チェックで読んだ公式サイトの文言にもとづく。申し込み前に公式サイトを確認してください。"
     },
     "en": {
-     "o": "RMB 15 sign-up voucher",
-     "who": "New users who register with a mainland China mobile number",
-     "what": "RMB 15 voucher, applied to API usage automatically.",
-     "note": "Valid for 3 months."
+     "o": "RMB 15 voucher after your first top-up",
+     "who": "Users on the China platform (platform.kimi.com) who have completed individual or business verification",
+     "what": "An RMB 15 voucher you can claim after your first top-up, applied to API usage. Signing up or verifying alone does not grant it.",
+     "note": "Valid for 3 months. Based on the official page text read by the automatic check on 21 Dec; check the official page before you apply."
     }
    }
   },

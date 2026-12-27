@@ -83,7 +83,7 @@ SITES = [
      "t": {"zh": "日本筑波大学的学术实验项目，服务器由世界各地志愿者提供，免费、不用注册。用 OpenVPN 或 SoftEther 客户端连接，适合临时用。",
            "ja": "筑波大学の学術実験プロジェクト。世界中のボランティアがサーバーを提供し、無料・登録不要。OpenVPN か SoftEther クライアントで接続。",
            "en": "An academic experiment run from the University of Tsukuba; volunteers worldwide host the servers. Free, no sign-up; connect with OpenVPN or SoftEther."}},
-    {"id": "ipspeed", "name": "IPSpeed.info", "url": "https://ipspeed.info/free-vless-reality.php", "how": "manual",  # refuses GitHub Actions (403)
+    {"id": "ipspeed", "name": "IPSpeed.info", "url": "https://ipspeed.info/free-vless-reality.php", "how": "manual",  # answers 403 to GitHub Actions; not worked around
      "proto": "VLESS + Reality · OpenVPN · L2TP · SSTP", "checked": "2026-12-27",
      "t": {"zh": "网页上直接列出免费 VLESS + Reality 服务器，每个都能单独复制；同站还有 OpenVPN、L2TP/IPsec、SSTP 列表。网站没写明谁在运营这些服务器。",
            "ja": "無料の VLESS + Reality サーバーをページに直接並べ、1 台ずつコピーできる。同じサイトに OpenVPN・L2TP/IPsec・SSTP の一覧もある。サーバーの運営者は書かれていない。",
@@ -93,11 +93,6 @@ SITES = [
      "t": {"zh": "每天在这个页面放一组新的订阅链接（来自 NodeBuf 公共节点池），每组最长有效 24 小时，所以请到网页上复制当天的链接。",
            "ja": "毎日このページに新しい購読リンク（NodeBuf の公開ノードプール由来）を載せる。リンクの有効期限は最長 24 時間なので、その日のリンクをページからコピーする。",
            "en": "Posts a fresh set of subscription links (from the NodeBuf public pool) on this page every day; each lasts at most 24 hours, so copy that day's link from the page."}},
-    {"id": "v2rayshare", "name": "V2rayShare", "url": "https://v2rayshare.net/", "how": "manual",
-     "proto": "V2Ray / Clash", "checked": "2026-12-27",
-     "t": {"zh": "每天发一篇节点分享文章，每次约 50 个可用节点，订阅链接在当天的文章里。网站会引导关注它的 Telegram 频道，不关注也能用。",
-           "ja": "毎日ノード共有の記事を出し、1 回あたり約 50 ノード。購読リンクはその日の記事の中。Telegram チャンネルへの誘導があるが、フォローしなくても使える。",
-           "en": "Posts a node-sharing article every day, about 50 working nodes each time; the subscription link is inside that day's post. It nudges you to its Telegram channel, which is optional."}},
 ]
 
 PROTO_RE = re.compile(r"^(vmess|vless|trojan|ssr|ss|hysteria2|hy2|hysteria|tuic|wireguard|wg|socks5?|anytls|juicity|http|https)://", re.I | re.M)
