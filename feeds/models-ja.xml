@@ -6,7 +6,63 @@
 <description>OpenRouter に新しく登録されたAIモデルと API 価格の変更</description>
 <language>ja</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-ja.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 22:04:30 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:08:25 +0000</lastBuildDate>
+<item>
+<title>値上げ：Muse Glimmer 1.5</title>
+<link>https://openrouter.ai/meta/muse-glimmer-1.5</link>
+<guid isPermaLink="false">price-meta/muse-glimmer-1.5-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;meta · 知能指数 31&lt;/p&gt;&lt;p&gt;$0.3 / $1.2 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.29 / $1.2)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：Ling 3.1 Flash</title>
+<link>https://openrouter.ai/inclusionai/ling-3.1-flash</link>
+<guid isPermaLink="false">price-inclusionai/ling-3.1-flash-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;inclusionai&lt;/p&gt;&lt;p&gt;$0.4 / $1.2 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.075 / $0.225)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：Qwen3.8 27B</title>
+<link>https://openrouter.ai/qwen/qwen3.8-27b</link>
+<guid isPermaLink="false">price-qwen/qwen3.8-27b-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.06 / $1.96 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.04 / $2.3)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：Nemotron 3.5 Lightning</title>
+<link>https://openrouter.ai/nvidia/nemotron-3.5-lightning</link>
+<guid isPermaLink="false">price-nvidia/nemotron-3.5-lightning-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;nvidia&lt;/p&gt;&lt;p&gt;$0.05 / $0.16 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.025 / $0.1)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：DeepSeek V4 Pro 0423</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.8587 / $1.52 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.89 / $1.51)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：Gemma 4 26B A4B </title>
+<link>https://openrouter.ai/google/gemma-4-26b-a4b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-26b-a4b-it-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.0638 / $0.1913 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.0562 / $0.1688)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値上げ：Gemma 4 31B</title>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-31b-it-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.2 / $0.4 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.069 / $0.116)&lt;/p&gt;</description>
+</item>
+<item>
+<title>値下げ：Qwen3 Coder 30B A3B Instruct</title>
+<link>https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct</link>
+<guid isPermaLink="false">price-qwen/qwen3-coder-30b-a3b-instruct-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.07 / $0.28 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.15 / $0.6)&lt;/p&gt;</description>
+</item>
 <item>
 <title>値下げ：MiniMax M3.1 Flash</title>
 <link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
@@ -650,62 +706,6 @@
 <guid isPermaLink="false">price-z-ai/glm-5-2026-12-20</guid>
 <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.6 / $1.92 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $1 / $3.2)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：GLM 4.7</title>
-<link>https://openrouter.ai/z-ai/glm-4.7</link>
-<guid isPermaLink="false">price-z-ai/glm-4.7-2026-12-20</guid>
-<pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.4 / $1.75 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.6 / $2.2)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：gpt-oss-120b</title>
-<link>https://openrouter.ai/openai/gpt-oss-120b</link>
-<guid isPermaLink="false">price-openai/gpt-oss-120b-2026-12-20</guid>
-<pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;openai&lt;/p&gt;&lt;p&gt;$0.037 / $0.17 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.09 / $0.36)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値上げ：DeepSeek V4.1 Flash 1214</title>
-<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.034 / $0.6 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.034 / $0.46)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：DeepSeek V4.1 Flash 1214 (TEE)</title>
-<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee</link>
-<guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1214:tee-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek · 知能指数 40&lt;/p&gt;&lt;p&gt;$0.55 / $1.4 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.6 / $1.45)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：MiniMax M3.1 Flash</title>
-<link>https://openrouter.ai/minimax/minimax-m3.1-flash</link>
-<guid isPermaLink="false">price-minimax/minimax-m3.1-flash-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;minimax&lt;/p&gt;&lt;p&gt;$0.075 / $0.3 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.15 / $0.6)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：GLM 5.3 Flash</title>
-<link>https://openrouter.ai/z-ai/glm-5.3-flash</link>
-<guid isPermaLink="false">price-z-ai/glm-5.3-flash-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;z-ai · 知能指数 26&lt;/p&gt;&lt;p&gt;$0.042 / $0.184 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.074 / $0.24)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：DeepSeek V4 Pro 0813</title>
-<link>https://openrouter.ai/deepseek/deepseek-v4-pro-0813</link>
-<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-0813-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$0.66 / $1.98 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $1.32 / $3.96)&lt;/p&gt;</description>
-</item>
-<item>
-<title>値下げ：Nemotron 3.5 Lightning</title>
-<link>https://openrouter.ai/nvidia/nemotron-3.5-lightning</link>
-<guid isPermaLink="false">price-nvidia/nemotron-3.5-lightning-2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;nvidia&lt;/p&gt;&lt;p&gt;$0.02 / $0.096 100万トークンあたり 入力 / 出力（米ドル） (旧価格 $0.03 / $0.15)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
