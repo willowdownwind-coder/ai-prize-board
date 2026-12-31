@@ -6,7 +6,35 @@
 <description>OpenRouter 新收录的 AI 模型和 API 价格变动</description>
 <language>zh-cn</language>
 <atom:link href="https://willowdownwind-coder.github.io/ai-prize-board/feeds/models-zh.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 22:12:08 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 22:05:28 +0000</lastBuildDate>
+<item>
+<title>降价：Qwen4 35B A3B</title>
+<link>https://openrouter.ai/qwen/qwen4-35b-a3b</link>
+<guid isPermaLink="false">price-qwen/qwen4-35b-a3b-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;qwen · 智能指数 24&lt;/p&gt;&lt;p&gt;$0.02 / $0.15 每百万 tokens 输入 / 输出（美元） (原价 $0.06 / $0.36)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：Beam 1.0 501B A23B</title>
+<link>https://openrouter.ai/reflection/beam-1.0-501b-a23b</link>
+<guid isPermaLink="false">price-reflection/beam-1.0-501b-a23b-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;reflection · 智能指数 15&lt;/p&gt;&lt;p&gt;$0.26 / $1 每百万 tokens 输入 / 输出（美元） (原价 $0.125 / $0.4)&lt;/p&gt;</description>
+</item>
+<item>
+<title>涨价：DeepSeek V4 Pro 0423</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4-pro</link>
+<guid isPermaLink="false">price-deepseek/deepseek-v4-pro-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;deepseek&lt;/p&gt;&lt;p&gt;$1.3 / $2.6 每百万 tokens 输入 / 输出（美元） (原价 $0.8991 / $1.8)&lt;/p&gt;</description>
+</item>
+<item>
+<title>降价：Gemma 4 31B</title>
+<link>https://openrouter.ai/google/gemma-4-31b-it</link>
+<guid isPermaLink="false">price-google/gemma-4-31b-it-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+<description>&lt;p&gt;google&lt;/p&gt;&lt;p&gt;$0.079 / $0.132 每百万 tokens 输入 / 输出（美元） (原价 $0.087 / $0.146)&lt;/p&gt;</description>
+</item>
 <item>
 <title>涨价：DeepSeek V4.1 Flash 1214</title>
 <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
@@ -678,34 +706,6 @@
 <guid isPermaLink="false">price-deepseek/deepseek-v4.1-flash-1017-2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
 <description>&lt;p&gt;deepseek · 智能指数 31&lt;/p&gt;&lt;p&gt;$0.098 / $0.294 每百万 tokens 输入 / 输出（美元） (原价 $0.1 / $0.4)&lt;/p&gt;</description>
-</item>
-<item>
-<title>降价：Qwen3.6 35B A3B</title>
-<link>https://openrouter.ai/qwen/qwen3.6-35b-a3b</link>
-<guid isPermaLink="false">price-qwen/qwen3.6-35b-a3b-2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.111 / $0.835 每百万 tokens 输入 / 输出（美元） (原价 $0.12 / $0.9)&lt;/p&gt;</description>
-</item>
-<item>
-<title>涨价：GLM 5.1</title>
-<link>https://openrouter.ai/z-ai/glm-5.1</link>
-<guid isPermaLink="false">price-z-ai/glm-5.1-2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$0.966 / $3.04 每百万 tokens 输入 / 输出（美元） (原价 $0.94 / $2.95)&lt;/p&gt;</description>
-</item>
-<item>
-<title>涨价：GLM 5.1 (TEE)</title>
-<link>https://openrouter.ai/z-ai/glm-5.1:tee</link>
-<guid isPermaLink="false">price-z-ai/glm-5.1:tee-2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;z-ai&lt;/p&gt;&lt;p&gt;$1.25 / $4 每百万 tokens 输入 / 输出（美元） (原价 $0.94 / $2.95)&lt;/p&gt;</description>
-</item>
-<item>
-<title>涨价：Qwen3.5-9B</title>
-<link>https://openrouter.ai/qwen/qwen3.5-9b</link>
-<guid isPermaLink="false">price-qwen/qwen3.5-9b-2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
-<description>&lt;p&gt;qwen&lt;/p&gt;&lt;p&gt;$0.085 / $0.125 每百万 tokens 输入 / 输出（美元） (原价 $0.06 / $0.088)&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
